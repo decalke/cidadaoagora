@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-28T18:53:34.595073+00:00",
+  "ultima_atualizacao": "2026-11-29T00:34:18.454867+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Tribunal Superior Eleitoral cria grupo para combater interferência do crime organizado",
+      "resumo": "O Tribunal Superior Eleitoral instituiu um grupo de trabalho encarregado de propor ações de prevenção contra a atuação de organizações criminosas no pleito. A iniciativa ocorre em meio a dados recentes de impugnações de candidaturas por suspeitas de ligações ilícitas.",
+      "corpo_html": "<h2>Grupo de Trabalho</h2><p>O presidente do Tribunal Superior Eleitoral determinou a criação de um colegiado específico para avaliar e propor barreiras contra a influência de organizações criminosas na disputa política. A coordenação dos trabalhos ficou a cargo da juíza auxiliar Graziela de Rezende Henriquez. A equipe recebeu o prazo de 120 dias para entregar propostas voltadas a barrar o financiamento irregular de campanhas, a entrada de agentes criminosos em órgãos políticos, além de coibições a eleitores e candidatos.</p><h2>Impugnações e Estados</h2><p>O Ministério Público Eleitoral contestou 42 candidaturas distribuídas em 10 unidades da Federação. Desse total, 22 registros foram rejeitados pela Justiça Eleitoral, quatro obtiveram liberação e o restante aguarda análise de recursos no tribunal superior. A maior concentração de ocorrências foi registrada no Rio de Janeiro, com 26 casos. Outros estados também contabilizaram notificações, incluindo Paraíba, São Paulo, Acre, Mato Grosso do Sul, Amapá, Bahia, Minas Gerais, Goiás e Rio Grande do Norte. A maioria das contestações atingiu postulantes aos cargos de deputado estadual e federal.</p><h2>Ocorrência Recente</h2><p>Entre os episódios recentes, destaca-se o caso envolvendo o ex-prefeito de Belford Roxo, Márcio Canella, detido de forma preventiva no mês de outubro durante operação policial. O político havia obtido autorização do Tribunal Regional Eleitoral do Rio de Janeiro para concorrer e alcançou a posição de deputado estadual mais votado no estado fluminense. A investigação aponta suspeitas de lavagem de recursos financeiros por meio de postos de combustíveis. A defesa nega as acusações e aposta na revisão judicial do caso.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Colegiado tem prazo de 120 dias para apresentar propostas</li><li>Ministério Público Eleitoral impugnou 42 candidaturas em 10 estados</li><li>Casos envolvem suspeitas de financiamento ilícito e coação</li></ul></aside>",
+      "slug": "tribunal-superior-eleitoral-cria-grupo-para-combater-interferenci-30248993",
+      "pagina_local": "tribunal-superior-eleitoral-cria-grupo-para-combater-interferenci-30248993.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/tse-prepara-medida-contra-infiltracao-do-crime-organizado-nas-eleicoes",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-11-29T00:34:00.712805+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Supremo Tribunal Federal prorroga investigações da Polícia Federal sobre produção cinematográfica",
+      "resumo": "O ministro Edson Fachin autorizou a extensão do prazo para a Polícia Federal concluir apurações relacionadas ao financiamento de uma cinebiografia. As diligências fazem parte de investigações mais amplas sobre movimentações financeiras e agentes públicos.",
+      "corpo_html": "<h2>Extensão de Prazo</h2><p>O presidente do Supremo Tribunal Federal, ministro Edson Fachin, concedeu um novo período para que a Polícia Federal finalize os trabalhos investigativos. A medida atende a uma solicitação dos próprios investigadores, que apontaram a necessidade de cumprir diligências ainda pendentes, contando com parecer favorável da Procuradoria-Geral da República.</p><h2>Contexto das Apurações</h2><p>O inquérito está inserido no âmbito de investigações que examinam fraudes financeiras e a atuação de agentes públicos. As autoridades verificam a origem e o destino de valores transferidos para o financiamento de uma produção audiovisual sobre o ex-presidente Jair Bolsonaro, apurando possíveis crimes como lavagem de dinheiro e evasão de divisas.</p><h2>Posicionamento dos Citados</h2><p>Os investigados negam a ocorrência de irregularidades nas transações financeiras analisadas. Enquanto as diligências prosseguem dentro do novo prazo determinado pela Suprema Corte, os relatórios finais com os resultados deverão ser encaminhados ao tribunal assim que a etapa for concluída.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Prazo estendido por 60 dias para conclusão da apuração.</li><li>Investigação envolve suspeitas de lavagem de dinheiro e corrupção.</li><li>Defesa nega irregularidades nas negociações apontadas.</li></ul></aside>",
+      "slug": "supremo-tribunal-federal-prorroga-investigacoes-da-policia-federa-99024f54",
+      "pagina_local": "supremo-tribunal-federal-prorroga-investigacoes-da-policia-federa-99024f54.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigacao-da-pf-sobre-filme-dark-horse",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-11-29T00:33:11.124916+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Projeto de lei propõe perda de herança para quem promover curatela fraudulenta de idosos",
       "resumo": "A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou um projeto que veda o recebimento de herança por parentes que moverem processos fraudulentos de curatela contra idosos. O texto também prevê o endurecimento de penalidades para crimes de apropriação indevida de bens e rend باستخدام curatela abusiva.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/instituicoes.webp",
       "coletado_em": "2026-11-12T10:58:07.568363+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Projetos de lei voltados à saúde feminina avançam na Câmara dos Deputados",
-      "resumo": "Duas propostas legislativas focadas na saúde e dignidade das mulheres registraram avanços nas comissões da Câmara dos Deputados. As medidas tratam da distribuição municipal de absorventes e da implementação de atendimento remoto para gestantes em regiões isoladas.",
-      "corpo_html": "<h2>Distribuição de absorventes</h2><p>Uma das propostas que avançou determina que todas as cidades brasileiras disponham de pelo menos um local para a distribuição gratuita de absorventes higiênicos femininos. A medida busca tornar mais efetiva a política pública de saúde menstrual em regiões que não possuem estabelecimentos credenciados ao Programa Farmácia Popular do Brasil ou outros canais de distribuição, com foco na redução das desigualdades sociais e de gênero.</p><h2>Atendimento remoto para gestantes</h2><p>Outro texto que evoluiu na Casa visa assegurar o acompanhamento contínuo no pré-natal e no pós-parto para gestantes residentes em áreas rurais ou de difícil acesso. A relatoria substituiu o termo telemedicina por telessaúde para incluir profissionais de enfermagem obstétrica, nutrição, psicologia e assistência social, mantendo o caráter complementar às consultas presenciais do Sistema Único de Saúde.</p><h2>Proteção e infraestrutura</h2><p>Para viabilizar o atendimento remoto, o projeto determina a garantia de acesso à internet de qualidade, equipamentos adequados e parcerias com unidades de saúde locais para exames físicos. O texto também estabelece que as comunicações ocorram em ambiente reservado para assegurar o encaminhamento sigiloso de eventuais vítimas de violência doméstica para a rede de proteção.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O projeto sobre distribuição de absorventes higiênicos deve seguir para análise no Senado.</li><li>A proposta de atendimento remoto para gestantes prevê acompanhamento multidisciplinar complementar.</li><li>O serviço digital também busca funcionar como ferramenta de proteção contra a violência doméstica.</li></ul></aside>",
-      "slug": "projetos-de-lei-voltados-a-saude-feminina-avancam-na-camara-dos-d-9ea9dec2",
-      "pagina_local": "projetos-de-lei-voltados-a-saude-feminina-avancam-na-camara-dos-d-9ea9dec2.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/projetos-de-lei-que-envolvem-saude-feminina-avancam-na-camara",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/saude.webp",
-      "coletado_em": "2026-11-12T02:56:27.610978+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Procuradoria-Geral da República manifesta-se pela manutenção da prisão de Daniel Vorcaro no Supremo Tribunal Federal",
-      "resumo": "O procurador-geral da República enviou ao Supremo Tribunal Federal um parecer favorável à manutenção da prisão do ex-banqueiro Daniel Vorcaro. A defesa havia solicitado a revogação da medida cautelar, enquanto as investigações da Polícia Federal apontam indiciamentos por fraudes financeiras.",
-      "corpo_html": "<h2>Parecer da Procuradoria</h2><p>O procurador-geral da República, Paulo Gonet, enviou ao Supremo Tribunal Federal um parecer favorável à manutenção da prisão do ex-banqueiro Daniel Vorcaro. A manifestação ocorreu após solicitação do presidente da corte, ministro Edson Fachin, motivada por um pedido da defesa pela revogação da prisão. Vorcaro encontra-se custodiado no presídio da Papudinha, no Distrito Federal, desde março deste ano. Segundo a Procuradoria, a liberdade do investigado representaria risco às investigações, à ordem pública e à instrução criminal, apontando a gravidade dos delitos e a atuação relevante do investigado em organização criminosa.</p><h2>Indiciamento pela Polícia Federal</h2><p>No início do mês, a Polícia Federal indiciou Daniel Vorcaro junto a outros 14 investigados em decorrência de fraudes financeiras relacionadas ao Banco Regional de Brasília. O relatório policial aponta que o ex-banqueiro teve atuação direta e reiterada em operações com carteiras de créditos irregulares do Banco Master que resultaram em prejuízos ao Banco de Brasília.</p><h2>Posicionamento da Defesa</h2><p>Após a conclusão parcial das investigações pela Polícia Federal, os representantes legais do ex-banqueiro criticaram o indiciamento. A defesa declarou que a corporação repete narrativas anteriores sem avançar nas apurações e sustentou que o negócio envolvendo a empresa de fachada Tirreno não foi finalizado. Conforme os advogados, as carteiras foram substituídas por outros ativos que geraram resultados positivos para o Banco de Brasília, e nenhuma perícia oficial teria constatado prejuízos.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Parecer da Procuradoria-Geral da República defende a manutenção da custódia do ex-banqueiro.</li><li>Polícia Federal indiciou Vorcaro e outras 14 pessoas por fraudes financeiras.</li><li>Defesa do investigado contesta as acusações e afirma que não houve prejuízo apurado.</li></ul></aside>",
-      "slug": "procuradoria-geral-da-republica-manifesta-se-pela-manutencao-da-p-0b141d47",
-      "pagina_local": "procuradoria-geral-da-republica-manifesta-se-pela-manutencao-da-p-0b141d47.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pgr-envia-ao-supremo-parecer-favoravel-manter-prisao-de-vorcaro",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-12T02:56:14.959686+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
