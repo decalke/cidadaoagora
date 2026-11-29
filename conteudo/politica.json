@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-29T08:41:50.300471+00:00",
+  "ultima_atualizacao": "2026-11-29T17:44:58.683777+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,23 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Prisão preventiva do jogador David Corrêa é mantida pela Justiça",
+      "resumo": "A Justiça manteve a prisão preventiva do atacante David Corrêa da Fonseca após audiência de custódia realizada no Rio de Janeiro. O atleta é investigado por suspeita de tentativa de interferir nas investigações e coagir testemunhas.",
+      "corpo_html": "<h2>Audiência e manutenção da prisão</h2><p>O atacante David Corrêa da Fonseca teve a prisão preventiva mantida durante audiência de custódia realizada em um sábado no Rio de Janeiro. A ordem de prisão foi expedida por uma magistrada da 5ª Vara Criminal de Serra, na região metropolitana da Grande Vitória.</p><h2>Motivação da medida judicial</h2><p>A detenção do atleta ocorreu no âmbito de uma operação da Polícia Civil do Espírito Santo. As apurações indicam suspeita de tentativa de interferência nas investigações e de coação de testemunhas, o que incluiu a menção ao valor de R$ 5 mil para alteração de depoimentos.</p><h2>Medidas anteriores e desdobramentos</h2><p>Anteriormente, a Justiça havia determinado medidas cautelares contra o jogador, incluindo a entrega de passaporte, a proibição de deixar o país e o comparecimento mensal em juízo. Na mesma decisão que determinou a prisão do atleta do Vasco, foi ordenada a detenção de outro jogador ligado ao caso.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Prisão preventiva mantida em audiência de custódia</li><li>Investigação aponta tentativa de coagir testemunhas</li><li>Operação policial cumpre mandados no Rio de Janeiro e em outros estados</li></ul></aside>",
+      "slug": "prisao-preventiva-do-jogador-david-correa-e-mantida-pela-justica-b5954ba3",
+      "pagina_local": "prisao-preventiva-do-jogador-david-correa-e-mantida-pela-justica-b5954ba3.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/justica-mantem-prisao-preventiva-do-atacante-david-correa-do-vasco",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-11-29T17:44:50.261760+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Tribunal Superior Eleitoral cria grupo para combater interferência do crime organizado",
       "resumo": "O Tribunal Superior Eleitoral instituiu um grupo de trabalho encarregado de propor ações de prevenção contra a atuação de organizações criminosas no pleito. A iniciativa ocorre em meio a dados recentes de impugnações de candidaturas por suspeitas de ligações ilícitas.",
@@ -1822,23 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/justica.webp",
       "coletado_em": "2026-11-12T10:58:47.973693+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Câmara Legislativa do Distrito Federal aprova reeleição na Mesa Diretora",
-      "resumo": "A Câmara Legislativa do Distrito Federal aprovou uma proposta de emenda que autoriza deputados distritais reeleitos a disputarem cargos na Mesa Diretora para os dois primeiros anos da legislatura seguinte. A nova norma passará a valer para a próxima escolha dos dirigentes da Casa, marcada para o início do próximo mandato.",
-      "corpo_html": "<h2>Detalhes da votação e da proposta</h2><p>A Proposta de Emenda à Lei Orgânica nº 22/2026 foi aprovada em segundo turno durante sessão ordinária, após já ter passado pelo crivo em primeiro turno em 27 de outubro. A iniciativa altera as regras para a composição da Mesa Diretora e permite que parlamentares que já integravam o colegiado possam concorrer a novos postos de comando no início da legislatura subsequente, desde que para cargos diferentes.</p><h2>Alinhamento com entendimentos jurídicos</h2><p>Os autores da medida apontaram que o objetivo foi ajustar o texto local à Constituição Federal e às diretrizes do Supremo Tribunal Federal, que estabelecem limites para reconduções sucessivas em cargos diretivos no legislativo. A alteração desfaz uma mudança feita em 2024 que havia gerado novas interpretações sobre a permanência nos postos de comando da Casa.</p><h2>Próximos passos e eleição dos dirigentes</h2><p>Com a promulgação da norma, oito dos nove atuais integrantes da Mesa Diretora que conseguiram reeleição nas urnas ficam aptos a disputar cargos diretivos para o biênio inicial da nova legislatura. A definição dos nomes que ocuparão as funções na Mesa Diretora ocorrerá no dia 6 de janeiro, data em que os parlamentares tomarão posse de seus mandatos.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Aprovação ocorreu por 15 votos a 1 em segundo turno.</li><li>A norma retoma a redação original da Lei Orgânica anterior a 2024.</li><li>A escolha dos novos membros da Mesa Diretora ocorrerá em 6 de janeiro.</li></ul></aside>",
-      "slug": "camara-legislativa-do-distrito-federal-aprova-reeleicao-na-mesa-d-04f16ea4",
-      "pagina_local": "camara-legislativa-do-distrito-federal-aprova-reeleicao-na-mesa-d-04f16ea4.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/cldf-aprova-reeleicao-de-membros-da-mesa-diretora",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-12T10:58:07.568363+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
