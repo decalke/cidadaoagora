@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-29T17:44:58.683777+00:00",
+  "ultima_atualizacao": "2026-11-30T00:04:30.707176+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Operação Compliance Zero cumpre mandado de prisão preventiva",
+      "resumo": "A Polícia Federal executou uma ordem de prisão preventiva na undécima etapa da Operação Compliance Zero. A ação decorreu do descumprimento de obrigações cautelares estabelecidas anteriormente.",
+      "corpo_html": "<h2>Cumprimento da ordem judicial</h2><p>Um mandado de prisão preventiva foi executado pela Polícia Federal no sábado, correspondente à undécima fase da Operação Compliance Zero. A medida foi validada pelo presidente do Supremo Tribunal Federal, ministro Edson Fachin, motivada pelo descumprimento de exigências cautelares impostas previamente ao investigado, cuja identidade não foi revelada oficialmente pelas autoridades.</p><h2>Investigação e crimes apurados</h2><p>As apurações da Operação Compliance Zero concentram-se em supostas infrações contra o sistema financeiro nacional, além de suspeitas de lavagem de dinheiro e formação de organização criminosa. As movimentações financeiras investigadas estão associadas ao Banco Master, instituição que teve a liquidação decretada pelo Banco Central no ano de 2025, incluindo também análises sobre a tentativa de compra pelo Banco de Brasília.</p><h2>Tramitação no Supremo Tribunal Federal</h2><p>Os procedimentos investigatórios relacionados ao caso passaram a ser supervisionados pela Suprema Corte após a decisão de transferir os processos que tramitavam no Tribunal Regional Federal da 1ª Região. As determinações cautelares foram solicitadas pela Procuradoria-Geral da República com a finalidade de proteger provas e assegurar a regularidade das apurações em andamento.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Prisão autorizada pelo presidente do Supremo Tribunal Federal, ministro Edson Fachin.</li><li>Investigação apura crimes como organização criminosa, lavagem de dinheiro e infrações financeiras.</li><li>Processos relacionados ao Banco Master foram transferidos para o STF em dezembro de 2025.</li></ul></aside>",
+      "slug": "operacao-compliance-zero-cumpre-mandado-de-prisao-preventiva-e993471c",
+      "pagina_local": "operacao-compliance-zero-cumpre-mandado-de-prisao-preventiva-e993471c.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-11-30T00:04:27.704018+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Especialista avalia criação do Ministério da Segurança Pública e desafios para estados",
+      "resumo": "A criação do Ministério da Segurança Pública é vista como uma oportunidade de coordenar ações contra o crime organizado e padronizar dados em conjunto com os estados. O tema foi debatido em evento acadêmico que também abordou a importância de políticas antirracistas e a atuação do Judiciário.",
+      "corpo_html": "<h2>O papel do novo ministério e a adesão dos estados</h2><p>A diretora e fundadora do Instituto Fogo Cruzado, Cecília Olliveira, avalia que o Ministério da Segurança Pública representa a chance de enfrentar o crime organizado e corrigir problemas históricos nos territórios. Durante evento realizado pelo Núcleo de Pesquisa Dara Dados, da Universidade do Rio de Janeiro, a especialista pontuou que o plano nacional exigirá articulação com governadores para superar divergências e padronizar informações sobre homicídios e mortes decorrentes de intervenções do Estado.</p><h2>Críticas e resistências federativas</h2><p>A proposta de criação da pasta levantou reações críticas de governadores, a exemplo de Tarcísio de Freitas, de São Paulo, e Jerônimo Rodrigues, da Bahia. As resistências se concentraram no dispositivo que confere à União a elaboração de um plano nacional de segurança pública a ser observado por estados e Distrito Federal. O combate ao crime organizado constitui uma das principais metas da PEC que entra em vigor no fim do mês.</p><h2>Políticas antirracistas e atuação do Judiciário</h2><p>Participantes do evento debateram a necessidade de pautar a segurança pública e a justiça sob a perspectiva racial, uma vez que a população negra concentra as maiores taxas de vitimização. Foram destacadas decisões do Supremo Tribunal Federal e os desafios institucionais para ampliar a equidade racial, incluindo restrições orçamentárias e a baixa representatividade de pessoas negras nas instâncias de decisão e no próprio Poder Judiciário.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A PEC da Segurança Pública foi aprovada no início de novembro pelo Congresso Nacional.</li><li>O novo ministério terá o desafio de coordenar políticas públicas em diálogo com governadores de diferentes espectros.</li><li>Especialistas apontam a necessidade de padronização de dados sobre homicídios e mortes causadas por agentes do Estado.</li></ul></aside>",
+      "slug": "especialista-avalia-criacao-do-ministerio-da-seguranca-publica-e--85f0be25",
+      "pagina_local": "especialista-avalia-criacao-do-ministerio-da-seguranca-publica-e--85f0be25.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-seguranca-e-chance-de-fazer-direito-diz-especialista",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/comercio.webp",
+      "coletado_em": "2026-11-30T00:04:14.845909+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Prisão preventiva do jogador David Corrêa é mantida pela Justiça",
       "resumo": "A Justiça manteve a prisão preventiva do atacante David Corrêa da Fonseca após audiência de custódia realizada no Rio de Janeiro. O atleta é investigado por suspeita de tentativa de interferir nas investigações e coagir testemunhas.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/instituicoes.webp",
       "coletado_em": "2026-11-13T00:16:00.164882+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Declarações presidenciais sobre a autoridade climática do Brasil na agenda ambiental global",
-      "resumo": "O presidente Luiz Inácio Lula da Silva afirmou que o país possui ampla autoridade para discutir pautas ambientais e climáticas internacionais. Representantes de movimentos sociais e de povos originários também apresentaram demandas por financiamento e participação ativa em conferências.",
-      "corpo_html": "<h2>Posicionamento sobre autoridade ambiental</h2><p>Durante evento com a sociedade civil na 31ª Conferência das Nações Unidas sobre Mudanças Climáticas, o chefe do Executivo declarou que nenhum território no planeta possui mais autoridade que o país para abordar o clima e a preservação ambiental. O governante pontuou que o compromisso firmado em relação ao desmatamento zero foi assumido com a própria consciência nacional e não com nações estrangeiras.</p><h2>Abordagem sobre investimentos e financiamento</h2><p>Ao mencionar o mecanismo financeiro voltado para florestas tropicais, o presidente ressaltou que a iniciativa não representa pedido de doações, mas sim uma proposta de investimento com retorno financeiro para os colaboradores, destinando parte dos recursos aos países detentores de áreas florestais.</p><h2>Demandas de juventude e povos indígenas</h2><p>Porta-vozes da sociedade civil participaram da reunião para reivindicar prioridade política em compromissos climáticos. A representação da juventude pediu inclusão remunerada na execução de projetos. Já o movimento indígena defendeu a presença constante em eventos internacionais, a demarcação e desintrusão de territórios originários e a garantia de financiamento direto para a conservação da biodiversidade.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O presidente pontuou que o Brasil possui planejamento pronto para a pauta ambiental.</li><li>O compromisso com o desmatamento zero foi definido como um pacto com a consciência nacional.</li><li>Lideranças indígenas e de jovens cobraram investimento direto e demarcação de terras.</li></ul></aside>",
-      "slug": "declaracoes-presidenciais-sobre-a-autoridade-climatica-do-brasil--e7bca5bb",
-      "pagina_local": "declaracoes-presidenciais-sobre-a-autoridade-climatica-do-brasil--e7bca5bb.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-nenhum-pais-tem-mais-autoridade-para-tratar-de-clima-que-brasil",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/clima-brasil.webp",
-      "coletado_em": "2026-11-13T00:15:39.858334+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Conselho da Justiça Federal retira pedido de crédito suplementar para gratificações",
-      "resumo": "O presidente do Conselho da Justiça Federal desistiu de solicitar crédito extra para quitar verbas indenizatórias e gratificações de magistrados. A medida foi tomada após a identificação de novas receitas e adequações nas contas do órgão.",
-      "corpo_html": "<h2>Cancelamento do pedido de recursos</h2><p>O presidente do Conselho da Justiça Federal informou formalmente a desistência de requerer crédito extra para o pagamento de verbas indenizatórias e gratificações adicionais aos vencimentos dos magistrados. A comunicação foi enviada por meio de ofício.</p><h2>Motivação financeira</h2><p>A mudança de posição ocorreu devido ao surgimento de novos aportes de receitas e adequações orçamentárias características do final do ano. Com empenhos e despesas não efetuadas, a reanálise das contas apontou que o Judiciário possui verbas próprias para os pagamentos.</p><h2>Contexto das solicitações</h2><p>A solicitação anterior de recursos adicionais havia gerado repercussão e questionamentos por parte da Advocacia-Geral da União junto ao Supremo Tribunal Federal, em meio a discussões sobre o teto remuneratório e os limites para gratificações e adicionais na magistratura.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Desistência de crédito extra no valor de R$ 208,9 milhões</li><li>Justificativa baseada no surgimento de novos aportes de receitas</li><li>Questionamentos anteriores feitos pela Advocacia-Geral da União</li></ul></aside>",
-      "slug": "conselho-da-justica-federal-retira-pedido-de-credito-suplementar--6e2bdb64",
-      "pagina_local": "conselho-da-justica-federal-retira-pedido-de-credito-suplementar--6e2bdb64.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/justica-federal-desiste-de-r-209-mi-extra-para-pagar-penduricalhos",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-12T10:58:47.973693+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
