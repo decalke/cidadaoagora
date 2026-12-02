@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-11-30T21:22:05.789788+00:00",
+  "ultima_atualizacao": "2026-12-02T08:57:52.366088+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Polícia Federal deflagra operação contra organização suspeita de fraudes com criptomoedas",
+      "resumo": "Uma operação da Polícia Federal cumpriu 65 mandados de busca e apreensão em diversos estados e no Distrito Federal para investigar uma organização suspeita de captação irregular de recursos e fraudes com ativos virtuais. A investigação aponta o uso de uma rede empresarial para ofertar produtos financeiros sem autorização e com promessas de alta rentabilidade.",
+      "corpo_html": "<h2>Detalhes da operação policial</h2><p>A Polícia Federal deflagrou a operação com o objetivo de desarticular um grupo suspeito de atuar na captação irregular de recursos de investidores e em fraudes com criptomoedas. Foram cumpridos 65 mandados de busca e apreensão em cidades do Paraná, Santa Catarina, São Paulo, Espírito Santo e no Distrito Federal. O Juízo de Garantias da 9ª Vara Federal de Curitiba determinou medidas de bloqueio patrimonial contra os investigados e empresas vinculadas.</p><h2>Funcionamento do esquema e investigados</h2><p>Segundo as autoridades, a organização estruturou uma rede empresarial para oferecer investimentos em criptoativos sem registro na Comissão de Valores Mobiliários. Os produtos prometiam retornos mensais elevados e constantes. A investigação aponta indícios de funcionamento semelhante a um esquema do tipo Ponzi, dependendo da entrada de novos recursos para pagar compromissos anteriores, além de suspeitas de lavagem de capitais. Entre as empresas investigadas está a OnilX, que manteve contrato de consultoria com a empresa do ex-ministro Paulo Guedes. A Justiça Federal em Curitiba negou pedidos de busca, apreensão e bloqueio de bens contra o ex-ministro e sua empresa, cuja defesa afirmou ter prestado serviços dentro da legalidade.</p><h2>Apreensões e próximos passos</h2><p>Durante as diligências, foram apreendidos bens de elevado valor, incluindo imóveis, veículos de luxo e uma aeronave, adquiridos por integrantes da organização e familiares. A investigação busca aprofundar a apuração sobre os crimes de organização criminosa, lavagem de capitais, crimes contra o Sistema Financeiro Nacional e estelionato com ativos virtuais, além de preservar provas e buscar a recuperação de ativos para as vítimas.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Cumprimento de 65 mandados de busca e apreensão em 19 cidades de quatro estados e no Distrito Federal.</li><li>Investigação aponta indícios de esquema do tipo Ponzi e lavagem de dinheiro por meio de criptoativos.</li><li>Ex-ministro Paulo Guedes foi investigado por meio de sua empresa, mas a Justiça negou pedidos de busca e bloqueio contra ele.</li></ul></aside>",
+      "slug": "policia-federal-deflagra-operacao-contra-organizacao-suspeita-de--ed848b17",
+      "pagina_local": "policia-federal-deflagra-operacao-contra-organizacao-suspeita-de--ed848b17.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-investiga-organizacao-por-fraudes-com-criptomoedas",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-02T08:55:59.386946+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Presidente Lula comparece ao velório do ex-presidente do Senado Eunício Oliveira em Brasília",
+      "resumo": "O presidente Luiz Inácio Lula da Silva esteve presente no velório do ex-presidente do Senado Eunício Oliveira, realizado no Congresso Nacional. O político cearense faleceu aos 74 anos após enfrentar tratamento de saúde nos últimos meses.",
+      "corpo_html": "<h2>Despedida no Congresso Nacional</h2><p>O presidente Luiz Inácio Lula da Silva compareceu ao Salão Negro do Congresso Nacional para prestar suas homenagens ao ex-presidente do Senado, Eunício Oliveira. Durante a visita, o chefe do Executivo conversou com os familiares do político cearense, incluindo a esposa Mônica Paes de Andrade e o filho Rodrigo Antônio Paes de Andrade. O falecimento ocorreu no último domingo, aos 74 anos.</p><h2>Trajetória pública e homenagens</h2><p>Por meio de manifestação pública, Lula pontuou a relevância da atuação do parlamentar nos debates nacionais e ressaltou o histórico de diálogo respeitoso mantido entre ambos ao longo dos anos. Eunício Oliveira exerceu quatro mandatos como deputado federal pelo MDB, chefiou o Ministério da Ciência e Tecnologia entre 2004 e 2005 e liderou o Senado Federal no período de 2017 a 2019.</p><h2>Presenças institucionais e sepultamento</h2><p>A cerimônia fúnebre contou com a participação de várias lideranças políticas, entre as quais os presidentes da Câmara dos Deputados, Hugo Motta, e do Senado Federal, Davi Alcolumbre. O político lidava com um tratamento prolongado contra leucemia e mielodisplasia. O sepultamento do corpo foi agendado para a tarde no cemitério Campo da Esperança, localizado na capital federal.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Lula compareceu ao Salão Negro do Congresso Nacional nesta terça-feira.</li><li>O velório reuniu autoridades como os presidentes da Câmara e do Senado.</li><li>O sepultamento foi programado para a tarde no cemitério Campo da Esperança.</li></ul></aside>",
+      "slug": "presidente-lula-comparece-ao-velorio-do-ex-presidente-do-senado-e-1169985d",
+      "pagina_local": "presidente-lula-comparece-ao-velorio-do-ex-presidente-do-senado-e-1169985d.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-02T08:55:47.665941+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Acordo judicial encerra processo contra deputada estadual sobre assédio eleitoral",
       "resumo": "A parlamentar fechou um acordo com o Ministério Público do Trabalho para encerrar uma ação judicial relacionada a publicações em redes sociais após as eleições. O entendimento prevê o pagamento de um valor destinado ao Fundo de Amparo ao Trabalhador e o cumprimento de prazos específicos.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/justica.webp",
       "coletado_em": "2026-11-13T07:53:55.654305+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Senado aprova texto-base de projeto de ajuste fiscal do governo",
-      "resumo": "O Senado aprovou o texto-base do projeto de ajuste fiscal do governo com previsão de economia nas contas públicas. A proposta segue agora para análise de destaques e posterior envio à Câmara dos Deputados.",
-      "corpo_html": "<h2>Votação e Tramitação</h2><p>O Senado aprovou nesta quinta-feira o texto-base do projeto de ajuste fiscal após quase quatro horas de votação. O requerimento de urgência foi aprovado por 40 votos a 38, permitindo a análise direta no plenário. Os destaques serão analisados posteriormente, com previsão para terça-feira, e o projeto seguirá para a Câmara dos Deputados.</p><h2>Medidas e Projeções</h2><p>O projeto prevê uma redução linear de 10% nos benefícios tributários, com exceções para áreas como folha de pagamentos, tecnologia da informação, semicondutores e isenção de veículos para pessoas com deficiência e autistas. A proposta também reduz o limite de crescimento das despesas em anos de contenção fiscal, retira receitas extraordinárias de exportações de petróleo do piso da saúde até 2030, estabelece prazo de 120 dias para regulamentar pagamentos acima do teto do funcionalismo público de R$ 46,3 mil, e flexibiliza despesas de até R$ 10,5 bilhões para subsídios ao diesel em 2026.</p><h2>Justificativa e Contexto</h2><p>O governo defende que o pacote é necessário para conter despesas, ampliar a arrecadação e abrir espaço no Orçamento de 2027 para a meta de superávit primário de 0,5% do PIB, o que equivale a R$ 73,2 bilhões. A oposição criticou a rapidez da tramitação e classificou a medida como aumento de impostos. A discussão acontece em um cenário de preocupação com a trajetória da dívida pública, que atinge cerca de 83% do Produto Interno Bruto.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Aprovação do texto-base por 45 votos a 31 no Senado.</li><li>Economia estimada entre R$ 50 bilhões e R$ 60 bilhões em 2027.</li><li>Dívida pública brasileira estimada em R$ 11,1 trilhões, equivalente a cerca de 83% do PIB.</li></ul></aside>",
-      "slug": "senado-aprova-texto-base-de-projeto-de-ajuste-fiscal-do-governo-711ae7d5",
-      "pagina_local": "senado-aprova-texto-base-de-projeto-de-ajuste-fiscal-do-governo-711ae7d5.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/senado-aprova-texto-base-de-pacote-que-preve-economia-de-ate-r-60-bi",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-13T07:53:42.751524+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Emissao da Carteira de Identidade Nacional alcanca quase 70 milhoes de pessoas",
-      "resumo": "Quase 70 milhoes de cidadaos ja emitiram a nova Carteira de Identidade Nacional, que adota o Cadastro de Pessoa Fisica como numero unico. A meta do governo federal e universalizar a emissao do documento ate o final de 2030.",
-      "corpo_html": "<h2>Substituicao do Registro Geral</h2><p>A nova Carteira de Identidade Nacional utiliza o Cadastro de Pessoa Fisica como numero unico e possui validade em todo o territorio nacional. O modelo anterior tem validade prevista ate 28 de fevereiro de 2032. O objetivo da pasta responsavel e antecipar a universalizacao do documento para todos os brasileiros ate o final de 2030.</p><h2>Comunicacao institucional e seguranca</h2><p>O governo federal enviou mais de 120 milhoes de mensagens verificadas via aplicativo de mensagens para usuarios da plataforma Gov.br. As comunicacoes trazem avisos personalizados sobre beneficios e exames. A administracao federal esclarece que nao sao enviadas mensagens solicitando atualizacao cadastral, senhas, codigos de verificacao ou pagamento de taxas.</p><h2>Novas ferramentas tecnologicas</h2><p>Esta prevista a lancamento de uma ferramenta de inteligencia artificial transacional destinada a facilitar o cadastro de microempreendedores individuais e agricultores familiares no programa Contrata Mais Brasil. A plataforma conecta agentes publicos a prestadores locais para fornecimento de servicos e alimentos, registrando valores superiores a R$ 100 milhoes em contratações.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O documento substitui gradualmente o antigo Registro Geral em todo o pais.</li><li>A validade do modelo anterior estende-se ate 28 de fevereiro de 2032.</li><li>A estrategia federal utiliza comunicacao digital para avisos institucionais e servicos.</li></ul></aside>",
-      "slug": "emissao-da-carteira-de-identidade-nacional-alcanca-quase-70-milho-f2a463d0",
-      "pagina_local": "emissao-da-carteira-de-identidade-nacional-alcanca-quase-70-milho-f2a463d0.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/quase-70-milhoes-ja-emitiram-nova-carteira-de-identidade-nacional",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-13T00:16:17.882193+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
