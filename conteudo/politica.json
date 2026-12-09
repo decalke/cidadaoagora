@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-08T20:23:54.713434+00:00",
+  "ultima_atualizacao": "2026-12-09T05:40:47.024281+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Comissão da Câmara aprova texto base da PEC que altera a maioridade penal para 16 anos",
+      "resumo": "Uma comissão especial da Câmara dos Deputados aprovou a proposta que reduz a maioridade penal para 16 anos em todos os tipos de crimes. O texto segue para análise em plenário e ainda precisará passar por regulamentação posterior caso seja aprovado.",
+      "corpo_html": "<h2>Tramitação e regras propostas</h2><p>A Proposta de Emenda Constitucional foi aprovada em comissão especial e está pronta para votação em plenário. O texto altera o Artigo 228 da Constituição Federal para reduzir a idade penal para todos os tipos de crimes, estabelecendo condições específicas para jovens de 16 e 17 anos. O cumprimento de pena deverá ocorrer em estabelecimentos prisionais separados dos adultos, com tratamento menos gravoso.</p><h2>Prazos e regulamentação</h2><p>Caso a medida seja aprovada pelo Congresso Nacional, os parâmetros de aplicação e execução da pena deverão ser definidos em uma lei própria no prazo de até 180 dias. Enquanto essa legislação não for votada, continuam em vigor as regras atuais da maioridade penal aos 18 anos e as medidas socioeducativas do Estatuto da Criança e do Adolescente.</p><h2>Debates e divergências</h2><p>A proposta gerou divergências entre parlamentares durante a sessão na comissão especial. Defensores argumentam que a medida serve como fator inibitório para crimes e alinha o país a práticas internacionais. Por outro lado, parlamentares contrários apontam riscos de retrocesso em relação aos direitos da infância e da juventude estabelecidos na legislação atual.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A proposta prevê condições diferenciadas de cumprimento de pena para jovens de 16 e 17 anos em estabelecimentos separados.</li><li>O texto substitutivo consolida propostas similares que tramitavam na Casa e altera o Artigo 228 da Constituição Federal.</li><li>A tramitação na Câmara depende de inclusão em pauta pelo presidente da Casa, enquanto o Senado aguarda a decisão dos deputados.</li></ul></aside>",
+      "slug": "comissao-da-camara-aprova-texto-base-da-pec-que-altera-a-maiorida-58f14b60",
+      "pagina_local": "comissao-da-camara-aprova-texto-base-da-pec-que-altera-a-maiorida-58f14b60.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-09T05:40:38.006138+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Câmara aprova regime de urgência para projeto de lei do pacote fiscal que taxa grandes plataformas digitais",
+      "resumo": "O plenário da Câmara dos Deputados aprovou o regime de urgência para o projeto de lei que integra o pacote fiscal do governo federal com foco em tributações. A proposta prevê a taxação de grandes empresas de tecnologia, elevação da contribuição sobre o lucro de bancos e mudanças no imposto de renda para produtores rurais.",
+      "corpo_html": "<h2>Tramitação e votação na Câmara</h2><p>O plenário da Câmara dos Deputados aprovou o regime de urgência para o projeto de lei 6155/2026, apresentado como parte do novo pacote fiscal do governo federal. A urgência dispensa prazos de análise e a passagem por comissões, permitindo a votação direta em plenário. O pedido foi apresentado pelo líder do governo na Casa e contou com relatoria atribuída a deputado federal.</p><h2>Medidas de tributação propostas</h2><p>A proposta institui a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais com alíquota de 5% sobre a receita bruta em atividades específicas para empresas com faturamento global superior a R$ 3 bilhões. O texto também eleva a Contribuição Social sobre o Lucro Líquido dos bancos de 20% para 25% e estabelece um Imposto de Renda mínimo de 10% para produtores rurais com rendimento anual superior a R$ 600 mil.</p><h2>Contexto do pacote fiscal</h2><p>O plano anunciado envolve medidas para conter despesas e ampliar investimentos públicos, com projeção de economia estimada em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030. O conjunto de ações abrange tramitação de projeto de lei, Proposta de Emenda Constitucional no Senado e previsão de decreto presidencial sobre aplicações financeiras.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Aprovação do regime de urgência ocorreu com 318 votos favoráveis e 153 contrários na Câmara.</li><li>O projeto prevê a criação da Cide-Digital com alíquota de 5% sobre a receita bruta de empresas com faturamento global acima de R$ 3 bilhões.</li><li>O pacote fiscal global do governo estima impacto de R$ 18 bilhões em novas receitas para 2027 e redução de despesas.</li></ul></aside>",
+      "slug": "camara-aprova-regime-de-urgencia-para-projeto-de-lei-do-pacote-fi-6c174a0f",
+      "pagina_local": "camara-aprova-regime-de-urgencia-para-projeto-de-lei-do-pacote-fi-6c174a0f.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-09T05:40:08.142787+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Comissão da Câmara analisa parecer sobre a redução da maioridade penal",
       "resumo": "Uma comissão especial da Câmara dos Deputados reúne-se nesta terça-feira para debater e votar o parecer sobre propostas de alteração na maioridade penal. As medidas em tramitação abordam diferentes faixas etárias e condições específicas para o cumprimento de penas ou medidas socioeducativas.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/instituicoes.webp",
       "coletado_em": "2026-11-20T03:07:10.779762+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Supremo Tribunal Federal avalia julgamento da Lei da Dosimetria",
-      "resumo": "O presidente do Supremo Tribunal Federal indicou que a validade da lei de redução de penas pode ser julgada ainda neste ano. A definição da data depende da liberação do processo pelo relator da matéria.",
-      "corpo_html": "<h2>Possibilidade de pauta no STF</h2><p>O presidente do Supremo Tribunal Federal mencionou a possibilidade de a Corte analisar neste ano a validade da legislação que altera penas de condenados pelos eventos de 8 de janeiro de 2023. A tramitação para inclusão em pauta depende de o ministro relator liberar o processo.</p><h2>Articulação legislativa</h2><p>Os líderes da Câmara dos Deputados e do Senado Federal realizaram uma reunião com o relator do caso. Na ocasião, defenderam que o magistrado libere o processo para análise do plenário do tribunal.</p><h2>Contexto da suspensão</h2><p>A aplicação da norma havia sido suspensa pelo relator em maio deste ano, após análise de um caso específico de condenação. A decisão ocorreu devido à existência de ações no tribunal que contestam a validade da legislação promulgada após o Congresso derrubar um veto presidencial.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Julgamento depende de liberação do relator</li><li>Norma reduz penas de condenados por atos de 8 de janeiro</li><li>Presidentes da Câmara e do Senado se reuniram com o relator</li></ul></aside>",
-      "slug": "supremo-tribunal-federal-avalia-julgamento-da-lei-da-dosimetria-7872b070",
-      "pagina_local": "supremo-tribunal-federal-avalia-julgamento-da-lei-da-dosimetria-7872b070.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-sinaliza-que-stf-pode-julgar-lei-da-dosimetria-neste-ano",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-19T21:29:23.928252+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Operação policial investiga esquema de apostas e bloqueia bilhões",
-      "resumo": "Autoridades federais deflagraram uma operação conjunta nesta quarta-feira para apurar irregularidades na exploração de apostas de quota fixa. A ação resultou no bloqueio de ativos financeiros e no cumprimento de mandados em vários estados do país.",
-      "corpo_html": "<h2>Investigação e alvos</h2><p>A Polícia Federal, o Ministério Público Federal e a Receita Federal deflagraram a Operação Cash Out para apurar a exploração ilegal de apostas de quota fixa, conhecidas como bets. A ação envolveu 59 mandados de busca e apreensão cumpridos em Pernambuco, São Paulo, Rio de Janeiro, Paraná e Santa Catarina, mobilizando 140 policiais federais, além de integrantes do Ministério Público Federal e servidores da Receita Federal.</p><h2>Movimentações financeiras</h2><p>Segundo as apurações, o grupo operou plataformas voltadas ao público brasileiro entre 2020 e 2024 por meio de empresas irregulares no país ligadas a uma pessoa jurídica em Curaçao. Os investigadores apontam a remessa de mais de 500 milhões de euros ao exterior, a reinternalização de valores por instituições de pagamento, operações de câmbio superiores a 1 bilhão de euros entre setembro de 2022 e novembro de 2024, remessas de cerca de US$ 26,7 milhões e a manutenção de mais de 129 milhões de euros no exterior sem declaração.</p><h2>Medidas patrimoniais e crimes apurados</h2><p>A Justiça determinou o bloqueio de cerca de R$ 2,3 bilhões e medidas para atingir o patrimônio, incluindo a apreensão de cinco aeronaves, um iate avaliado em R$ 40 milhões e 14 veículos de luxo. Também foram alvos apartamentos na orla de Boa Viagem, no Recife, uma cobertura em São Paulo comprada por R$ 42 milhões e uma residência de R$ 100 milhões. A Receita Federal instaurou 12 procedimentos fiscais. Os investigados podem responder por exploração ilegal de jogos, organização criminosa, evasão de divisas, manutenção de recursos no exterior sem declaração, sonegação fiscal, lavagem de dinheiro e falsidade ideológica.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Cumprimento de 59 mandados de busca e apreensão em cinco estados.</li><li>Bloqueio de cerca de R$ 2,3 bilhões em ativos financeiros.</li><li>Apreensão de aeronaves, iate de luxo, veículos e imóveis de alto valor.</li></ul></aside>",
-      "slug": "operacao-policial-investiga-esquema-de-apostas-e-bloqueia-bilhoes-e8c77802",
-      "pagina_local": "operacao-policial-investiga-esquema-de-apostas-e-bloqueia-bilhoes-e8c77802.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/operacao-cash-out-investiga-esquema-de-bets-e-bloqueia-r-23-bilhoes",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-19T21:29:01.789294+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
