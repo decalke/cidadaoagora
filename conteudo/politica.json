@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-10T09:31:05.214323+00:00",
+  "ultima_atualizacao": "2026-12-11T03:22:43.295743+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,57 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Governo anuncia envio de projeto para regulamentar remunerações acima do teto constitucional",
+      "resumo": "O presidente Luiz Inácio Lula da Silva anunciou que enviará ao Congresso Nacional uma proposta para tratar dos supersalários no setor público. A declaração ocorreu em Brasília durante a cerimônia de diplomação da chapa presidencial.",
+      "corpo_html": "<h2>Regulamentação de remunerações</h2><p>O presidente Luiz Inácio Lula da Silva afirmou que encaminhará ao Congresso Nacional uma proposta voltada para a regulação dos valores que excedem o teto constitucional no serviço público. O limite atual está estabelecido em R$ 46.366,19 por mês, valor correspondente à remuneração dos ministros do Supremo Tribunal Federal. O tema já havia sido abordado em projeto de ajuste fiscal aprovado pelo Parlamento, que estabeleceu um prazo de 60 dias para a regulamentação por meio de legislação específica.</p><h2>Diplomação no Tribunal Superior Eleitoral</h2><p>O presidente e o vice-presidente Geraldo Alckmin receberam a diplomação em cerimônia conduzida pelo presidente do Tribunal Superior Eleitoral, ministro Kassio Nunes Marques. O ato contou com centenas de convidados e marca a conclusão do processo eleitoral, habilitando a chapa para a posse perante o Congresso Nacional agendada para o dia 5 de janeiro de 2027.</p><h2>Pronunciamento e trajetória</h2><p>Durante discurso improvisado após a solenidade, o presidente relembrou passagens de sua trajetória pessoal e política, mencionando sua saída de Garanhuns, em Pernambuco, e a atuação no movimento sindical dos metalúrgicos a partir da década de 1970. Na ocasião da cerimônia, ele utilizava óculos escuros devido a uma cirurgia plástica nas pálpebras inferiores realizada no final de semana anterior.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Envio de projeto sobre supersalários ao Congresso Nacional</li><li>Teto constitucional atual fixado em R$ 46.366,19 mensais</li><li>Diplomação realizada no Tribunal Superior Eleitoral em Brasília</li></ul></aside>",
+      "slug": "governo-anuncia-envio-de-projeto-para-regulamentar-remuneracoes-a-b4c1865f",
+      "pagina_local": "governo-anuncia-envio-de-projeto-para-regulamentar-remuneracoes-a-b4c1865f.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-11T03:22:40.292905+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Diplomação de Lula e Alckmin destaca atuação da Justiça Eleitoral e diálogo democrático",
+      "resumo": "O presidente do Tribunal Superior Eleitoral, ministro Kassio Nunes Marques, discursou na diplomação do presidente Luiz Inácio Lula da Silva e do vice Geraldo Alckmin. A solenidade abordou a atuação do tribunal, a adoção de estratégias para o ambiente digital e a redução das abstenções.",
+      "corpo_html": "<h2>Pronunciamento na diplomação</h2><p>Durante a cerimônia de diplomação, o ministro pontuou que o chefe do Executivo federal possui histórico de participação em sete disputas e vitória em quatro. O magistrado também mencionou a capacidade de diálogo e a experiência necessária para a condução do país perante desafios econômicos e geopolíticos mundiais. Sobre o vice-presidente, o discurso ressaltou a gestão eficiente e a busca por consensos na administração pública.</p><h2>Atuação do Tribunal Superior Eleitoral</h2><p>A condução do processo eleitoral envolveu interlocução com agremiações partidárias, advogados e entidades da sociedade civil, resultando em um termo de parceria sobre o sistema eletrônico. O tribunal realizou reuniões com representantes de empresas de tecnologia, criou uma sala de crise para agilizar a comunicação e promoveu capacitação de magistrados voltada para decisões judiciais sobre o ambiente da internet.</p><h2>Participação dos eleitores e abstenções</h2><p>O segundo turno da eleição presidencial registrou o menor índice de abstenção desde 2006. As ausências caíram de 33.469.244 eleitores no primeiro turno para 30.509.005 no segundo, representando respectivamente 21,08% e 19,22% do universo de 158.745.502 eleitores aptos. A gratuidade do transporte público nos dias de votação foi apontada como um fator que contribuiu para melhorar o comparecimento às urnas.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Ministro destacou o histórico e a experiência de Luiz Inácio Lula da Silva e Geraldo Alckmin.</li><li>Tribunal Superior Eleitoral adotou medidas para o enfrentamento de ilícitos em plataformas digitais.</li><li>O segundo turno registrou queda nas abstenções e contou com a iniciativa de gratuidade no transporte público.</li></ul></aside>",
+      "slug": "diplomacao-de-lula-e-alckmin-destaca-atuacao-da-justica-eleitoral-5b6c6b16",
+      "pagina_local": "diplomacao-de-lula-e-alckmin-destaca-atuacao-da-justica-eleitoral-5b6c6b16.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-11T03:22:22.096432+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Câmara dos Deputados inicia análise da Proposta de Emenda à Constituição sobre o ajuste fiscal",
+      "resumo": "A Câmara dos Deputados iniciou a tramitação da Proposta de Emenda à Constituição (PEC) 26/2026, que altera regras fiscais, orçamentárias e administrativas em cenários de alta da dívida pública. A matéria foi apensada à PEC 287/2016 e gerou debates entre parlamentares quanto ao formato de tramitação.",
+      "corpo_html": "<h2>Tramitação e Debate Parlamentar</h2><p>A Câmara dos Deputados passou a analisar a PEC do ajuste fiscal após a aprovação do texto pelo Senado no início da tarde. A proposta foi apensada à PEC 287/2016, que trata da reforma da Previdência. O presidente da Casa argumentou que a medida confere maior agilidade à votação, evitando a passagem por comissões especiais e pela Comissão de Constituição e Justiça. Parlamentares da base e da oposição questionaram a estratégia, apontando impedimentos para a apresentação de emendas. A presidência defendeu a medida com base no regimento e em precedentes de tramitação.</p><h2>Regras de Ajuste e Redução de Despesas</h2><p>A proposta estabelece gatilhos e mecanismos de contenção de despesas acionados caso a relação entre a dívida pública e o Produto Interno Bruto (PIB) aumente em relação ao ano anterior. Entre as medidas previstas, consta a redução do limite de crescimento das despesas públicas para 1,8% ao ano acima da inflação, caso a dívida continue subindo. O governo estima uma redução anual de despesas de pelo menos R$ 78,4 bilhões. O texto determina a diminuição de 30% nas despesas de custeio definidas na LDO, com exceção da saúde e da educação, além de cortes de 30% no Fundo Eleitoral e de 10% nas emendas parlamentares individuais, de bancada e de comissão.</p><h2>Modificações e Retiradas do Relatório</h2><p>O relator incluiu na matéria a possibilidade de financiamento de campanhas por pessoas jurídicas nos anos em que houver crescimento da dívida pública em relação ao PIB. O texto também cria um fundo de investimentos estruturantes e um programa para combater fraudes em benefícios. Durante a sessão, o relator retirou trechos que tratavam da escala 5x2, da obrigação de usar metade da economia para equilibrar as contas públicas e da utilização de recursos do Fundeb para despesas com alimentação e transporte escolar. Foram mantidas diretrizes para matrículas em tempo integral e a permissão para contratação de servidores dentro dos limites legais.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O texto foi aprovado pelo Senado e apensado à PEC 287/2016 na Câmara dos Deputados.</li><li>A proposta prevê redução de despesas administrativas, de emendas parlamentares e de fundos públicos.</li><li>O relator retirou pontos polêmicos da matéria, como alterações na escala de trabalho e no uso do Fundeb.</li></ul></aside>",
+      "slug": "camara-dos-deputados-inicia-analise-da-proposta-de-emenda-a-const-09e13e46",
+      "pagina_local": "camara-dos-deputados-inicia-analise-da-proposta-de-emenda-a-const-09e13e46.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-11T03:22:04.608617+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Comissão do Senado aprova alíquota de 10,5% para a Contribuição sobre Bens e Serviços para o ano de 2027",
       "resumo": "A Comissão de Assuntos Econômicos do Senado aprovou a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços, que começará a valer em 2027. O texto aprovado, que substitui PIS, Cofins e parte do Imposto sobre Produtos Industrializados, ainda precisa passar pela votação no plenário da Casa.",
@@ -1791,57 +1842,6 @@
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.6-flash",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Supremo Tribunal Federal mantém a prisão preventiva do ex-banqueiro Daniel Vorcaro",
-      "resumo": "O presidente do STF, Edson Fachin, rejeitou o pedido de soltura apresentado pela defesa de Daniel Vorcaro. A decisão acompanha o entendimento da Procuradoria-Geral da República sobre a necessidade da medida cautelar.",
-      "corpo_html": "<h2>Decisão do STF</h2><p>O presidente do Supremo Tribunal Federal, Edson Fachin, rejeitou nesta sexta-feira (20) o pedido de soltura protocolado pela defesa de Daniel Vorcaro. O ex-banqueiro permanece no presídio da Papudinha, no Distrito Federal, onde está detido desde março deste ano. A manutenção da prisão preventiva atende ao parecer contrário à soltura apresentado pelo procurador-geral da República, Paulo Gonet.</p><h2>Fundamentos da medida</h2><p>Segundo a decisão do ministro, a custódia cautelar é necessária para assegurar o andamento das investigações relacionadas ao caso Master. O magistrado apontou que a posição de destaque e coordenação ocupada pelo investigado na estrutura do grupo, somada à sua capacidade de influência sobre agentes públicos e particulares, justifica a manutenção da medida para evitar interferências no processo.</p><h2>Posicionamento da defesa</h2><p>A Polícia Federal indiciou Vorcaro e mais 14 investigados no início do mês devido a fraudes financeiras envolvendo o Banco Regional de Brasília. Em nota, a defesa criticou o indiciamento e afirmou que a corporação repete a mesma narrativa sem avançar. Os advogados sustentam que as operações com carteiras de créditos irregulares geraram resultados positivos para o banco e que nenhuma perícia oficial constatou prejuízos.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Prisão preventiva mantida pelo presidente do STF nesta sexta-feira</li><li>Defesa apontou que negócios geraram resultados positivos</li><li>Investigação envolve suspeitas de fraudes financeiras</li></ul></aside>",
-      "slug": "supremo-tribunal-federal-mantem-a-prisao-preventiva-do-ex-banquei-ecd7c04d",
-      "pagina_local": "supremo-tribunal-federal-mantem-a-prisao-preventiva-do-ex-banquei-ecd7c04d.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/presidente-do-supremo-mantem-prisao-de-vorcaro",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-20T20:05:38.100938+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Supremo Tribunal Federal instala escultura que representa símbolo da Justiça na tradição iorubá",
-      "resumo": "O Supremo Tribunal Federal incorporou de forma definitiva ao seu acervo a escultura do Oxê de Xangô. A instalação da peça integra as atividades referentes ao Dia Nacional da Consciência Negra.",
-      "corpo_html": "<h2>Cerimônia e Integração ao Acervo</h2><p>O Supremo Tribunal Federal realizou nesta terça-feira (17) a inauguração da escultura do Oxê de Xangô em suas dependências. A peça passa a integrar permanentemente o patrimônio artístico e cultural da instituição após pedidos formalizados por organizações e lideranças religiosas.</p><h2>Origem da Solicitação</h2><p>A inclusão do item no acervo foi requerida ao comando do tribunal pelo Instituto de Defesa dos Direitos das Religiões Afro-Brasileiras juntamente com outras entidades representativas. Os pedidos ocorreram após o entendimento da Corte de que a presença de elementos religiosos em prédios públicos não viola o princípio da laicidade estatal.</p><h2>Significado e Declarações</h2><p>Na cultura iorubá, o artefato representa a busca pela verdade, o equilíbrio e a autoridade ligados a Xangô. Durante o evento de instalação, o presidente da Corte enfatizou que o texto constitucional garante a liberdade de culto e a preservação das liturgias, destacando que o exercício pleno da fé exige convivência harmoniosa e conhecimento mútuo.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Iniciativa inédita realizada na terça-feira (17)</li><li>Escultura ficará permanentemente no acervo da Corte</li><li>Peça foi solicitada por entidades de matriz africana</li></ul></aside>",
-      "slug": "supremo-tribunal-federal-instala-escultura-que-representa-simbolo-5018dcf6",
-      "pagina_local": "supremo-tribunal-federal-instala-escultura-que-representa-simbolo-5018dcf6.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-inaugura-simbolo-da-justica-na-tradicao-ioruba",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-20T11:29:01.195550+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Julgamento da Lei da Dosimetria é marcado no Supremo Tribunal Federal",
-      "resumo": "O ministro Alexandre de Moraes pautou para o dia 4 de dezembro a análise da validade da legislação que modifica o cálculo de penas. A discussão ocorre no plenário virtual da Corte após reuniões com líderes legislativos.",
-      "corpo_html": "<h2>Agendamento da pauta</h2><p>O ministro Alexandre de Moraes, do Supremo Tribunal Federal, definiu a data de 4 de dezembro para a análise sobre a validade da legislação que altera o cálculo das penas de condenados pelos atos de 8 de janeiro de 2023. A definição ocorreu após conversas com os presidentes da Câmara dos Deputados, Hugo Motta, e do Senado, Davi Alcolumbre, que defenderam a liberação do processo para inclusão na pauta do tribunal.</p><h2>Ações em análise</h2><p>O plenário virtual da Corte examinará quatro ações que contestam a Lei 15.402 de 2026, popularmente conhecida como Lei da Dosimetria. A referida norma foi promulgada no dia 8 de maio, depois que o Congresso derrubou o veto do presidente Luiz Inácio Lula da Silva referente à anistia das penalidades aplicadas.</p><h2>Suspensão anterior</h2><p>Anteriormente, o ministro havia suspendido a aplicação da regra ao analisar o caso de uma condenada que pedia a aplicação imediata da norma. O entendimento foi de que a análise dos pedidos de redução precisava aguardar o julgamento das ações que questionam a validade geral do texto no Supremo Tribunal Federal.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Julgamento virtual agendado para o dia 4 de dezembro.</li><li>Quatro ações questionam a Lei 15.402 de 2026.</li><li>Processo liberado após contato de presidentes da Câmara e do Senado.</li></ul></aside>",
-      "slug": "julgamento-da-lei-da-dosimetria-e-marcado-no-supremo-tribunal-fed-c2601d21",
-      "pagina_local": "julgamento-da-lei-da-dosimetria-e-marcado-no-supremo-tribunal-fed-c2601d21.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-pauta-julgamento-da-lei-da-dosimetria-para-o-dia-4-de-dezembro",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-20T11:28:34.934241+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
       "checagem_automatica": true
     }
   ]
