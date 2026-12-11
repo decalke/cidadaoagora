@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-11T03:22:43.295743+00:00",
+  "ultima_atualizacao": "2026-12-11T20:48:06.439281+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,57 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs e bancos",
+      "resumo": "A Câmara dos Deputados finalizou a votação do projeto de lei que estabelece a tributação de grandes empresas de tecnologia e amplia impostos sobre o setor bancário e investimentos financeiros. A iniciativa faz parte do pacote de ajuste fiscal do governo e segue para a sanção da Presidência da República.",
+      "corpo_html": "<h2>Tributação de empresas de tecnologia</h2><p>O projeto institui a Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais, com alíquota de 5% sobre a receita bruta mensal obtida no Brasil. A medida incide sobre companhias que alcancem receita global mínima de € 750 milhões de euros e faturamento de ao menos R$ 100 milhões com serviços digitais ou exploração de dados no país. As cobranças têm início previsto para abril de 2027.</p><h2>Mudanças em tributos de bancos e investimentos</h2><p>O texto eleva a alíquota da Contribuição Social sobre o Lucro Líquido dos bancos de 20% para 25% a partir de abril de 2027. Além disso, determina a cobrança de 5% de Imposto de Renda sobre rendimentos de pessoas físicas em títulos que antes eram isentos, como LCA, LCI, RCA, RCI e LIG, regra que também se aplica a fundos imobiliários e do agronegócio em aplicações financeiras.</p><h2>Regras de transição e outras medidas</h2><p>Títulos emitidos e integralizados até o dia 31 de dezembro de 2026 conservarão a isenção fiscal, mesmo se negociados posteriormente. O projeto ainda eleva de 3,5% para 7% a retenção realizada pela Receita Federal como taxa de administração sobre os recursos direcionados ao Sistema S e incorpora a regulamentação do Imposto Seletivo.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O pacote prevê uma economia estimada em cerca de R$ 78 bilhões por ano a partir de 2027.</li><li>A proposta cria a Cide-Digital com alíquota de 5% sobre a receita bruta mensal de grandes empresas de tecnologia.</li><li>Títulos como LCA e LCI emitidos até o final de 2026 mantêm a isenção de Imposto de Renda.</li></ul></aside>",
+      "slug": "camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-t-0a80c70f",
+      "pagina_local": "camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-t-0a80c70f.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-11T20:47:56.841085+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Supremo Tribunal Federal recebe pedido de investigação da Polícia Federal envolvendo o Instituto Iter",
+      "resumo": "O ministro Flávio Dino encaminhou ao presidente do STF, Edson Fachin, uma solicitação da Polícia Federal para apurar suspeitas de exploração de prestígio que citam o ministro André Mendonça. O caso agora está sob a análise da presidência da Corte para definir os próximos passos regimentais.",
+      "corpo_html": "<h2>Encaminhamento do pedido</h2><p>O ministro Flávio Dino enviou ao presidente do Supremo Tribunal Federal, Edson Fachin, um requerimento elaborado pela Polícia Federal. O documento solicita a abertura de investigações sobre possíveis suspeitas de exploração de prestígio que envolvem o nome do ministro André Mendonça. A Procuradoria-Geral da República apresentou parecer favorável para que as apurações sobre as conexões entre os envolvidos tenham prosseguimento.</p><h2>Análise de relatórios e movimentações</h2><p>A Polícia Federal busca esclarecer indícios encontrados em relatórios decorrentes de apurações anteriores, incluindo reuniões, participações societárias e contratos de prestação de serviços jurídicos sob escrutínio. A corporação relatou que os elementos reunidos até o momento contêm menções a integrante do tribunal, embora tenha destacado que a maior parte das inferências deriva de declarações de terceiros e que não há registro formal de solicitação ou recebimento de vantagem indevida por membro do Poder Judiciário.</p><h2>Competência de deliberação</h2><p>Com a nova remessa encaminhada por Flávio Dino, cabe ao presidente do STF, Edson Fachin, definir se submeterá o caso à apreciação do plenário da Corte. De acordo com as normas constitucionais vigentes, o plenário é o único órgão competente para processar e julgar ministros do Supremo Tribunal Federal.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Envio de pedido da PF por Flávio Dino ao presidente do STF, Edson Fachin.</li><li>Apuração de supostas ligações e transações financeiras ligadas a investigados.</li><li>Competência do plenário do STF para julgar ministros conforme a regra constitucional.</li></ul></aside>",
+      "slug": "supremo-tribunal-federal-recebe-pedido-de-investigacao-da-policia-fe406f78",
+      "pagina_local": "supremo-tribunal-federal-recebe-pedido-de-investigacao-da-policia-fe406f78.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-envia-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-11T20:47:40.615549+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Câmara retira trechos sobre repasses e precatórios da PEC do ajuste fiscal",
+      "resumo": "A Câmara dos Deputados excluiu três dispositivos da proposta de emenda constitucional conhecida como PEC do ajuste fiscal durante a votação de destaques. As alterações envolveram repasses a entes federativos, financiamento de campanhas eleitorais e regras para precatórios.",
+      "corpo_html": "<h2>Alterações nos repasses e doações</h2><p>Os deputados retiraram o dispositivo que limitava, até 2030, os repasses dos fundos de participação dos estados e municípios, além da complementação da União ao Fundeb. Também foi excluído o trecho que fixava um limite para doações de empresas a campanhas eleitorais, mantendo a regulamentação nos termos da lei sem travas constitucionais específicas.</p><h2>Decisão sobre precatórios</h2><p>Outro ponto retirado do texto previa que decisões judiciais já transitadas em julgado relativas a precatórios fossem submetidas a uma futura câmara de conciliação. A exclusão desse trecho foi aprovada por 418 votos a 14 na Câmara dos Deputados.</p><h2>Tramitação e medidas da PEC</h2><p>A PEC do ajuste fiscal foi aprovada em segundo turno por 362 votos a 121 e segue para promulgação. O texto integra a segunda fase do ajuste do governo federal e estabelece limites para o crescimento de despesas públicas e gastos com pessoal quando a dívida pública subir em relação ao PIB, com estimativa de economia anual de aproximadamente R$ 78 bilhões a partir de 2027.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Retirada do limite de repasses do FPE, FPM e Fundeb aprovada por 446 votos a 10</li><li>Exclusão de teto para doações empresariais em campanhas eleitorais após votação</li><li>Aprovação do texto da PEC do ajuste fiscal em segundo turno e envio para promulgação</li></ul></aside>",
+      "slug": "camara-retira-trechos-sobre-repasses-e-precatorios-da-pec-do-ajus-0809c0b7",
+      "pagina_local": "camara-retira-trechos-sobre-repasses-e-precatorios-da-pec-do-ajus-0809c0b7.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-11T20:47:29.624828+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Governo anuncia envio de projeto para regulamentar remunerações acima do teto constitucional",
       "resumo": "O presidente Luiz Inácio Lula da Silva anunciou que enviará ao Congresso Nacional uma proposta para tratar dos supersalários no setor público. A declaração ocorreu em Brasília durante a cerimônia de diplomação da chapa presidencial.",
@@ -1791,57 +1842,6 @@
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Relatório da Polícia Federal aponta ausência de diálogos diretos entre Daniel Vorcaro e André Mendonça",
-      "resumo": "A Polícia Federal informou ao Supremo Tribunal Federal que não foram localizadas conversas diretas entre o ex-banqueiro Daniel Vorcaro e o ministro André Mendonça. O material foi entregue ao relator do caso Master, ministro Edson Fachin, que encaminhou o documento à Procuradoria-Geral da República.",
-      "corpo_html": "<h2>Busca nos dispositivos</h2><p>A Polícia Federal analisou o material apreendido e informou ao Supremo Tribunal Federal que não há registros de diálogos diretos entre Daniel Bueno Vorcaro e o ministro André Mendonça por aplicativos de mensagens ou outros canais. O relatório de 35 páginas aponta que termos como André Mendonça e Ministro André foram encontrados nas buscas por palavras-chave nos aparelhos do ex-banqueiro, mas sem evidenciar conversas entre os dois.</p><h2>Encontros e menções</h2><p>O documento menciona uma foto em que o ministro aparece ao lado de um amigo de Vorcaro, além de conversas que citam uma reunião realizada a pedido do empresário para tratar de um processo sobre precatórios. Em setembro, o gabinete do ministro confirmou o encontro e declarou que a decisão judicial foi contrária aos interesses do empresário, enquanto Mendonça negou ter recebido presentes e apresentou comprovantes de pagamento de roupas.</p><h2>Encaminhamento à Procuradoria-Geral</h2><p>Após receber o relatório entregue pela Polícia Federal, o ministro Edson Fachin remeteu o caso para a Procuradoria-Geral da República. Cabe ao procurador-geral analisar o conteúdo e decidir sobre eventuais solicitações, como o arquivamento por falta de provas ou pedidos de investigação que exigem aprovação prévia do plenário do Supremo Tribunal Federal.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Investigadores localizaram menções ao nome do ministro nos telefones de Vorcaro, mas sem conversas diretas entre ambos.</li><li>O sigilo do relatório de 35 páginas foi retirado a pedido do próprio ministro André Mendonça.</li><li>O caso foi enviado ao procurador-geral da República para avaliação das providências cabíveis.</li></ul></aside>",
-      "slug": "relatorio-da-policia-federal-aponta-ausencia-de-dialogos-diretos--b89f8cf5",
-      "pagina_local": "relatorio-da-policia-federal-aponta-ausencia-de-dialogos-diretos--b89f8cf5.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-diz-que-nao-ha-conversas-de-mendonca-com-vorcaro",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-21T01:27:30.906137+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Ex-presidente Jair Bolsonaro é internado em Brasília com dores abdominais",
-      "resumo": "O ex-presidente Jair Bolsonaro foi internado no Hospital DF Star, em Brasília, após sentir fortes dores e distensão abdominal. Ele cumpre pena em prisão domiciliar e passará por exames médicos na unidade hospitalar.",
-      "corpo_html": "<h2>Atendimento médico e internação</h2><p>O ex-presidente Jair Bolsonaro apresentou um quadro de dor e distensão abdominal, o que motivou o atendimento por seu médico particular. Diante da avaliação, foi recomendado o deslocamento para o Hospital DF Star, localizado em Brasília, onde ele deu entrada para realização de exames e investigação diagnóstica.</p><h2>Deslocamento e monitoramento</h2><p>O trajeto do ex-presidente de sua residência até a unidade hospitalar foi acompanhado por viaturas da Polícia Militar, corporação responsável pelo monitoramento de sua prisão domiciliar. A ocorrência foi confirmada publicamente pelo senador Carlos Bolsonaro.</p><h2>Contexto de saúde e judicial</h2><p>Bolsonaro cumpre pena em prisão domiciliar após ser condenado no processo da trama golpista e passar por procedimento cirúrgico. Além da condição abdominal atual, o ex-presidente também se recupera de um quadro de pneumonia bacteriana.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Atendimento ocorreu após recomendação do médico particular</li><li>Internação foi confirmada pelo senador Carlos Bolsonaro</li><li>Boletim médico aponta necessidade de investigação diagnóstica</li></ul></aside>",
-      "slug": "ex-presidente-jair-bolsonaro-e-internado-em-brasilia-com-dores-ab-856c4043",
-      "pagina_local": "ex-presidente-jair-bolsonaro-e-internado-em-brasilia-com-dores-ab-856c4043.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/bolsonaro-e-internado-com-quadro-de-dor-e-distens%C3%A3o-abdominal",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/saude.webp",
-      "coletado_em": "2026-11-21T01:27:24.752159+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Fachin retira sigilo de relatório da Polícia Federal com citações a André Mendonça",
-      "resumo": "O presidente do Supremo Tribunal Federal atendeu a um pedido do próprio ministro citado nas apurações sobre o caso Master. O material encaminhado à Procuradoria-Geral da República reúne menções a integrantes da Corte localizadas em investigações policiais.",
-      "corpo_html": "<h2>Liberação do documento judicial</h2><p>O presidente do Supremo Tribunal Federal, Edson Fachin, determinou o encerramento do segredo de justiça relativo ao relatório policial sobre o ministro André Mendonça nesta sexta-feira (20). A medida foi tomada a partir do requerimento do magistrado citado nos autos da PET 17.146/DF, que optou por abrir mão do sigilo e demandar a divulgação completa das informações. O material foi repassado ao procurador-geral da República, Paulo Gonet, após a entrega oficial dos documentos pela chefia da Polícia Federal na quarta-feira (18).</p><h2>Origem das investigações e relatoria</h2><p>A elaboração dos relatórios descritivos foi encomendada pelo presidente da Corte para mapear as referências a ministros achadas no aparelho celular de Daniel Vorcaro, proprietário do Banco Master. Edson Fachin assumiu a condução dos procedimentos relacionados ao caso Master em meio a questionamentos sobre a proximidade entre integrantes do tribunal e o antigo banqueiro. O ministro deve permanecer na liderança do processo pelo menos até o término de janeiro.</p><h2>Mudanças na equipe de delegados</h2><p>Em depoimento prestado à Comissão de Constituição e Justiça do Senado na quarta-feira (18), o diretor-geral da Polícia Federal, Andrei Rodrigues, abordou o desligamento dos delegados Daniel Mostardeiro Cola e Wedson Cajé Lopes. Segundo o dirigente, os investigadores inseriram dados desconsiderando as diretrizes fixadas pela presidência do tribunal, o que provocou o rompimento da confiança. A situação culminou com o afastamento de ambos dos postos de comando da Coordenação-Geral de Repressão à Corrupção, Crimes Financeiros e Lavagem de Dinheiro.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A decisão do ministro Edson Fachin atende à solicitação direta de André Mendonça para dar publicidade aos autos da PET 17.146/DF.</li><li>Os documentos elaborados pela Polícia Federal analisam dados encontrados no telefone celular do empresário Daniel Vorcaro.</li><li>O comando da corporação justificou a substituição de delegados por descumprimento de orientações sobre o contexto das citações.</li></ul></aside>",
-      "slug": "fachin-retira-sigilo-de-relatorio-da-policia-federal-com-citacoes-8cd59a67",
-      "pagina_local": "fachin-retira-sigilo-de-relatorio-da-policia-federal-com-citacoes-8cd59a67.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-manda-quebrar-sigilo-de-relatorio-da-pf-com-mencoes-mendonca",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-20T20:06:35.403899+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.6-flash",
       "checagem_automatica": true
     }
   ]
