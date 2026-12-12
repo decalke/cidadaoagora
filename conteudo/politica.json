@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-11T20:48:06.439281+00:00",
+  "ultima_atualizacao": "2026-12-12T11:01:11.506985+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Senado aprova projeto do pacote fiscal com alterações e texto retorna à Câmara",
+      "resumo": "O Senado Federal aprovou o projeto de lei que integra o novo pacote fiscal do governo federal com mudanças que incluem a taxação de plataformas digitais e o aumento da CSLL para os bancos. Como houve alteração de mérito pelo relator, a proposta retornará para nova apreciação na Câmara dos Deputados.",
+      "corpo_html": "<h2>Taxação de plataformas digitais</h2><p>O projeto institui a Cide-Digital com alíquota geral de 5% sobre a receita bruta obtida no Brasil para empresas com faturamento global acima de R$ 3 bilhões por ano. O texto prevê exceções para receitas de publicidade em conteúdo digital licenciado, intermediação de atividades físicas e de bem-estar, e serviços de segurança da informação quando atividade principal. No caso de marketplaces, a contribuição incide apenas sobre a remuneração das plataformas, excluindo os valores repassados a vendedores.</p><h2>Alterações no Sistema S e Imposto de Renda</h2><p>O projeto dobrou, de 3,5% para 7%, a remuneração retida pela Receita Federal pelos serviços de arrecadação das contribuições destinadas a oito entidades do Sistema S, reduzindo o repasse às instituições. Além disso, a proposta prevê a cobrança de 5% de Imposto de Renda para Pessoas Físicas sobre quatro títulos que atualmente contam com isenção, preservando papéis emitidos até a publicação da lei.</p><h2>Tramitação e medidas complementares</h2><p>Como o relator no Senado, Renan Filho, fez alterações de mérito, a proposta precisará retornar à Câmara dos Deputados. O texto final absorveu o conteúdo de uma medida provisória que define regras do Imposto Seletivo para bens e serviços prejudiciais à saúde ou ao meio ambiente a partir de 2 de fevereiro de 2027. O Senado também aprovou uma PEC com corte em emendas parlamentares e fundos partidário e eleitoral.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O texto-base foi aprovado no Senado com 47 votos favoráveis e 25 contrários.</li><li>A expectativa do governo é arrecadar cerca de R$ 18 bilhões no próximo ano com o projeto.</li><li>A Contribuição Social sobre o Lucro Líquido cobrada dos bancos vai subir de 20% para 25%.</li></ul></aside>",
+      "slug": "senado-aprova-projeto-do-pacote-fiscal-com-alteracoes-e-texto-ret-7bd68188",
+      "pagina_local": "senado-aprova-projeto-do-pacote-fiscal-com-alteracoes-e-texto-ret-7bd68188.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-12T11:01:06.164203+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Golpistas utilizam falsas audiências judiciais para tentar obter dados bancários e financeiros",
+      "resumo": "Criminosos estão se passando por defensores públicos federais e simulando audiências em tribunais superiores por meio de videochamadas para aplicar fraudes. A Defensoria Pública da União registrou dezenas de tentativas e orienta os cidadãos a confirmarem as informações diretamente pelos canais oficiais da instituição.",
+      "corpo_html": "<h2>Como ocorre a abordagem fraudulenta</h2><p>Os autores do golpe entram em contato por meio de mensagens de aplicativos ou ligações telefônicas, utilizando nomes, fotos e informações verdadeiras sobre ações judiciais em andamento. As vítimas recebem links para participar de supostas videochamadas que simulam sessões em tribunais superiores. Durante essas chamadas, os criminosos anunciam vitórias judiciais e solicitam dados pessoais, biometria facial, senhas bancárias ou transferências em dinheiro sob pretextos variados.</p><h2>Casos registrados em diferentes cidades</h2><p>Em Caruaru, um cidadão foi contatado por alguém que se passava pela defensora de seu processo e recebeu um link para uma falsa audiência, na qual foi exigido um pagamento por Pix para liberar valores. Na cidade de Campinas, uma mulher participou de uma videochamada simulando o Superior Tribunal de Justiça e forneceu sua senha bancária, sendo posteriormente alertada pela instituição financeira sobre a ocorrência de fraude.</p><h2>Orientações e recomendações oficiais</h2><p>A Defensoria Pública da União esclarece que seus serviços são sempre gratuitos e que não há exigência de pagamentos via Pix, boletos ou depósitos para a liberação de valores de precatórios. A recomendação é que qualquer mensagem suspeita seja verificada presencialmente ou por telefone nos canais oficiais da instituição antes do fornecimento de quaisquer dados pessoais ou realização de procedimentos.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Foram registradas pelo menos 137 tentativas de golpes utilizando nomes de defensores públicos federais.</li><li>Criminosos utilizam logomarcas, nomes e dados reais de processos para dar credibilidade às abordagens.</li><li>A instituição reforça que todos os serviços prestados são totalmente gratuitos em qualquer fase.</li></ul></aside>",
+      "slug": "golpistas-utilizam-falsas-audiencias-judiciais-para-tentar-obter--c1b67fed",
+      "pagina_local": "golpistas-utilizam-falsas-audiencias-judiciais-para-tentar-obter--c1b67fed.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/economia.webp",
+      "coletado_em": "2026-12-12T11:00:39.322284+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs e bancos",
       "resumo": "A Câmara dos Deputados finalizou a votação do projeto de lei que estabelece a tributação de grandes empresas de tecnologia e amplia impostos sobre o setor bancário e investimentos financeiros. A iniciativa faz parte do pacote de ajuste fiscal do governo e segue para a sanção da Presidência da República.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/instituicoes.webp",
       "coletado_em": "2026-11-21T17:26:06.950014+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Presidente Lula defende ajuste fiscal e anuncia novas diretrizes em transmissão ao vivo",
-      "resumo": "Durante transmissão nas redes sociais, o presidente Luiz Inácio Lula da Silva defendeu o projeto de ajuste fiscal do governo e criticou questionamentos do setor financeiro. Na ocasião, o chefe do Executivo também comentou sobre previdência, salário mínimo e planos para a criação de uma pasta voltada à terceira idade.",
-      "corpo_html": "<h2>Defesa do ajuste fiscal</h2><p>O presidente Luiz Inácio Lula da Silva defendeu o projeto de ajuste fiscal do governo, aprovado pelo Senado e encaminhado para análise da Câmara dos Deputados. A proposta busca reduzir despesas e ampliar a arrecadação, com uma economia estimada entre R$ 45,1 bilhões e R$ 56,1 bilhões em 2027 para os cofres públicos federais. Segundo o presidente, a medida é necessária para garantir a governança sobre o orçamento e não prevê cortes em programas sociais destinados à população de menor renda, contando com cerca de R$ 33 bilhões obtidos por meio da redução de isenções fiscais e limitações de compensações tributárias para grandes empresas.</p><h2>Previdência e salário mínimo</h2><p>Durante a transmissão, Lula negou que o governo vá aumentar a idade mínima para a aposentadoria durante este mandato, enfatizando que o foco será a fiscalização rigorosa para combater irregularidades e abusos com os recursos da Previdência Social. O presidente também reafirmou a manutenção da política de reajuste do salário mínimo acima da inflação, argumentando sobre a importância dessa diretriz para a preservação do poder de compra do piso nacional.</p><h2>Propostas para idosos e transporte</h2><p>O chefe do Executivo anunciou a intenção de criar um ministério voltado à população idosa, cujo objetivo central será o estabelecimento de centros de lazer e espaços de cuidado para a terceira idade, sem focar na construção de asilos. Conforme dados do Censo Demográfico de 2022 do Instituto Brasileiro de Geografia e Estatística, o país contava com 32,1 milhões de pessoas com 60 anos ou mais. Além disso, o presidente mencionou a Proposta de Emenda Constitucional enviada ao Congresso que visa instituir tarifa zero no transporte público aos finais de semana, financiada com parte das emendas parlamentares impositivas.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O projeto de ajuste fiscal prevê economia estimada entre R$ 45,1 bilhões e R$ 56,1 bilhões em 2027.</li><li>O presidente afirmou que o mandato atual não terá aumento na idade mínima para aposentadoria.</li><li>Foi anunciada a intenção de criar um ministério voltado à população idosa, com foco em centros de lazer.</li></ul></aside>",
-      "slug": "presidente-lula-defende-ajuste-fiscal-e-anuncia-novas-diretrizes--630c7c3f",
-      "pagina_local": "presidente-lula-defende-ajuste-fiscal-e-anuncia-novas-diretrizes--630c7c3f.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/o-sistema-financeiro-nao-vai-me-ensinar-dirigir-o-brasil-diz-lula",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-21T17:25:59.111073+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Ministro do STF vota pela manutenção de medidas cautelares aplicadas a senador",
-      "resumo": "O ministro Alexandre de Moraes votou para manter a proibição de saída do país e a entrega de passaportes do senador Flávio Bolsonaro. O julgamento ocorre no plenário virtual da Primeira Turma do Supremo Tribunal Federal.",
-      "corpo_html": "<h2>Julgamento em andamento</h2><p>O ministro Alexandre de Moraes votou para manter a própria decisão que determinou a entrega de passaportes e proibiu o senador Flávio Bolsonaro de deixar o país. A manifestação ocorreu durante a análise de um recurso interposto pela defesa.</p><h2>Fundamentação da decisão</h2><p>Segundo o magistrado, os elementos reunidos apontam a atuação do investigado com potencial de atrapalhar as apurações em andamento por meio da saída do distrito da culpa, ratificando os fundamentos das cautelares.</p><h2>Próximos passos na Corte</h2><p>A votação permanece aberta no plenário virtual da Primeira Turma do Supremo Tribunal Federal até segunda-feira. Ainda faltam os votos dos ministros Flávio Dino, Cristiano Zanin e Cármen Lúcia.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Voto de Moraes foi proferido nesta sexta-feira.</li><li>Defesa apresentou recurso contra a decisão anterior.</li><li>Julgamento no plenário virtual segue aberto até segunda-feira.</li></ul></aside>",
-      "slug": "ministro-do-stf-vota-pela-manutencao-de-medidas-cautelares-aplica-7d821528",
-      "pagina_local": "ministro-do-stf-vota-pela-manutencao-de-medidas-cautelares-aplica-7d821528.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-vota-para-manter-apreensao-de-passaportes-de-flavio-bolsonaro",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-21T09:41:48.586985+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
