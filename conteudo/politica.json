@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-12T11:01:11.506985+00:00",
+  "ultima_atualizacao": "2026-12-13T02:54:31.362089+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "STF agenda retomada de julgamento sobre a implementação da escala de trabalho 5x2",
+      "resumo": "O Supremo Tribunal Federal agendou para a próxima semana a retomada da análise das ações que tratam da escala de trabalho 5x2. A deliberação no plenário virtual analisará diretamente o mérito da questão antes da entrada em vigor das novas regras.",
+      "corpo_html": "<h2>Calendário e tramitação no plenário virtual</h2><p>O presidente do Supremo Tribunal Federal, ministro Edson Fachin, marcou o reinício da votação para a próxima segunda-feira (14), a partir das 9h. Os integrantes da Corte terão prazo até as 23h55 de terça-feira (15) para registrar seus votos no ambiente virtual. A continuidade do processo tornou-se viável depois que o ministro Luiz Fux cancelou a solicitação de destaque que havia paralisado as deliberações em novembro, quando o caso seria enviado ao plenário presencial. Antes daquela paralisação, quatro ministros já haviam se posicionado: o relator Flávio Dino, além de Alexandre de Moraes, Gilmar Mendes e Cármen Lúcia.</p><h2>Conversão para análise definitiva de mérito</h2><p>Diante da reapresentação do tema, o relator Flávio Dino optou por transformar o exame da liminar em julgamento definitivo de mérito sobre as ações contrárias à jornada 5x2. Essa alteração de rito processual está amparada na legislação e tem o objetivo de acelerar uma resposta conclusiva do tribunal. A antecipação fundamenta-se na aproximação do início da vigência do modelo de cinco dias de trabalho por dois de descanso, marcado para 16 de dezembro, demandando estabilidade jurídica prévia para as partes envolvidas na relação de trabalho.</p><h2>Regras de transição e posicionamento da AGU</h2><p>Em seu posicionamento liminar emitido em novembro, Dino rejeitou a solicitação de entidades patronais para postergar o início da nova jornada, mas admitiu parâmetros flexíveis para o período de transição de um ano. O ministro permitiu que, durante a vigência transitória de 42h semanais, as duas horas adicionais sejam fracionadas pelos cinco dias úteis, totalizando até 8h24 diárias sem gerar pagamento de horas extras, até que a carga atinja 40h semanais em dezembro de 2027. Essa concessão foi contestada pelo governo federal, que requereu a anulação da liminar por meio da Advocacia-Geral da União.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O julgamento ocorrerá no plenário virtual entre as 9h de segunda-feira (14) e as 23h55 de terça-feira (15).</li><li>A votação estava em 4 a 0 a favor da decisão de Flávio Dino quando foi suspensa por pedido de destaque de Luiz Fux, posteriormente retirado.</li><li>A análise foi convertida para julgamento de mérito devido à previsão de vigência da escala 5x2 em 16 de dezembro.</li></ul></aside>",
+      "slug": "stf-agenda-retomada-de-julgamento-sobre-a-implementacao-da-escala-fab726d0",
+      "pagina_local": "stf-agenda-retomada-de-julgamento-sobre-a-implementacao-da-escala-fab726d0.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-13T02:54:15.269366+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-flash-latest",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Governo solicita ao Supremo Tribunal Federal a rejeição de ação contra a jornada 5x2",
+      "resumo": "A Advocacia-Geral da União apresentou manifestações do presidente da República ao Supremo Tribunal Federal pedindo a improcedência de uma ação movida pela Confederação Nacional da Indústria contra as normas da jornada de trabalho 5x2. A Suprema Corte agendou a retomada da votação sobre o tema para a próxima segunda-feira.",
+      "corpo_html": "<h2>Manifestação da Advocacia-Geral da União</h2><p>A Advocacia-Geral da União enviou ao Supremo Tribunal Federal as manifestações relativas à ação de inconstitucionalidade número 8.051, ajuizada pela Confederação Nacional da Indústria em oposição às regras da nova jornada 5x2. O governo federal requereu a rejeição da medida e sustentou a preservação das normas que regulamentam as alterações. Na argumentação apresentada, aponta-se que as disposições apenas regulamentam a modificação realizada no texto constitucional conforme a legislação trabalhista existente, sem utilização de decreto autônomo para tal finalidade.</p><h2>Mudanças na Jornada de Trabalho</h2><p>A Emenda Constitucional número 141/2026 determinou a diminuição do tempo máximo de labor semanal de 44 para 40 horas, além de estipular o repouso semanal remunerado correspondente a dois dias, mantendo o valor dos salários. A primeira fase de transição da nova legislação tem vigência programada para o dia 16 de dezembro, período em que o limite máximo passará de 44 para 42 horas e as duas folgas semanais passarão a ser aplicadas. A etapa seguinte, que prevê a redução definitiva para 40 horas, está projetada para dezembro de 2027.</p><h2>Tramitação no Supremo Tribunal Federal</h2><p>O procurador-geral da República manifestou-se na sexta-feira favoravelmente a um possível adiamento da questão. Posteriormente, o presidente do Supremo Tribunal Federal agendou para a próxima segunda-feira, com início às 9h, a retomada da análise sobre a implementação da escala de trabalho de cinco dias de atividade e dois de descanso. Os ministros integrantes da Corte disporão de prazo até as 23h55 da próxima terça-feira para finalizar a votação.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A Advocacia-Geral da União defendeu a manutenção das regras federais que regulamentam a jornada de trabalho.</li><li>A Emenda Constitucional nº 141/2026 estabelece a redução progressiva do tempo máximo semanal e a garantia de dois dias de repouso.</li><li>O presidente do Supremo Tribunal Federal marcou a retomada do julgamento para a próxima segunda-feira, às 9h.</li></ul></aside>",
+      "slug": "governo-solicita-ao-supremo-tribunal-federal-a-rejeicao-de-acao-c-04ea8e86",
+      "pagina_local": "governo-solicita-ao-supremo-tribunal-federal-a-rejeicao-de-acao-c-04ea8e86.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-13T02:49:20.373026+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Senado aprova projeto do pacote fiscal com alterações e texto retorna à Câmara",
       "resumo": "O Senado Federal aprovou o projeto de lei que integra o novo pacote fiscal do governo federal com mudanças que incluem a taxação de plataformas digitais e o aumento da CSLL para os bancos. Como houve alteração de mérito pelo relator, a proposta retornará para nova apreciação na Câmara dos Deputados.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/saude.webp",
       "coletado_em": "2026-11-23T00:48:43.771643+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Ex-presidente Jair Bolsonaro é internado em unidade de terapia intensiva no Distrito Federal",
-      "resumo": "O ex-presidente Jair Bolsonaro encontra-se internado em uma unidade de terapia intensiva em Brasília devido a um diagnóstico de abdômen agudo obstrutivo. Ele apresenta quadro clínico estável e permanece sem previsão de alta hospitalar.",
-      "corpo_html": "<h2>Atendimento e Estado de Saúde</h2><p>O ex-presidente Jair Bolsonaro foi hospitalizado após apresentar dor e distensão abdominal. A equipe médica iniciou procedimentos que incluem hidratação, jejum oral com suporte nutricional e uso de sonda gástrica. O boletim médico informa que o paciente está consciente, orientado, respira sem ajuda de aparelhos e mantém estabilidade clínica, sem previsão de liberação da unidade de saúde.</p><h2>Histórico e Deslocamento</h2><p>O atendimento inicial ocorreu após o ex-presidente relatar fortes dores, o que motivou a recomendação de seu médico particular para transferência ao hospital. O trajeto a partir de sua residência contou com acompanhamento de viaturas da Polícia Militar. O material informativo registra que ele cumpre pena em prisão domiciliar e se recupera de um quadro anterior de pneumonia bacteriana.</p><h2>Autorização de Visitas</h2><p>O Supremo Tribunal Federal liberou o acesso de familiares para visitas durante o período de internação hospitalar. A decisão estabelece o cumprimento das normas de segurança do estabelecimento médico e proíbe rigorosamente a entrada de dispositivos eletrônicos, como aparelhos celulares e câmeras, capazes de capturar áudios ou imagens do custodiado.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Internação ocorreu no Hospital DF Star, em Brasília</li><li>Diagnóstico médico indica abdômen agudo obstrutivo</li><li>Ministro do STF autorizou visitas de familiares com restrições</li></ul></aside>",
-      "slug": "ex-presidente-jair-bolsonaro-e-internado-em-unidade-de-terapia-in-71fd0ab3",
-      "pagina_local": "ex-presidente-jair-bolsonaro-e-internado-em-unidade-de-terapia-in-71fd0ab3.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/ex-presidente-jair-bolsonaro-esta-internado-em-uti-no-distrito-federal",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/saude.webp",
-      "coletado_em": "2026-11-21T23:08:43.534462+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Governo federal presta apoio a município gaúcho atingido por tempestade e discute ações climáticas",
-      "resumo": "O presidente Luiz Inácio Lula da Silva manifestou solidariedade aos moradores de Tupanciretã, no Rio Grande do Sul, após uma tempestade severa atingir a região. Além disso, o chefe do Executivo abordou temas como a participação do Brasil em conferência internacional sobre o clima e agendas futuras.",
-      "corpo_html": "<h2>Solidariedade e atuação governamental</h2><p>Durante transmissão pelas redes sociais a partir da Granja do Torto, o presidente Luiz Inácio Lula da Silva mencionou os estragos causados pelo temporal em Tupanciretã, no Rio Grande do Sul, na madrugada de sexta-feira. A ocorrência resultou em três mortes e aproximadamente 60 feridos, além de danos extensos em milhares de residências e escolas. Representantes de pastas federais, incluindo os ministérios da Integração Nacional e da Saúde, deslocaram-se para o local para coordenar as ações de recuperação em cooperação com autoridades estaduais.</p><h2>Conferência internacional e propostas climáticas</h2><p>O mandatário comentou a atuação do país na 31ª Conferência das Nações Unidas sobre Mudanças Climáticas, realizada em Antália, na Turquia. Segundo a avaliação apresentada, a delegação nacional participou com propostas consideradas relevantes, incluindo diretrizes sobre o afastamento de combustíveis fósseis e a busca por financiamento voltado a transições justas em nações de menor renda.</p><h2>Saúde e compromissos institucionais</h2><p>Durante a mesma comunicação pública, o presidente mencionou o quadro de rouquidão persistente que enfrenta há mais de uma semana, atribuindo os sintomas ao cansaço decorrente do processo eleitoral, e informou que exames médicos não apontaram anormalidades. Adicionalmente, foi confirmada uma visita à Universidade Federal Fluminense, em Niterói, no estado do Rio de Janeiro, para o próximo dia 27.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Temporal em Tupanciretã deixou três mortos e cerca de 60 feridos.</li><li>Ministros foram enviados ao Rio Grande do Sul para atuar junto ao governo estadual.</li><li>Presidente confirmou agenda na Universidade Federal Fluminense na próxima sexta-feira.</li></ul></aside>",
-      "slug": "governo-federal-presta-apoio-a-municipio-gaucho-atingido-por-temp-6bba826a",
-      "pagina_local": "governo-federal-presta-apoio-a-municipio-gaucho-atingido-por-temp-6bba826a.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-presta-solidariedade-cidade-gaucha-devastada-por-tempestade",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-21T17:26:06.950014+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
