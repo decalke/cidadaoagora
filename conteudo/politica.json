@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-17T02:20:17.441761+00:00",
+  "ultima_atualizacao": "2026-12-17T09:42:01.839952+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Articulações para a presidência da Câmara dos Deputados reúnem apoios partidários",
+      "resumo": "A candidatura à reeleição para o comando da Câmara dos Deputados obteve o respaldo de quinze legendas partidárias. A eleição oficial para definir a nova mesa diretora e a presidência da Casa está marcada para o início de fevereiro de 2027.",
+      "corpo_html": "<h2>Apoio partidário e bloco legislativo</h2><p>A movimentação política em torno da presidência da Câmara dos Deputados conta com a adesão de quinze legendas. O grupo político formado articula a união de trezentos e sessenta e seis parlamentares. Integram essa aliança as siglas PT, PSD, Republicanos, Solidariedade, Avante, Podemos, PSDB, PP, União Brasil, PV, PRD, PCdoB, PSB, PDT e MDB.</p><h2>Composição da mesa diretora e oposições</h2><p>Caso ocorra a recondução ao cargo, a direção da Casa legislativa deverá contar com representantes do PSD, União Brasil, PT, PP, Podemos e MDB. Em contrapartida, o setor de oposição liderado pelo PL avalia a apresentação de uma candidatura própria. No espectro da esquerda, a legenda PSOL também analisa a possibilidade de indicar um nome concorrente.</p><h2>Regras e data do pleito</h2><p>O processo de votação para definir a chefia da Câmara dos Deputados está agendado para o dia 1 de fevereiro de 2027. Para alcançar a vitória no pleito, o candidato precisa obter a maioria absoluta dos votos dos parlamentares, o que corresponde a pelo menos duzentos e cinquenta e sete votos favoráveis.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Apoio de 15 partidos à articulação</li><li>Composição prevista da futura mesa diretora</li><li>Exigência de 257 votos para a vitória</li></ul></aside>",
+      "slug": "articulacoes-para-a-presidencia-da-camara-dos-deputados-reunem-ap-83d77639",
+      "pagina_local": "articulacoes-para-a-presidencia-da-camara-dos-deputados-reunem-ap-83d77639.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-recebe-apoio-de-15-partidos-para-manter-presidencia-da-camara",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-17T09:41:34.725485+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Camara aprova regras para producao e venda de suplementos alimentares",
+      "resumo": "A Camara dos Deputados aprovou o projeto de lei que define normas para a producao, comercializacao e fiscalizacao de suplementos alimentares. A materia segue para o Senado.",
+      "corpo_html": "<h2>Contexto da Proposta</h2><p>O projeto de lei estabelece normas para a producao, publicidade, comercializacao e fiscalizacao de suplementos alimentares, a exemplo de whey protein e creatina. O texto cria obrigacoes para fabricantes, importadores, distribuidores e plataformas digitais com o objetivo de proteger a saude do consumidor e garantir transparencia.</p><h2>Requisitos e Fabricacao</h2><p>Pela proposta, somente empresas regularmente autorizadas pela Anvisa e licenciadas pelo orgao sanitario estadual poderao atuar na cadeia desses produtos. Os fabricantes devem obter certificacao de boas práticas de fabricacao, que inclui controle de qualidade com testes no produto final de cada lote. Apenas ingredientes previamente avaliados e autorizados poderao ser utilizados.</p><h2>Penalidades e Rotulagem</h2><p>A rotulagem devera conter recursos tecnologicos, como QR Codes, para verificar a autenticidade e informar sobre o uso de aromatizantes artificiais, sendo proibido o uso de imagens que induzam o consumidor a erro. A pena para adulteracao passa a ser de 10 a 20 anos de prisao, alem de multas para as empresas que podem variar de R$ 20 a R$ 30 milhoes conforme a gravidade e reincidencia.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Aprovacao do PL 5229/2025 na Camara dos Deputados.</li><li>Exigencia de autorizacao da Anvisa e licenciamento sanitario estadual.</li><li>Aumento da pena para adulteracao de produtos para 10 a 20 anos de prisao.</li></ul></aside>",
+      "slug": "camara-aprova-regras-para-producao-e-venda-de-suplementos-aliment-8acdb8a8",
+      "pagina_local": "camara-aprova-regras-para-producao-e-venda-de-suplementos-aliment-8acdb8a8.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-17T09:41:10.980844+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Senado aprova projeto que regulamenta a concorrência em mercados digitais",
       "resumo": "O Senado Federal aprovou o projeto de lei que estabelece regras para a concorrência nos mercados digitais e amplia as atribuições do Cade para fiscalizar grandes empresas de tecnologia. A proposta segue para a análise da sanção presidencial.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/clima-brasil.webp",
       "coletado_em": "2026-11-26T05:00:06.938629+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Comissão do Senado aprova projeto que tipifica crime de fraude contábil",
-      "resumo": "A Comissão de Constituição e Justiça do Senado aprovou projeto de lei que estabelece punições para fraudes contábeis em empresas com ações na bolsa de valores. A proposta segue para análise na Câmara dos Deputados, a menos que haja recurso para votação no plenário.",
-      "corpo_html": "<h2>Contexto da Proposta</h2><p>O projeto de lei foi apresentado em 2023 no contexto do escândalo envolvendo a empresa Lojas Americanas. A proposta busca preencher lacunas na legislação vigente sobre crimes cometidos nos mercados de ações, cujas normas anteriores eram consideradas insuficientes para punir condutas que antecedem resultados danosos à sociedade.</p><h2>Punições e Agravantes</h2><p>O texto aprovado define pena de prisão de dois a seis anos e multa para quem fraudar a contabilidade ou apresentar documentos falsos a auditorias independentes, inserindo dados inexatos, operações inexistentes ou omitindo transações realizadas. O juiz poderá aumentar a pena de metade até o dobro com base na dimensão dos prejuízos, na vantagem ilícita obtida, no impacto sobre a confiança no mercado financeiro ou na quantidade de vítimas.</p><h2>Tramitação Legislativa</h2><p>O projeto foi aprovado na Comissão de Constituição e Justiça em caráter terminativo, o que significa que a matéria dispensa passagem pelo plenário do Senado. Caso não haja apresentação de recurso por parte dos senadores, o texto segue diretamente para votação na Câmara dos Deputados.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Aprovado projeto de lei na CCJ do Senado que tipifica o crime de fraude contábil.</li><li>A proposta prevê pena de prisão de dois a seis anos, além de multa.</li><li>O texto segue para votação na Câmara dos Deputados em caráter terminativo.</li></ul></aside>",
-      "slug": "comissao-do-senado-aprova-projeto-que-tipifica-crime-de-fraude-co-2e8422f6",
-      "pagina_local": "comissao-do-senado-aprova-projeto-que-tipifica-crime-de-fraude-co-2e8422f6.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/efeito-americanas-ccj-do-senado-tipifica-crime-de-fraude-contabil",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-25T22:28:56.741059+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Ministerio da Justica bloqueia quase 4 mil celulares em presidio",
-      "resumo": "O Ministerio da Justica e Seguranca Publica realizou o bloqueio administrativo de quase 4 mil aparelhos celulares em unidades prisionais em um periodo de quase 50 dias. O balanco foi divulgado durante a inauguracao do Centro Nacional de Inteligencia Penal em Brasilia.",
-      "corpo_html": "<h2>Bloqueio administrativo</h2><p>O Ministerio da Justica e Seguranca Publica informou o bloqueio de 3.941 aparelhos celulares utilizados por presos em quase 50 dias. O procedimento foi estabelecido por um decreto presidencial que permite o bloqueio administrativo de telefones irregulares em unidades prisionais sem a necessidade de apreensao fisica previa.</p><h2>Novo procedimento tecnologico</h2><p>Antes da nova norma, a interrupcao do funcionamento dependia de autorizacao judicial previa. Com a regra atual, os estados habilitados solicitam o bloqueio diretamente a Agencia Nacional de Telecomunicacoes utilizando o codigo IMEI do dispositivo para suspender o acesso as redes moveis.</p><h2>Centro Nacional de Inteligencia Penal</h2><p>A divulgacao dos dados ocorreu durante a inauguracao do Centro Nacional de Inteligencia Penal em Brasilia. A nova estrutura tem a atribuicao de consolidar informacoes sobre aparelhos identificados e bloqueios realizados, integrando dados da Uniao, dos estados e do Distrito Federal.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Quase 4 mil celulares foram bloqueados administrativamente entre 13 de outubro e 24 de novembro.</li><li>A medida foi viabilizada por um decreto presidencial publicado em 13 de outubro.</li><li>O Centro Nacional de Inteligencia Penal foi inaugurado em Brasilia para integrar dados da Uniao e dos estados.</li></ul></aside>",
-      "slug": "ministerio-da-justica-bloqueia-quase-4-mil-celulares-em-presidio-98778198",
-      "pagina_local": "ministerio-da-justica-bloqueia-quase-4-mil-celulares-em-presidio-98778198.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-justica-bloqueia-4-mil-celulares-em-presidios",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-25T22:28:44.911453+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
