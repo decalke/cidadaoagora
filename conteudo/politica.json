@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-17T21:12:45.465695+00:00",
+  "ultima_atualizacao": "2026-12-18T15:00:04.316376+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Fachin pede urgência ao TSE sobre candidatura de Dallagnol",
+      "resumo": "O presidente do Supremo Tribunal Federal solicitou ao Tribunal Superior Eleitoral uma definição rápida sobre a situação do ex-procurador. A medida ocorre em meio a decisões divergentes entre ministros da Suprema Corte.",
+      "corpo_html": "<h2>Apelo institucional</h2><p>O presidente do Supremo Tribunal Federal pediu aos demais ministros que evitem novas decisões sobre o caso e solicitou ao Tribunal Superior Eleitoral a convocação de uma sessão para resolver o impasse no menor tempo possível. A manifestação ocorreu após decisões provisórias conflitantes emitidas dentro da própria Corte sobre a diplomação do candidato.</p><h2>Decisões divergentes</h2><p>O cenário envolveu diferentes entendimentos entre ministros, com provimentos judiciais que ora suspendiam, ora autorizavam a diplomação do candidato pelo Paraná, além de pedidos de vista que interromperam o julgamento colegiado na Justiça Eleitoral, onde já havia maioria formada para rejeitar o registro.</p><h2>Contexto anterior</h2><p>Anteriormente, a Justiça Eleitoral havia cassado o mandato do ex-procurador por entender que ele pediu exoneração do cargo no Ministério Público para evitar procedimentos disciplinares e escapar da inelegibilidade. A defesa argumentou posteriormente que o arquivamento dos processos restaurou a elegibilidade, gerando novas controvérsias locais e federais.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Apelo por sessão plenária virtual de urgência.</li><li>Decisões conflitantes entre ministros do Supremo Tribunal Federal.</li><li>Histórico de movimentações na Justiça Eleitoral.</li></ul></aside>",
+      "slug": "fachin-pede-urgencia-ao-tse-sobre-candidatura-de-dallagnol-c7ad1e20",
+      "pagina_local": "fachin-pede-urgencia-ao-tse-sobre-candidatura-de-dallagnol-c7ad1e20.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-18T14:59:38.600195+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Congresso derruba dezoito vetos presidenciais em sessão conjunta",
+      "resumo": "Durante sessão realizada nesta quinta-feira (17), o Congresso Nacional manteve vinte e três e derrubou dezoito vetos do Executivo. Os textos que tiveram os vetos derrubados retornam para promulgação.",
+      "corpo_html": "<h2>Reajustes de servidores</h2><p>Os parlamentares derrubaram quatro vetos referentes a reajustes salariais e benefícios de servidores do Poder Judiciário, do Ministério Público da União, do Senado e do Tribunal de Contas da União. Foram restabelecidos aumentos de 8% em julho de 2027 e de 8% em julho de 2028 para o Judiciário e o MPU. No Senado e no TCU, os reajustes escalonados de 2027 a 2029 voltaram a valer, mas permaneceram vetados os efeitos financeiros retroativos a fevereiro de 2026 e janeiro de 2026, respectivamente.</p><h2>Municípios e concursos públicos</h2><p>O Congresso derrubou o veto que dispensava municípios com até 65 mil habitantes de certas exigências da Lei de Responsabilidade Fiscal para o recebimento de transferências voluntárias. Além disso, foi derrubado o veto que impedia a padronização nacional da idade máxima em concursos para a polícia militar e o corpo de bombeiros militar, estabelecendo o limite de 35 anos para oficiais e praças, e de 40 anos para oficiais médicos ou de áreas especializadas.</p><h2>Outros temas e primeiro emprego</h2><p>Os congressistas derrubaram vetos sobre isenção de pedágio para transporte público coletivo, destinação de recursos da Cide-Combustíveis para áreas urbanas, uso de vale-cultura em eventos esportivos, distribuição de cordões de girassol pelo SUS e criação de símbolo nacional de acessibilidade para visão monocular. Também foi derrubado o veto integral ao projeto do Programa Contrato de Primeiro Emprego, voltado a jovens entre 18 e 29 anos sem carteira assinada, que prevê redução de alíquotas do FGTS e da contribuição previdenciária.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Derrubada de dezoito vetos presidenciais pelo Congresso Nacional</li><li>Restabelecimento de reajustes salariais para servidores de órgãos federais</li><li>Aprovação de regras sobre idade limite em concursos de polícias militares e bombeiros</li></ul></aside>",
+      "slug": "congresso-derruba-dezoito-vetos-presidenciais-em-sessao-conjunta-940f5a05",
+      "pagina_local": "congresso-derruba-dezoito-vetos-presidenciais-em-sessao-conjunta-940f5a05.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-18T14:59:21.384718+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Supremo Tribunal Federal inicia reavaliacao de penalidades aplicadas a envolvidos nos eventos de janeiro",
       "resumo": "O ministro Alexandre de Moraes iniciou a reanalise de processos de penalizados pelos eventos ocorridos na capital federal. A medida ocorre após a validacao de novas normas de dosimetria pelo plenário da corte.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/instituicoes.webp",
       "coletado_em": "2026-11-26T23:48:57.822659+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Procuradoria-Geral da República apresenta denúncia contra o deputado Gustavo Gayer no Supremo Tribunal Federal",
-      "resumo": "A Procuradoria-Geral da República enviou ao Supremo Tribunal Federal uma denúncia contra o deputado Gustavo Gayer por acusações relacionadas a desvio de recursos públicos. O documento aponta a utilização de verba parlamentar para fins particulares, incluindo o aluguel de um imóvel e a contratação de empresa de fachada.",
-      "corpo_html": "<h2>Detalhes da Acusação</h2><p>O parlamentar foi acusado dos crimes de associação criminosa, peculato e uso de documento falso. De acordo com o documento enviado ao Supremo Tribunal Federal, a Polícia Federal concluiu que o deputado liderou um esquema voltado ao desvio de verbas destinadas ao custeio de atividades de gabinete.</p><h2>Uso de Recursos e Envolvimento de Funcionários</h2><p>A acusação aponta que o esquema utilizava uma empresa de fachada e que funcionários do gabinete foram mobilizados para administrar negócios particulares do parlamentar. A denúncia menciona a emissão de notas fiscais falsas e o uso de um imóvel alugado com recursos da Câmara dos Deputados.</p><h2>Próximos Passos e Defesa</h2><p>O ministro Alexandre de Moraes atuará como relator e abrirá prazo para manifestação das defesas, cabendo à Primeira Turma da Corte decidir sobre o recebimento da denúncia ou o arquivamento do caso. Em publicação em rede social, o deputado classificou o inquérito como vergonhoso e afirmou que o local investigado abriga seu escritório político.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A acusação foi formalizada pela subprocuradora-geral da República Luiza Cristina Fonseca Frischeisen.</li><li>A investigação teve origem na apreensão do telefone de um ex-assessor do parlamentar.</li><li>O relator do processo na Corte é o ministro Alexandre de Moraes.</li></ul></aside>",
-      "slug": "procuradoria-geral-da-republica-apresenta-denuncia-contra-o-deput-381a77aa",
-      "pagina_local": "procuradoria-geral-da-republica-apresenta-denuncia-contra-o-deput-381a77aa.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pgr-denuncia-deputado-gustavo-gayer-por-desvio-de-cota-parlamentar",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-26T15:06:45.042667+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Câmara dos Deputados aprova projeto de ajuste fiscal para o ano de 2027",
-      "resumo": "A Câmara dos Deputados aprovou o Projeto de Lei Complementar 299/26 sem alterações durante sessão na madrugada desta terça-feira (24). A proposta, que segue agora para sanção presidencial, estabelece novas regras para o controle de despesas e alcance de metas fiscais a partir de 2027.",
-      "corpo_html": "<h2>Tramitação e aprovação</h2><p>A Câmara dos Deputados aprovou na madrugada desta terça-feira (24) o Projeto de Lei Complementar (PLP) 299/26, que trata do ajuste fiscal nas contas públicas em 2027. O texto foi votado sem modificações devido à rejeição dos destaques apresentados. Como a matéria já havia sido aprovada pelo Senado na quarta-feira anterior (18), o projeto segue diretamente para a sanção presidencial.</p><h2>Regras e limites de despesas</h2><p>A partir de 2027, caso o relatório bimestral de receitas e despesas aponte necessidade para o cumprimento da meta fiscal, o governo poderá bloquear despesas além do exigido pelo mecanismo atual da Lei de Responsabilidade Fiscal. Com a medida, o crescimento real da despesa em relação ao ano anterior ficará limitado a 2%, em comparação ao patamar atual de 2,5% permitido pelo arcabouço fiscal. Esse contingenciamento adicional recairá sobre despesas do Poder Executivo.</p><h2>Transparência e metas</h2><p>O projeto estabelece que, quando o resultado primário do governo no ano anterior for inferior a 0,5% do Produto Interno Bruto, o Executivo deverá apresentar à Comissão Mista de Orçamento os fatores que motivaram o resultado e as ações planejadas para a sua melhoria. A redução ou o cancelamento de dotações orçamentárias decorrentes do ajuste deverão ser formalizados por meio da lei orçamentária, especificando os valores e as programações afetadas.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>O texto foi aprovado sem alterações após a rejeição dos destaques apresentados.</li><li>A matéria segue para sanção presidencial após já ter passado pelo Senado.</li><li>O projeto altera o limite de crescimento real da despesa para o Executivo em caso de contingenciamento adicional.</li></ul></aside>",
-      "slug": "camara-dos-deputados-aprova-projeto-de-ajuste-fiscal-para-o-ano-d-ae850714",
-      "pagina_local": "camara-dos-deputados-aprova-projeto-de-ajuste-fiscal-para-o-ano-d-ae850714.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/camara-aprova-ajuste-fiscal-sem-alteracoes-projeto-segue-para-sancao",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-26T15:06:26.935300+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
