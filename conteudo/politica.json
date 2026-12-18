@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-18T15:00:04.316376+00:00",
+  "ultima_atualizacao": "2026-12-18T19:46:50.705165+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "STF determina bloqueio de bens de Ibaneis Rocha e Antônio Rueda",
+      "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal, ordenou o bloqueio de bens do ex-governador Ibaneis Rocha e de Antônio Rueda. A medida ocorre no âmbito de uma investigação da Polícia Federal sobre supostas fraudes e corrupção na negociação do antigo Banco Master pelo BRB.",
+      "corpo_html": "<h2>Contexto da investigação</h2><p>A Polícia Federal apura crimes de corrupção e fraude envolvendo a negociação do antigo Banco Master pelo BRB, instituição financeira pública do Distrito Federal. Relatórios indicam que Antônio Rueda teria intermediado o contato entre o então presidente do BRB, Paulo Henrique Costa, e o dono do Master, Daniel Vorcaro. Paulo Henrique Costa foi preso preventivamente e indiciado em outubro sob suspeita de receber propina por meio de imóveis de luxo.</p><h2>Movimentações financeiras e delação</h2><p>As autoridades investigam movimentações no escritório de advocacia de Rueda e possíveis pagamentos em espécie destinados a Ibaneis Rocha. O empresário Antônio Carlos Freixo Júnior, conhecido como Mineiro, firmou acordo de colaboração premiada e detalhou um esquema de transporte ilegal de valores, que utilizava uma empresa de pagamentos, casas lotéricas, um motorista e um piloto de avião para movimentar o dinheiro.</p><h2>Medidas cautelares e defesa</h2><p>Além do bloqueio de bens, Ibaneis Rocha foi alvo de mandado de busca e apreensão na 12ª fase da Operação Compliance Zero, resultando na apreensão de carros, joias e relógios. O ex-governador também teve o passaporte retido e está proibido de deixar o território nacional. Em nota, a defesa de Ibaneis, representada pelo advogado Antônio Carlos de Almeida Castro, afirmou que o ex-governador não possui responsabilidade nas decisões do BRB relacionadas ao caso.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Bloqueio de bens atinge o ex-governador Ibaneis Rocha e o presidente do União Brasil, Antônio Rueda.</li><li>Investigação apura irregularidades na tentativa de compra do Banco Master pelo Banco de Brasília.</li><li>Ex-governador teve passaporte apreendido e está proibido de sair do país.</li></ul></aside>",
+      "slug": "stf-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rueda-a310a5dd",
+      "pagina_local": "stf-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rueda-a310a5dd.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-18T19:46:47.702339+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.1-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Supremo Tribunal Federal arquiva inquérito sobre ex-presidente e Polícia Federal",
+      "resumo": "O ministro Alexandre de Moraes determinou o encerramento do inquérito que investigava o ex-presidente Jair Bolsonaro por suposta interferência na corporação policial. A decisão ocorreu após manifestação da Procuradoria-Geral da República apontando ausência de elementos probatórios suficientes para oferecimento de denúncia.",
+      "corpo_html": "<h2>Origem da investigação</h2><p>O caso teve início no ano de 2020 após a saída do entao titular da Pasta da Justiça do governo federal. Na época, foram levantadas acusações relacionadas a trocas de diretores e condução de apurações policiais, o que motivou a abertura de procedimento investigativo.</p><h2>Manifestação da Procuradoria</h2><p>Em manifestação enviada ao Supremo Tribunal Federal, o órgão ministerial apontou que não foram constatadas provas bastantes para formalizar acusação contra o ex-chefe do Executivo, baseando o pedido de encerramento do caso.</p><h2>Determinação judicial</h2><p>O ministro responsável pelo caso acatou o entendimento do Ministério Público e determinou o arquivamento definitivo da apuração que tramitava na Suprema Corte sobre a conduta investigada.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Decisão do STF seguiu parecer da Procuradoria-Geral da República.</li><li>Investigação teve origem em acusações feitas pelo ex-ministro da Justiça em 2020.</li><li>Processo havia sido retomado em outubro de 2025 a pedido do Ministério Público.</li></ul></aside>",
+      "slug": "supremo-tribunal-federal-arquiva-inquerito-sobre-ex-presidente-e--779657a6",
+      "pagina_local": "supremo-tribunal-federal-arquiva-inquerito-sobre-ex-presidente-e--779657a6.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-18T19:44:19.739183+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Fachin pede urgência ao TSE sobre candidatura de Dallagnol",
       "resumo": "O presidente do Supremo Tribunal Federal solicitou ao Tribunal Superior Eleitoral uma definição rápida sobre a situação do ex-procurador. A medida ocorre em meio a decisões divergentes entre ministros da Suprema Corte.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/comercio.webp",
       "coletado_em": "2026-11-26T23:49:39.892964+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Atleta do Vasco da Gama é detido sob suspeita de tentativa de homicídio e outros crimes",
-      "resumo": "O jogador David Corrêa da Fonseca foi preso no centro de treinamento do clube por agentes de segurança do Rio de Janeiro e do Espírito Santo. A investigação apura possíveis ligações do atleta com organizações criminosas e outros delitos graves.",
-      "corpo_html": "<h2>Detalhes da Prisão</h2><p>O atleta David Corrêa da Fonseca, conhecido como David ou DVD, foi detido nesta quinta-feira (26) por policiais da 14ª Delegacia de Polícia do Leblon em conjunto com a Polícia Civil do Espírito Santo. A abordagem ocorreu nas dependências do Centro de Treinamento do Vasco da Gama.</p><h2>Acusações e Investigações</h2><p>As autoridades investigam a suposta participação do jogador em crimes de tentativa de homicídio, organização criminosa armada, tráfico de drogas e coação no curso do processo. Há apurações sobre supostos vínculos com facções criminosas tanto no Espírito Santo quanto na comunidade da Rocinha, localizada na zona sul do Rio de Janeiro, com diligências ainda em andamento.</p><h2>Posicionamento Institucional</h2><p>Em nota oficial, a diretoria do Vasco da Gama declarou que colocou o departamento jurídico à disposição do atleta desde o momento em que tomou conhecimento da situação. O clube acompanha o caso de perto e aguarda a conclusão dos trâmites legais pelas autoridades competentes, optando por não realizar novos comentários por respeito ao devido processo legal.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Prisão ocorreu em ação integrada entre polícias civis.</li><li>Investigação envolve suspeitas de tentativa de homicídio e tráfico.</li><li>Clube informou que acompanha o caso com seu departamento jurídico.</li></ul></aside>",
-      "slug": "atleta-do-vasco-da-gama-e-detido-sob-suspeita-de-tentativa-de-hom-2c6e7f3d",
-      "pagina_local": "atleta-do-vasco-da-gama-e-detido-sob-suspeita-de-tentativa-de-hom-2c6e7f3d.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/jogador-do-vasco-e-preso-por-suspeita-de-tentativa-de-homicidio",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-26T23:49:16.892613+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Encontro entre presidente e governador eleito de Minas Gerais aborda renegociação da dívida estadual",
-      "resumo": "O presidente Luiz Inácio Lula da Silva reuniu-se com o governador eleito de Minas Gerais, Cleitinho, para discutir o pagamento da dívida do estado com a União. A conversa abordou os parâmetros do Programa de Pleno Pagamento da Dívida dos Estados e a realização de novas reuniões técnicas.",
-      "corpo_html": "<h2>Reunião no Palácio da Alvorada</h2><p>O presidente Luiz Inácio Lula da Silva recebeu o governador eleito de Minas Gerais, Cleitinho, acompanhado do ministro da Fazenda, Dario Durigan, e do procurador do estado Danilo Castro. Na pauta, esteve a negociação da dívida de aproximadamente R$ 180 bilhões do estado com a União por meio do Programa de Pleno Pagamento da Dívida dos Estados. O governo federal destacou que eventuais propostas devem respeitar os marcos legais e fiscais vigentes.</p><h2>Propostas e próximos passos técnicos</h2><p>A equipe do governador eleito apresentou uma proposta descrita como razoável para ambas as partes, que se enquadraria nas condições legais do programa federal e consideraria o impacto fiscal para a União. Uma nova reunião entre técnicos federais e estaduais foi agendada para o dia seguinte ao encontro, com mais encontros previstos para a semana seguinte.</p><h2>Relação institucional e pacificação</h2><p>O governador eleito classificou a conversa como extremamente positiva e pontuou a intenção de honrar os compromissos financeiros estaduais a partir de janeiro. Ele também mencionou o objetivo de buscar a pacificação política nacional e declarou que a relação institucional com o governo federal será pautada pelo respeito e pela democracia, além de estender um convite para a sua posse.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Dívida estadual avaliada em cerca de R$ 180 bilhões foi o tema central do encontro no Palácio da Alvorada.</li><li>Proposta apresentada pela equipe mineira será analisada por técnicos do Ministério da Fazenda.</li><li>Programa de Pleno Pagamento da Dívida dos Estados prevê renegociação por até 360 meses e redução de taxa de juros.</li></ul></aside>",
-      "slug": "encontro-entre-presidente-e-governador-eleito-de-minas-gerais-abo-5a764238",
-      "pagina_local": "encontro-entre-presidente-e-governador-eleito-de-minas-gerais-abo-5a764238.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-26T23:48:57.822659+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
