@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-19T19:50:11.658054+00:00",
+  "ultima_atualizacao": "2026-12-19T22:59:13.850782+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Supremo Tribunal Federal revisa centenas de penas de condenados pelos atos de 8 de janeiro",
+      "resumo": "O ministro Alexandre de Moraes reduziu as penas de 107 condenados pelos eventos de 8 de janeiro de 2023 no Supremo Tribunal Federal. As decisões utilizam critérios recentes definidos pelo plenário com base em uma nova lei da dosimetria.",
+      "corpo_html": "<h2>Revisão das penas</h2><p>O gabinete do ministro despachou a revisão das penalizações de dezenas de condenados em sequência nos dias recentes, totalizando 107 penas reavaliadas para baixo. A prioridade no atendimento é dada aos detentos já presos e àqueles que cumprem as menores penas.</p><h2>Critérios de cálculo</h2><p>O recálculo baseia-se em parâmetros validados pelo plenário do tribunal. Entre as diretrizes, destaca-se que, quando há múltiplos crimes cometidos em um mesmo contexto, as punições podem ser agrupadas ou a pena mais grave passa a prevalecer de acordo com as regras estabelecidas.</p><h2>Impacto e procedimentos</h2><p>As mudanças na legislação afetam regras de progressão de regime com prazos menores para cumprimento inicial em determinados casos. Para que o recálculo produza efeitos concretos, é necessário que cada defesa apresente o pedido formal ao magistrado responsável.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Centena de condenações revistas em despachos recentes</li><li>Aplicação de novos critérios de dosimetria definidos pelo STF</li><li>Potencial de impacto para centenas de pessoas condenadas</li></ul></aside>",
+      "slug": "supremo-tribunal-federal-revisa-centenas-de-penas-de-condenados-p-aeb2a82e",
+      "pagina_local": "supremo-tribunal-federal-revisa-centenas-de-penas-de-condenados-p-aeb2a82e.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-19T22:59:10.847570+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Ministro do Supremo Tribunal Federal revoga prisão de delegado no Rio de Janeiro",
+      "resumo": "O ministro Alexandre de Moraes determinou a soltura do ex-chefe da Polícia Civil fluminense, aplicando medidas cautelares que incluem o monitoramento eletrônico. A decisão ocorre no âmbito de apuração conduzida pela Polícia Federal sobre um esquema bilionário de lavagem de dinheiro.",
+      "corpo_html": "<h2>Liberdade provisória e medidas</h2><p>O delegado Marcos Vinicius Amim teve a prisão revogada por determinação do ministro Alexandre de Moraes, do Supremo Tribunal Federal. O alvará de soltura foi emitido transformando a detenção preventiva em liberdade provisória, acompanhada da imposição de medidas cautelares, entre as quais consta o uso de tornozeleira eletrônica. A saída da unidade prisional ocorreu no período da manhã.</p><h2>Investigação da Polícia Federal</h2><p>A prisão preventiva havia sido decretada em 15 de outubro de 2026, durante a oitava etapa da Operação Unha e Carne. A ofensiva da Polícia Federal foca na ligação de servidores públicos e políticos com uma estrutura criminosa suspeita de utilizar uma rede de postos de combustíveis na Região Metropolitana do Rio de Janeiro para ocultar valores.</p><h2>Movimentação financeira sob suspeita</h2><p>Os levantamentos conduzidos pelos órgãos de persecução penal indicam que o grupo investigado movimentou mais de R$ 7,6 bilhões ao longo de seis anos. No contexto desse esquema, o ex-chefe da Polícia Civil é apontado como suspeito de ter empregado sua posição para garantir proteção institucional aos envolvidos.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Decisão do STF converte prisão preventiva em liberdade provisória</li><li>Investigado deve utilizar tornozeleira eletrônica</li><li>Operação apura esquema com postos de combustíveis</li></ul></aside>",
+      "slug": "ministro-do-supremo-tribunal-federal-revoga-prisao-de-delegado-no-9cb70a2d",
+      "pagina_local": "ministro-do-supremo-tribunal-federal-revoga-prisao-de-delegado-no-9cb70a2d.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-19T22:58:53.838605+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Congresso Nacional aprova Projeto de Lei Orçamentária para 2027",
       "resumo": "O Congresso Nacional aprovou o Projeto de Lei Orçamentária Anual para 2027, que estabelece despesas totais de R$ 7,5 trilhões. O texto segue agora para sanção presidencial e contempla ajustes fiscais, além de definir o valor do salário mínimo em R$ 1.743.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/justica.webp",
       "coletado_em": "2026-11-29T00:34:00.712805+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Supremo Tribunal Federal prorroga investigações da Polícia Federal sobre produção cinematográfica",
-      "resumo": "O ministro Edson Fachin autorizou a extensão do prazo para a Polícia Federal concluir apurações relacionadas ao financiamento de uma cinebiografia. As diligências fazem parte de investigações mais amplas sobre movimentações financeiras e agentes públicos.",
-      "corpo_html": "<h2>Extensão de Prazo</h2><p>O presidente do Supremo Tribunal Federal, ministro Edson Fachin, concedeu um novo período para que a Polícia Federal finalize os trabalhos investigativos. A medida atende a uma solicitação dos próprios investigadores, que apontaram a necessidade de cumprir diligências ainda pendentes, contando com parecer favorável da Procuradoria-Geral da República.</p><h2>Contexto das Apurações</h2><p>O inquérito está inserido no âmbito de investigações que examinam fraudes financeiras e a atuação de agentes públicos. As autoridades verificam a origem e o destino de valores transferidos para o financiamento de uma produção audiovisual sobre o ex-presidente Jair Bolsonaro, apurando possíveis crimes como lavagem de dinheiro e evasão de divisas.</p><h2>Posicionamento dos Citados</h2><p>Os investigados negam a ocorrência de irregularidades nas transações financeiras analisadas. Enquanto as diligências prosseguem dentro do novo prazo determinado pela Suprema Corte, os relatórios finais com os resultados deverão ser encaminhados ao tribunal assim que a etapa for concluída.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Prazo estendido por 60 dias para conclusão da apuração.</li><li>Investigação envolve suspeitas de lavagem de dinheiro e corrupção.</li><li>Defesa nega irregularidades nas negociações apontadas.</li></ul></aside>",
-      "slug": "supremo-tribunal-federal-prorroga-investigacoes-da-policia-federa-99024f54",
-      "pagina_local": "supremo-tribunal-federal-prorroga-investigacoes-da-policia-federa-99024f54.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigacao-da-pf-sobre-filme-dark-horse",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-11-29T00:33:11.124916+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Projeto de lei propõe perda de herança para quem promover curatela fraudulenta de idosos",
-      "resumo": "A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou um projeto que veda o recebimento de herança por parentes que moverem processos fraudulentos de curatela contra idosos. O texto também prevê o endurecimento de penalidades para crimes de apropriação indevida de bens e rend باستخدام curatela abusiva.",
-      "corpo_html": "<h2>Tramitação da proposta</h2><p>O projeto de lei foi aprovado na Comissão de Constituição e Justiça da Câmara dos Deputados e agora segue para votação em plenário. A proposta é de autoria do deputado Eriberto Medeiros e tramitou anteriormente na Comissão de Defesa dos Direitos do Idoso.</p><h2>Regra sobre a herança</h2><p>Pelo texto aprovado, parentes que promoverem de forma fraudulentamente processos de curatela contra pessoas idosas ficarão excluídos da herança. Para que a exclusão ocorra, a conduta abusiva precisará ser reconhecida por decisão judicial transitada em julgado.</p><h2>Alterações no Estatuto da Pessoa Idosa</h2><p>O projeto altera o Estatuto da Pessoa Idosa para estabelecer uma causa de aumento de pena nos casos de apropriação indevida de bens ou de pensão. A punição poderá ser elevada de um terço até a metade quando o delito estiver associado a processos judiciais de curatela fundamentados em motivos falsos.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Aprovação ocorreu na Comissão de Constituição e Justiça da Câmara dos Deputados.</li><li>Proposta determina a exclusão da herança para autores de curatela fraudulenta.</li><li>Texto prevê aumento de pena para crimes patrimoniais associados a processos abusivos.</li></ul></aside>",
-      "slug": "projeto-de-lei-propoe-perda-de-heranca-para-quem-promover-curatel-523f7d6c",
-      "pagina_local": "projeto-de-lei-propoe-perda-de-heranca-para-quem-promover-curatel-523f7d6c.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-28T18:53:31.592184+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
