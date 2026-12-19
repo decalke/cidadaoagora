@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-18T19:46:50.705165+00:00",
+  "ultima_atualizacao": "2026-12-19T05:03:23.359497+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "STF mantém início da reforma tributária para janeiro de 2027",
+      "resumo": "O Supremo Tribunal Federal decidiu manter o início da reforma tributária em 1º de janeiro de 2027, rejeitando pedidos de entidades empresariais para adiar a cobrança. A decisão ocorreu por 7 votos a 3 no plenário virtual.",
+      "corpo_html": "<h2>Decisão do Supremo</h2><p>Por 7 votos a 3, o Supremo Tribunal Federal decidiu manter a data de início da reforma tributária para 1º de janeiro de 2027. O plenário virtual concluiu o julgamento nesta sexta-feira e rejeitou o pedido apresentado por confederações empresariais que queriam o adiamento da cobrança dos novos tributos.</p><h2>Argumentos das partes</h2><p>As ações foram movidas por entidades da agricultura, pecuária, comércio, transporte e serviços, que apontaram riscos à segurança jurídica e ao planejamento financeiro devido ao prazo curto para definir regras e alíquotas. O relator, ministro Dias Toffoli, votou pela manutenção do cronograma por entender que não havia elementos suficientes para a suspensão, sendo acompanhado por outros seis ministros. A divergência foi aberta pelo ministro Luiz Fux, acompanhado por dois colegas, que defendeu o adiamento com base na regra constitucional da noventena.</p><h2>Cronograma e transição</h2><p>O novo sistema tributário prevê a entrada em vigor da Contribuição sobre Bens e Serviços e do Imposto sobre Bens e Serviços, com uma transição gradual que deve ser concluída em 2033. O julgamento analisou somente os pedidos de medidas cautelares e não encerra de forma definitiva os questionamentos constitucionais levantados pelas confederações.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Julgamento foi concluído nesta sexta-feira com placar de 7 a 3.</li><li>Entidades empresariais alegavam falta de segurança jurídica e planejamento.</li><li>Decisão atual refere-se apenas a medidas cautelares, sem análise definitiva de mérito.</li></ul></aside>",
+      "slug": "stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027-bf55488c",
+      "pagina_local": "stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027-bf55488c.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-19T05:01:09.183824+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Presidente Lula critica valores aprovados para emendas parlamentares e fundos",
+      "resumo": "O presidente Luiz Inácio Lula da Silva criticou o montante de recursos destinado a emendas parlamentares aprovado pelo Congresso Nacional. Ele também manifestou oposição aos fundos partidário e eleitoral.",
+      "corpo_html": "<h2>Críticas ao orçamento e emendas</h2><p>O presidente Luiz Inácio Lula da Silva manifestou insatisfação com os valores aprovados pelo Congresso Nacional para o orçamento destinado aos parlamentares. Durante evento em São Bernardo do Campo, o chefe do Executivo apontou que o montante totaliza R$ 68,7 bilhões, sendo uma parte expressiva em emendas individuais e o restante em recursos negociáveis. Segundo o presidente, a situação dificulta a governabilidade e contrasta com medidas de contenção de gastos adotadas pelo governo.</p><h2>Articulação e regime político</h2><p>Lula afirmou que pretende conversar com lideranças partidárias ao retornar a Brasília para avaliar o processo de votação que resultou no aumento das verbas. O mandatário defendeu a divisão de atribuições entre os poderes, ressaltando a importância do funcionamento do regime presidencialista com a distinção clara entre governar, legislar e julgar.</p><h2>Posicionamento sobre fundos públicos</h2><p>Além das emendas, o presidente declarou ser contrariado com a utilização de recursos públicos para o financiamento de campanhas e legendas por meio dos fundos partidário e eleitoral. De acordo com o discurso, o modelo atual concentra verbas em parlamentares que já possuem mandatos, prejudicando novos candidatos e lideranças comunitárias ou sindicais que buscam espaço na política.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Orçamento para emendas parlamentares aprovado atinge R$ 68,7 bilhões</li><li>Presidente questiona distribuição de verbas em comparação a cortes de gastos</li><li>Críticas também foram direcionadas ao financiamento público de partidos</li></ul></aside>",
+      "slug": "presidente-lula-critica-valores-aprovados-para-emendas-parlamenta-367bb0f0",
+      "pagina_local": "presidente-lula-critica-valores-aprovados-para-emendas-parlamenta-367bb0f0.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-19T05:00:18.042101+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "STF determina bloqueio de bens de Ibaneis Rocha e Antônio Rueda",
       "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal, ordenou o bloqueio de bens do ex-governador Ibaneis Rocha e de Antônio Rueda. A medida ocorre no âmbito de uma investigação da Polícia Federal sobre supostas fraudes e corrupção na negociação do antigo Banco Master pelo BRB.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/justica.webp",
       "coletado_em": "2026-11-27T08:18:05.224188+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Ministério da Pesca e Aquicultura busca ampliar consumo de pescado no Brasil",
-      "resumo": "O governo federal busca universalizar o consumo de pescado no país por meio de incentivos aos hábitos alimentares e valorização nutricional. Apesar de a média nacional ser inferior à mundial, o setor registra crescimento na produção e diversificação nas exportações.",
-      "corpo_html": "<h2>Incentivo nutricional e cultural</h2><p>O Ministério da Pesca e Aquicultura tem o objetivo de universalizar o consumo de pescados no país. A pasta destaca que o alimento é uma fonte de proteínas de alto valor biológico, além de fornecer ácidos graxos ômega-3, vitaminas e minerais essenciais. Campanhas de conscientização buscam associar o produto a hábitos regulares da população e destacar o menor impacto ambiental da atividade em comparação a outras proteínas animais.</p><h2>Panorama do consumo interno</h2><p>Conforme dados divulgados pela pasta, o brasileiro consome em média 12 quilos de peixe por ano, valor abaixo da média mundial de 20 quilos anuais. O índice nacional é impulsionado principalmente pelo consumo na Região Norte, enquanto estados do centro-sul registram marcas entre 2 quilos e 5 quilos por ano. Políticas públicas como o Programa Nacional de Alimentação Escolar priorizam a oferta do alimento na merenda.</p><h2>Produção e mercado externo</h2><p>Em 2025, a aquicultura em águas da União atingiu a marca de 179,6 mil toneladas, representando alta de 20,9% sobre o ano anterior e o maior resultado da série iniciada em 2019. A atividade movimentou R$ 1,47 bilhão e gerou 4.239 postos de trabalho. No comércio exterior, o Brasil registrou US$ 472 milhões em exportações e ampliou o diálogo com novos mercados na União Europeia e na África.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Consumo médio brasileiro de pescado é de 12 quilos por ano, enquanto a média mundial é de 20 quilos.</li><li>Aquicultura em águas da União alcançou 179,6 mil toneladas em 2025, um aumento de 20,9% em relação a 2024.</li><li>Produtos brasileiros chegaram a 19 novos países desde 2023, somando US$ 472 milhões em exportações.</li></ul></aside>",
-      "slug": "ministerio-da-pesca-e-aquicultura-busca-ampliar-consumo-de-pescad-d92121fe",
-      "pagina_local": "ministerio-da-pesca-e-aquicultura-busca-ampliar-consumo-de-pescad-d92121fe.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/feijoada-e-peixe-ministerio-quer-ampliar-consumo-de-pescado-no-pais",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/comercio.webp",
-      "coletado_em": "2026-11-27T08:17:57.088513+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Trajetória e legado de Benedita da Silva na política nacional",
-      "resumo": "A parlamentar Benedita da Silva encerra seu mandato após quatro décadas dedicadas à vida pública, período em que acumulou marcos pioneiros e vitórias legislativas importantes. Em entrevista recente, ela avaliou sua última campanha eleitoral, a importância de suas origens e a relação entre sua fé e a atuação parlamentar.",
-      "corpo_html": "<h2>Histórico e Pioneirismo</h2><p>A trajetória institucional de Benedita da Silva começou na Câmara de Vereadores do Rio de Janeiro, antes de sua eleição para a Assembleia Constituinte em 1986. Ao longo de quatro décadas no Congresso Nacional, ela acumulou mandatos como deputada federal e uma passagem pelo Senado a partir de 1994. Seu pioneirismo abriu espaço para novas lideranças e impulsionou debates sobre representatividade e inclusão social na política brasileira.</p><h2>Atuação Parlamentar e Projetos</h2><p>Entre as iniciativas legislativas defendidas pela parlamentar ao longo de sua carreira estão propostas voltadas para a garantia de direitos trabalhistas, como a PEC das Domésticas, categoria da qual ela própria fez parte em sua juventude. Outras medidas de sua autoria incluíram projetos direcionados a mães presas e a regulamentação da Língua Brasileira de Sinais, refletindo pautas ligadas às suas vivências pessoais e sociais.</p><h2>Balanço e Planos Futuros</h2><p>Na reta final de seu mandato legislativo, a deputada destacou que o encerramento de sua passagem pela Câmara dos Federais já estava planejado, independentemente do desfecho da disputa pelo Senado nas eleições de 2026. Ela ressaltou a importância do equilíbrio emocional e da religiosidade para lidar com os resultados eleitorais e os desafios enfrentados ao longo de sua trajetória na vida pública.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Benedita da Silva disputou 13 eleições ao longo de sua carreira, obtendo nove vitórias e quatro derrotas.</li><li>Foi a primeira mulher negra a ocupar uma cadeira no Senado Federal e a governar o estado do Rio de Janeiro.</li><li>Participou da Assembleia Constituinte de 1986 e teve projetos aprovados como a regulamentação da profissão de empregada doméstica.</li></ul></aside>",
-      "slug": "trajetoria-e-legado-de-benedita-da-silva-na-politica-nacional-d8884e21",
-      "pagina_local": "trajetoria-e-legado-de-benedita-da-silva-na-politica-nacional-d8884e21.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/com-40-anos-na-politica-benedita-abriu-caminhos-para-mulheres-negras",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/comercio.webp",
-      "coletado_em": "2026-11-26T23:49:39.892964+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
