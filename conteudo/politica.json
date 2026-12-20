@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-20T08:00:06.306140+00:00",
+  "ultima_atualizacao": "2026-12-20T14:27:26.909691+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,23 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Dados do Ministério apontam queda em homicídios e feminicídios no país",
+      "resumo": "O Ministério da Justiça e da Segurança Pública divulgou números que mostram retração nos homicídios dolosos e nos feminicídios no Brasil. As estatísticas reúnem os registros contabilizados entre os meses de janeiro e novembro.",
+      "corpo_html": "<h2>Balanço de homicídios</h2><p>O país contabilizou 25.936 homicídios dolosos entre janeiro e novembro, representando uma diminuição em relação ao mesmo período do ano anterior, que teve 28.907 ocorrências. A diferença representa 2.971 vítimas a menos. O governo informou que o acumulado constitui o menor patamar da série histórica iniciada em 2015, enquanto o maior registro ocorreu em 2017 com 51.136 casos.</p><h2>Comparativo e feminicídios</h2><p>A taxa brasileira de homicídios intencionais situa-se em 12,11 vítimas por 100 mil habitantes, patamar superior ao verificado em nações vizinhas conforme dados das Nações Unidas. No mesmo intervalo de janeiro a novembro, os registros de feminicídio passaram de 1.419 para 1.335 vítimas, configurando um recuo e o menor patamar para o período desde o ano de 2022.</p><h2>Ações de segurança</h2><p>O secretário nacional de segurança pública pontuou que a cooperação entre as corporações de segurança contribuiu para a retração nos índices criminais. O trabalho envolve o combate estruturado ao crime organizado, desarticulação financeira, apreensão de armamentos, captura de líderes e o aprimoramento da inteligência policial.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Redução de 10,3% nos homicídios dolosos entre janeiro e novembro</li><li>Queda de 5,9% no número de vítimas de feminicídio no período</li><li>Taxa atual é de 12,11 vítimas por 100 mil habitantes no país</li></ul></aside>",
+      "slug": "dados-do-ministerio-apontam-queda-em-homicidios-e-feminicidios-no-ddc399c2",
+      "pagina_local": "dados-do-ministerio-apontam-queda-em-homicidios-e-feminicidios-no-ddc399c2.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-20T14:27:23.906886+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Receita Federal recupera valores bilionários em acordos com Americanas e Raízen",
       "resumo": "A Receita Federal firmou transações tributárias que somam cerca de R$ 30 bilhões em créditos fiscais com o Grupo Americanas e a Raízen. Os acordos visam reduzir o contencioso administrativo e judicial, priorizando soluções consensuais para débitos fiscais.",
@@ -1822,23 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/instituicoes.webp",
       "coletado_em": "2026-11-30T21:21:56.634537+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Governo institui equipe para planejar a cerimonia de posse presidencial de 2027",
-      "resumo": "Uma portaria oficializou a criacao de um grupo de trabalho temporario encarregado de articular os preparativos para a solenidade de posse do presidente e do vice-presidente marcada para o inicio de 2027. A equipe reune diversos nomes do servico publico e atuara sem remuneracao ate o encerramento das atividades previsto para fevereiro de 2027.",
-      "corpo_html": "<h2>Criacao e estrutura</h2><p>O Diario Oficial da União publicou a portaria que institui o Grupo de Coordenação da Cerimônia de Posse Presidencial de 2027. A coordenacao-geral ficara a cargo da primeira-dama Rosangela Lula da Silva, com Marcio Tavares dos Santos atuando como coordenador-geral adjunto e Cassius Antonio da Rosa como secretario-executivo. Outras onze pessoas foram nomeadas como integrantes do comite.</p><h2>Funcionamento e prazos</h2><p>O colegiado tera carater temporario e suas atividades serao encerradas em 6 de fevereiro de 2027, logo apos a realizacao do evento prevista para o dia 5 de janeiro de 2027. A participacao no grupo nao tera remuneracao financeira. Os trabalhos poderao ocorrer de forma presencial ou por videoconferencia, sendo permitida tambem a convite a participacao de representantes de outras instituicoes publicas ou privadas.</p><h2>Objetivos da articulacao</h2><p>A finalidade da iniciativa e assegurar a integracao entre as diferentes entidades da administracao publica federal envolvidas na preparacao da solenidade que marca o inicio do novo mandato do presidente Luiz Inacio Lula da Silva e do vice-presidente Geraldo Alckmin. A programacao cultural associada a ocasiao esta em fase de elaboracao e sera divulgada posteriormente.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A primeira-dama Rosangela Lula da Silva coordenara o grupo encarregado do planejamento.</li><li>A previsao de publico estimada pelo Palacio do Planalto e de 500 mil pessoas.</li><li>O encerramento das atividades da equipe esta estipulado para o dia 6 de fevereiro de 2027.</li></ul></aside>",
-      "slug": "governo-institui-equipe-para-planejar-a-cerimonia-de-posse-presid-8d2b68cf",
-      "pagina_local": "governo-institui-equipe-para-planejar-a-cerimonia-de-posse-presid-8d2b68cf.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-30T21:20:22.434262+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
