@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-20T14:27:26.909691+00:00",
+  "ultima_atualizacao": "2026-12-20T19:17:43.918058+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Anúncio de novos nomes para o governo e permanência de ministros",
+      "resumo": "O presidente Luiz Inácio Lula da Silva anunciou novos nomes para a composição ministerial do próximo mandato com início em 5 de janeiro de 2027. Entre as definições, três ministros atuais permanecem nos cargos e o embaixador Audo Araújo Faleiro foi indicado para o Ministério das Relações Exteriores.",
+      "corpo_html": "<h2>Indicação para a pasta diplomática</h2><p>O embaixador Audo Araújo Faleiro foi indicado para comandar o Ministério das Relações Exteriores. Diplomata desde 1996 e com 61 anos de idade, ele atua atualmente como assessor adjunto da Assessoria Especial do Presidente da República e possui passagens diplomáticas por Paris, Venezuela, Equador e Genebra.</p><h2>Permanência de ministros atuais</h2><p>Três atuais integrantes da equipe de governo foram confirmados na continuidade de suas funções para o mandato com início em 5 de janeiro de 2027. Permanecem Esther Dweck no comando da Gestão e Inovação em Serviços Públicos, Luiz Marinho no Trabalho e Emprego, e Margareth Menezes na Cultura.</p><h2>Outras definições ministeriais</h2><p>Durante a transmissão, o presidente também comentou sobre escolhas anunciadas ao longo da semana, incluindo a confirmação de Alexandre Padilha na Saúde, a indicação do banqueiro Luiz Carlos Trabuco para a Fazenda, o convite para Márcio Elias Rosa assumir a Defesa e a escolha do vice-presidente Geraldo Alckmin para a Segurança Pública.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Audo Araújo Faleiro foi indicado para o Ministério das Relações Exteriores em substituição a Mauro Vieira.</li><li>Os ministros Esther Dweck, Luiz Marinho e Margareth Menezes continuarão em suas pastas atuais.</li><li>Novos nomes para outras pastas já haviam sido divulgados ao longo da semana pelo presidente.</li></ul></aside>",
+      "slug": "anuncio-de-novos-nomes-para-o-governo-e-permanencia-de-ministros-720ffc97",
+      "pagina_local": "anuncio-de-novos-nomes-para-o-governo-e-permanencia-de-ministros-720ffc97.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-20T19:17:30.300349+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Lula critica submissão a líderes estrangeiros e defende bloco regional na América do Sul",
+      "resumo": "O presidente Luiz Inácio Lula da Silva criticou a postura submissa de lideranças políticas diante de governantes internacionais e questionou iniciativas externas de segurança. Durante transmissão na internet, o chefe do Executivo defendeu a união dos países sul-americanos em um bloco coeso para negociar em igualdade com regiões como a Ásia e a Europa.",
+      "corpo_html": "<h2>Criticas a atitudes submissas</h2><p>Durante uma transmissão ao vivo no YouTube mediada pelo deputado federal André Janones (Rede-MG), o presidente Luiz Inácio Lula da Silva abordou a postura de governantes que buscam suporte político ou financeiro no exterior por meio da submissão a líderes estrangeiros. O presidente declarou que esse tipo de comportamento não garante auxílio externo, pontuando que o reconhecimento internacional e a atração de parcerias reais estão condicionados à responsabilidade na condução da economia nacional, à previsibilidade institucional e à seriedade administrativa.</p><h2>Questionamento ao Escudo das Américas</h2><p>No pronunciamento realizado neste domingo (20), Lula questionou a efetividade do chamado Escudo das Américas. A iniciativa trata-se de uma coalizão encabeçada pelos Estados Unidos que reúne mais de uma dezena de países latino-americanos com o objetivo alegado de combater o narcotráfico e os cartéis de drogas. O presidente ressaltou que a criação de mecanismos desse tipo, formados na gestão de Donald Trump, não substitui a necessidade de respeito próprio e soberania de cada país.</p><h2>Proposta de integração sul-americana</h2><p>Como alternativa a alianças dependentes, o presidente brasileiro defendeu a integração dos países da América do Sul em uma organização regional fortalecida. De acordo com Lula, a consolidação desse bloco é fundamental para que as nações sul-americanas consigam disputar e negociar em condições de igualdade com outros agrupamentos internacionais, como o bloco asiático e o europeu.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Lula afirmou que o apoio externo depende de estabilidade econômica, previsibilidade e seriedade institucional interna.</li><li>O presidente questionou o Escudo das Américas, coalizão liderada pelos Estados Unidos para combater cartéis de drogas.</li><li>A proposta apresentada defende a criação de um bloco forte na América do Sul para negociações com outros blocos internacionais.</li></ul></aside>",
+      "slug": "lula-critica-submissao-a-lideres-estrangeiros-e-defende-bloco-reg-577158d2",
+      "pagina_local": "lula-critica-submissao-a-lideres-estrangeiros-e-defende-bloco-reg-577158d2.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-20T19:17:23.014254+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.6-flash",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Dados do Ministério apontam queda em homicídios e feminicídios no país",
       "resumo": "O Ministério da Justiça e da Segurança Pública divulgou números que mostram retração nos homicídios dolosos e nos feminicídios no Brasil. As estatísticas reúnem os registros contabilizados entre os meses de janeiro e novembro.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/justica.webp",
       "coletado_em": "2026-12-02T08:55:59.386946+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Presidente Lula comparece ao velório do ex-presidente do Senado Eunício Oliveira em Brasília",
-      "resumo": "O presidente Luiz Inácio Lula da Silva esteve presente no velório do ex-presidente do Senado Eunício Oliveira, realizado no Congresso Nacional. O político cearense faleceu aos 74 anos após enfrentar tratamento de saúde nos últimos meses.",
-      "corpo_html": "<h2>Despedida no Congresso Nacional</h2><p>O presidente Luiz Inácio Lula da Silva compareceu ao Salão Negro do Congresso Nacional para prestar suas homenagens ao ex-presidente do Senado, Eunício Oliveira. Durante a visita, o chefe do Executivo conversou com os familiares do político cearense, incluindo a esposa Mônica Paes de Andrade e o filho Rodrigo Antônio Paes de Andrade. O falecimento ocorreu no último domingo, aos 74 anos.</p><h2>Trajetória pública e homenagens</h2><p>Por meio de manifestação pública, Lula pontuou a relevância da atuação do parlamentar nos debates nacionais e ressaltou o histórico de diálogo respeitoso mantido entre ambos ao longo dos anos. Eunício Oliveira exerceu quatro mandatos como deputado federal pelo MDB, chefiou o Ministério da Ciência e Tecnologia entre 2004 e 2005 e liderou o Senado Federal no período de 2017 a 2019.</p><h2>Presenças institucionais e sepultamento</h2><p>A cerimônia fúnebre contou com a participação de várias lideranças políticas, entre as quais os presidentes da Câmara dos Deputados, Hugo Motta, e do Senado Federal, Davi Alcolumbre. O político lidava com um tratamento prolongado contra leucemia e mielodisplasia. O sepultamento do corpo foi agendado para a tarde no cemitério Campo da Esperança, localizado na capital federal.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Lula compareceu ao Salão Negro do Congresso Nacional nesta terça-feira.</li><li>O velório reuniu autoridades como os presidentes da Câmara e do Senado.</li><li>O sepultamento foi programado para a tarde no cemitério Campo da Esperança.</li></ul></aside>",
-      "slug": "presidente-lula-comparece-ao-velorio-do-ex-presidente-do-senado-e-1169985d",
-      "pagina_local": "presidente-lula-comparece-ao-velorio-do-ex-presidente-do-senado-e-1169985d.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-12-02T08:55:47.665941+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Acordo judicial encerra processo contra deputada estadual sobre assédio eleitoral",
-      "resumo": "A parlamentar fechou um acordo com o Ministério Público do Trabalho para encerrar uma ação judicial relacionada a publicações em redes sociais após as eleições. O entendimento prevê o pagamento de um valor destinado ao Fundo de Amparo ao Trabalhador e o cumprimento de prazos específicos.",
-      "corpo_html": "<h2>Detalhes do Acordo Judicial</h2><p>A deputada estadual Índia Armelau firmou um compromisso com o Ministério Público do Trabalho para encerrar a ação que tramitava na Justiça trabalhista. Ficou estabelecido o pagamento de R$ 100 mil, com prazo de 10 dias para a quitação do montante, que será direcionado ao Fundo de Amparo ao Trabalhador. O juiz responsável determinou que eventuais descumprimentos sejam comunicados dentro do mesmo prazo.</p><h2>Origem da Investigação</h2><p>A investigação teve início após a divulgação de mensagens em perfis de redes sociais logo após o segundo turno das eleições. As publicações sugeriam que empregadores verificassem as redes sociais de seus trabalhadores para identificar votos na eleição presidencial. A Justiça já havia ordenado anteriormente a exclusão dessas mensagens dos canais da parlamentar.</p><h2>Posicionamento da Defesa</h2><p>Em nota pública divulgada em suas redes sociais, a deputada afirmou que o caso decorreu de um erro de interpretação e que a postagem original pertencia a terceiros. A parlamentar declarou que defende a diversidade ideológica, o respeito às escolhas políticas e relações equilibradas entre empregadores e empregados, ressaltando que as publicações contestadas foram removidas prontamente.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Pagamento fixado em R$ 100 mil com repasse ao Fundo de Amparo ao Trabalhador</li><li>Homologação do acordo ocorreu em 28 de novembro pela Justiça do Trabalho</li><li>Determinação anterior exigiu a remoção de postagens em redes sociais</li></ul></aside>",
-      "slug": "acordo-judicial-encerra-processo-contra-deputada-estadual-sobre-a-908e0a52",
-      "pagina_local": "acordo-judicial-encerra-processo-contra-deputada-estadual-sobre-a-908e0a52.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/deputada-pagara-r-100-mil-para-encerrar-acao-sobre-assedio-eleitoral",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-11-30T21:21:56.634537+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
