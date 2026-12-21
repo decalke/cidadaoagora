@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-21T05:29:10.703228+00:00",
+  "ultima_atualizacao": "2026-12-21T22:35:38.372325+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "STF homologa acordo de R$ 1 bilhão entre União e o estado de Rondônia",
+      "resumo": "O Supremo Tribunal Federal aprovou um acordo consensual entre a Advocacia-Geral da União e o governo de Rondônia para solucionar uma disputa histórica relacionada a servidores. O pacto prevê a utilização de créditos para a amortização da dívida estadual.",
+      "corpo_html": "<h2>Detalhes do Acordo Homologado</h2><p>O ministro Gilmar Mendes, do Supremo Tribunal Federal, aprovou formalmente a composição celebrada entre a Advocacia-Geral da União e o governo estadual. A tratativa busca encerrar uma demanda judicial considerada a maior da história do estado de Rondônia, envolvendo mais de 5 mil trabalhadores e evitando litígios prolongados.</p><h2>Origem da Controvérsia</h2><p>A questão teve início após a transição administrativa decorrente da criação do estado de Rondônia, quando servidores do antigo Território Federal ganharam o direito constitucional de migrar para os quadros federais. Enquanto os trâmites ocorriam, coube ao estado realizar o pagamento dos salários desses profissionais, gerando a necessidade posterior de ressarcimento por parte da União.</p><h2>Forma de Pagamento e Prazos</h2><p>Para alcançar o montante global, equipes técnicas examinaram milhões de registros de folha de pagamento. Em vez de desembolso financeiro imediato ou emissão de precatórios, o valor será abatido no saldo devedor do contrato de refinanciamento da dívida estadual com a União. Adicionalmente, a União assumiu o compromisso de finalizar até 31 de julho de 2028 a análise administrativa de 1,6 mil termos de opção que ainda se encontram pendentes.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Acordo homologado envolve o valor total de R$ 1 bilhão.</li><li>O processo judicial aborda a situação de mais de 5 mil servidores do extinto território.</li><li>O crédito será aplicado na amortização do contrato de refinanciamento da dívida de Rondônia.</li></ul></aside>",
+      "slug": "stf-homologa-acordo-de-r-1-bilhao-entre-uniao-e-o-estado-de-rondo-4d84569c",
+      "pagina_local": "stf-homologa-acordo-de-r-1-bilhao-entre-uniao-e-o-estado-de-rondo-4d84569c.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-21T22:35:16.765075+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Congresso Nacional aprova projeto que enquadra obsolescência programada como prática abusiva",
+      "resumo": "A Câmara dos Deputados aprovou um projeto de lei que classifica a obsolescência programada e a restrição de consertos fora de redes autorizadas como práticas abusivas. A medida agora depende da sanção presidencial para entrar em vigor e alterar o Código de Defesa do Consumidor.",
+      "corpo_html": "<h2>Mudanças no Código de Defesa do Consumidor</h2><p>A proposta aprovada classifica como prática abusiva a obsolescência programada, que consiste na manipulação artificial da durabilidade de produtos ou componentes. O texto também protege a livre escolha do comprador sobre o local de reparo dos bens adquiridos, permitindo que a decisão de manter a garantia de fábrica fique a critério do consumidor, com exceção de casos determinados por norma estatal.</p><h2>Direito ao reparo e fornecimento de peças</h2><p>O projeto estabelece que fabricantes, produtores, construtores e importadores garantam acesso a ferramentas, peças sobressalentes, manuais e informações técnicas necessárias para o conserto de mercadorias. A oferta desses itens deve ser assegurada pelo prazo mínimo de cinco anos, contados a partir da introdução do produto no mercado.</p><h2>Sanções previstas e tramitação</h2><p>Empresas que descumprirem as regras relativas ao direito ao reparo estarão sujeitas a penalidades financeiras, com multas estipuladas entre R$ 10 mil e R$ 50 mil. Para passar a valer oficialmente, o texto do Projeto de Lei 805/2024 necessita da sanção do presidente da República.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Obsolescência programada é incluída no Código de Defesa do Consumidor.</li><li>Proposta garante o direito ao reparo e proíbe o pareamento de peças.</li><li>Empresas infratoras poderão receber multas entre R$ 10 mil e R$ 50 mil.</li></ul></aside>",
+      "slug": "congresso-nacional-aprova-projeto-que-enquadra-obsolescencia-prog-86d614df",
+      "pagina_local": "congresso-nacional-aprova-projeto-que-enquadra-obsolescencia-prog-86d614df.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-21T22:34:24.218027+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Presidente Lula comemora a transição para a escala de trabalho de cinco dias",
       "resumo": "O governo federal celebrou a transição para a nova jornada de trabalho e destacou o apoio ministerial para resolver eventuais impasses entre empregados e empregadores. A medida altera o limite semanal de horas trabalhadas sem causar redução nos salários.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/justica.webp",
       "coletado_em": "2026-12-04T07:51:57.642173+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Novo parecer do Projeto de Lei das Mercados Digitais altera critérios de fiscalização",
-      "resumo": "Uma nova versão do Projeto de Lei 4675/2025 foi apresentada na Câmara dos Deputados com alterações nos critérios de enquadramento de grandes plataformas de tecnologia. O texto define novas exigências financeiras e qualitativas para a atuação do Conselho Administrativo de Defesa Econômica na regulação da concorrência.",
-      "corpo_html": "<h2>Modificações nos critérios de enquadramento</h2><p>O relator da matéria na Câmara dos Deputados apresentou um substitutivo que eleva de quatro para seis os parâmetros simultâneos exigidos para que uma plataforma seja considerada agente econômico de relevância sistêmica. Além disso, o texto exige que o grupo econômico atue como controlador de acesso ou de funcionamento de um ecossistema digital composto por múltiplos produtos antes da análise dessas características. O requisito financeiro foi mantido, exigindo faturamento bruto anual global acima de R$ 50 bilhões no mundo ou faturamento superior a R$ 5 bilhões no Brasil.</p><h2>Regras para interoperabilidade e atuação do Cade</h2><p>O projeto estabelece a criação de uma Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica, órgão vinculado ao Ministério da Justiça e Segurança Pública. Com as mudanças, a interoperabilidade entre diferentes serviços e plataformas passa a poder ser onerosa, permitindo que as companhias cobrem pela integração com seus sistemas. O enquadramento financeiro e qualitativo não resulta em designação automática, dependendo de processos específicos com a participação das empresas e análise de riscos concorrenciais.</p><h2>Tramitação e impacto no setor</h2><p>A proposta pode ser votada na Câmara dos Deputados, onde necessita de maioria simples, antes de seguir para o Senado. O texto não aborda regulamentação de conteúdos ou moderação de redes sociais, focando na concentração de poder econômico. A regulação poderá abranger setores como sistemas operacionais, comércio eletrônico, marketplaces, computação em nuvem, mecanismos de busca e redes sociais, podendo determinar obrigações como transparência e portabilidade de dados.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A nova versão ampliou de quatro para seis o número de critérios qualitativos cumulativos para o enquadramento das empresas.</li><li>O projeto mantém a exigência de faturamento bruto anual global superior a R$ 50 bilhões ou faturamento no Brasil superior a R$ 5 bilhões.</li><li>A interoperabilidade deixa de ser obrigatoriamente gratuita, permitindo que as empresas cobrem pela integração com seus sistemas.</li></ul></aside>",
-      "slug": "novo-parecer-do-projeto-de-lei-das-mercados-digitais-altera-crite-1847ad8c",
-      "pagina_local": "novo-parecer-do-projeto-de-lei-das-mercados-digitais-altera-crite-1847ad8c.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-limita-alcance-de-fiscalizacao",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/economia.webp",
-      "coletado_em": "2026-12-03T11:27:41.887481+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Polícia Federal cumpre mandados e prisões em investigação de desvios na Saúde gaúcha",
-      "resumo": "A Polícia Federal prendeu dois investigados por esquema de desvio de verbas de emendas parlamentares destinadas a hospitais no Rio Grande do Sul. A operação abrangeu ordens de busca e apreensão e medidas cautelares em municípios gaúchos e em Brasília.",
-      "corpo_html": "<h2>Prisões e investigações</h2><p>A Polícia Federal efetuou a prisão preventiva de duas pessoas investigadas por supostos desvios de verbas de emendas parlamentares direcionadas para a área da saúde no Rio Grande do Sul. Os alvos são apontados como articuladores na captação de recursos junto a parlamentares gaúchos. As apurações indicam que os valores eram repassados por meio de pagamentos a empresas ligadas aos suspeitos sem a devida prestação de serviços.</p><h2>Alcance da operação</h2><p>A operação desdobrou-se a partir de análises de materiais apreendidos anteriormente, revelando indícios de envolvimento de outros parlamentares e intermediários na destinação de verbas para instituições administradas pelo grupo Ana Nery, localizado em Santa Cruz do Sul. Entre as medidas cumpridas constam dezenas de mandados de busca e apreensão e busca pessoal, além de restrições de circulação e acesso a órgãos públicos em cidades do Rio Grande do Sul e em Brasília.</p><h2>Contexto dos recursos</h2><p>Os montantes investigados referem-se a emendas parlamentares voltadas para hospitais gaúchos. A decisão judicial destacou a relevância da proteção aos recursos públicos direcionados à saúde da população. Os órgãos competentes seguem com as apurações enquanto buscam manifestações das defesas dos citados no processo.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Dois investigados foram presos preventivamente na segunda fase da Operação EmendaFest.</li><li>Investigadores apontam o desvio de cerca de R$ 8 milhões em recursos públicos.</li><li>Medidas cautelares incluíram buscas e apreensões e restrições de acesso ao Congresso Nacional.</li></ul></aside>",
-      "slug": "policia-federal-cumpre-mandados-e-prisoes-em-investigacao-de-desv-bfc0b9f5",
-      "pagina_local": "policia-federal-cumpre-mandados-e-prisoes-em-investigacao-de-desv-bfc0b9f5.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-autoriza-e-pf-prende-dois-acusados-por-desvios-na-saude-gaucha",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-12-03T11:27:14.824036+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
