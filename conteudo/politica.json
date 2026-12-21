@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-20T19:17:43.918058+00:00",
+  "ultima_atualizacao": "2026-12-21T05:29:10.703228+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,40 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Presidente Lula comemora a transição para a escala de trabalho de cinco dias",
+      "resumo": "O governo federal celebrou a transição para a nova jornada de trabalho e destacou o apoio ministerial para resolver eventuais impasses entre empregados e empregadores. A medida altera o limite semanal de horas trabalhadas sem causar redução nos salários.",
+      "corpo_html": "<h2>Implementação da nova jornada</h2><p>A mudança que substitui o antigo modelo de trabalho por cinco dias de atividade semanal entrou em vigor na última quarta-feira (16). A alteração está fundamentada na Emenda Constitucional 141/2026 e estabelece que a carga horária máxima semanal seja reduzida de 44 para 42 horas, garantindo aos trabalhadores dois dias de descanso remunerado sem que haja diminuição na remuneração.</p><h2>Diálogo e resolução de impasses</h2><p>O presidente Luiz Inácio Lula da Silva reconheceu que a transição pode gerar dificuldades pontuais em determinadas categorias e setores econômicos. Para contornar esses casos, o Ministério do Trabalho e os sindicatos estão preparados para negociar diretamente com os empresários e buscar soluções. A legislação permite que as empresas continuem funcionando aos fins de semana desde que as equipes sejam organizadas conforme as novas determinações.</p><h2>Histórico e próximas etapas</h2><p>A conquista da nova jornada é apontada como resultado de reivindicações do movimento sindical que ganharam força na década de 1980 e culminaram na redução constitucional anterior de 48 para 44 horas. O cronograma estabelecido prevê uma etapa posterior para a Emenda Constitucional 141/2026, com uma nova redução no limite semanal para 40 horas prevista para 16 de dezembro de 2027.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A nova escala de cinco dias de trabalho começou a vigorar na última quarta-feira (16).</li><li>A jornada máxima semanal passa de 44 para 42 horas, mantendo o valor dos salários.</li><li>O Ministério do Trabalho e os sindicatos estão preparados para dialogar sobre dificuldades pontuais.</li></ul></aside>",
+      "slug": "presidente-lula-comemora-a-transicao-para-a-escala-de-trabalho-de-f66c7032",
+      "pagina_local": "presidente-lula-comemora-a-transicao-para-a-escala-de-trabalho-de-f66c7032.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/instituicoes.webp",
+      "coletado_em": "2026-12-21T05:29:07.700795+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
+    {
+      "titulo": "Governo federal edita Medida Provisória para proteger depósitos no Banco de Brasília",
+      "resumo": "O governo federal publicou a Medida Provisória nº 1.408/2026 para estabelecer um plano de emergência que protege depósitos judiciais e valores públicos mantidos no Banco de Brasília (BRB). A medida integra um acordo homologado pelo Supremo Tribunal Federal para reestruturar financeiramente a instituição sem levá-la à federalização ou liquidação.",
+      "corpo_html": "<h2>Contexto da Medida Provisória</h2><p>O governo federal publicou a Medida Provisória nº 1.408/2026 assinada pelo presidente Luiz Inácio Lula da Silva e pelo secretário-executivo do Ministério da Fazenda, Rogério Ceron. O texto estabelece um plano de emergência para proteger e garantir a disponibilidade de dinheiro de processos judiciais, órgãos públicos, precatórios e requisições de pequeno valor no Banco de Brasília. A regra provisória está em consonância com o acordo homologado pelo ministro Luiz Fux, do Supremo Tribunal Federal, firmado entre o Governo do Distrito Federal e a União para a reestruturação financeira da instituição, que enfrenta crise institucional após perdas em operações com o Banco Master reveladas pela Operação Compliance Zero da Polícia Federal.</p><h2>Criação de empresa pública e transferência de ativos</h2><p>A solução estabelece que o Governo do Distrito Federal deverá criar uma empresa pública não financeira para a qual será transferida a totalidade dos depósitos judiciais, precatórios, requisições de pequeno valor e fianças de tribunais de justiça conveniados ao BRB. A nova estatal assumirá obrigações de preservação de recursos e direitos dos titulares. A transferência de ativos totaliza cerca de R$ 24 bilhões em obrigações relacionadas aos depósitos financeiros, retirando o saldo e os efeitos das provisões do balanço do BRB. O governo distrital também destinará à nova estatal bens públicos e metade dos dividendos obrigatórios recebidos do banco.</p><h2>Apoio financeiro e condições</h2><p>O acordo homologado prevê um empréstimo de R$ 3 bilhões da Caixa Econômica Federal ao BRB, com prazo de dez anos e juros limitados a 100% da taxa média do CDI, pago por meio de cessão de direitos creditórios ou outros ativos do governo distrital. A Caixa integrará a administração da nova empresa pública distrital e celebrará novos convênios com os cinco tribunais de justiça com dinheiro depositado no banco. A efetivação do acordo depende da adesão integral dos tribunais do Distrito Federal, Alagoas, Bahia, Maranhão e Paraíba. Há ainda a previsão de criação de um fundo de reserva formado pelo aumento nominal anual do Fundo Constitucional do Distrito Federal.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Medida Provisória nº 1.408/2026 estabelece regras para proteger recursos no BRB.</li><li>Acordo homologado pelo STF evita a federalização ou liquidação do banco estatal.</li><li>Previsão de transferência de cerca de R$ 24 bilhões em obrigações de depósitos.</li></ul></aside>",
+      "slug": "governo-federal-edita-medida-provisoria-para-proteger-depositos-n-b851e244",
+      "pagina_local": "governo-federal-edita-medida-provisoria-para-proteger-depositos-n-b851e244.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+      "categoria": "Política & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-21T05:29:00.016206+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Anúncio de novos nomes para o governo e permanência de ministros",
       "resumo": "O presidente Luiz Inácio Lula da Silva anunciou novos nomes para a composição ministerial do próximo mandato com início em 5 de janeiro de 2027. Entre as definições, três ministros atuais permanecem nos cargos e o embaixador Audo Araújo Faleiro foi indicado para o Ministério das Relações Exteriores.",
@@ -1805,40 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/justica.webp",
       "coletado_em": "2026-12-03T11:27:14.824036+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Bancada negra define prioridades legislativas e debate políticas públicas em Brasília",
-      "resumo": "A bancada negra na Câmara dos Deputados pretende priorizar a tramitação da Proposta de Emenda Constitucional 27/2024, conhecida como PEC da Reparação, no próximo ano. O tema foi debatido durante o Encontro Nacional de Parlamentares Negros e Negras, realizado em Brasília.",
-      "corpo_html": "<h2>Tramitação e financiamento</h2><p>A Proposta de Emenda Constitucional 27/2024, chamada de PEC da Reparação, institui o Fundo Nacional da Igualdade Racial com o objetivo de financiar projetos sociais, culturais e econômicos voltados para a população negra. Os recursos devem ser obtidos por meio de um aporte inicial de R$ 20 bilhões da União, além de multas por discriminação racial, condenações por crimes de preconceito, indenizações de empresas que lucraram com a escravidão e doações internacionais. O texto já passou por comissão especial e aguarda votação no plenário da Câmara dos Deputados, exigindo aprovação em dois turnos na Câmara e no Senado.</p><h2>Encontro em Brasília</h2><p>Parlamentares negros e vereadores de todo o país participam em Brasília do Encontro Nacional de Parlamentares Negros e Negras. O evento é promovido pelo Ministério da Igualdade Racial e pela Frente Parlamentar Mista Antirracismo para discutir o enfrentamento ao preconceito e a expansão de políticas públicas. Entre os assuntos abordados estão a consolidação do Sistema Nacional de Promoção da Igualdade Racial e a implementação da educação antirracista como política de Estado, além de demandas específicas para a juventude periférica e o combate à violência.</p><h2>Indicação ao Supremo Tribunal Federal</h2><p>Durante o evento, a bancada negra comentou sobre a campanha para a indicação de uma ministra negra para o Supremo Tribunal Federal. Representantes do grupo entregaram ao presidente Lula uma relação com nomes de mulheres negras dotadas de trajetórias acadêmicas e jurídicas consideradas aptas para a função. A iniciativa busca demonstrar a existência de profissionais qualificadas disponíveis para ocupar o cargo.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>PEC da Reparação cria o Fundo Nacional da Igualdade Racial.</li><li>Proposta prevê aporte inicial de R$ 20 bilhões pela União.</li><li>Expectativa de votação no plenário é para o primeiro trimestre de 2027.</li></ul></aside>",
-      "slug": "bancada-negra-define-prioridades-legislativas-e-debate-politicas--8883473c",
-      "pagina_local": "bancada-negra-define-prioridades-legislativas-e-debate-politicas--8883473c.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-12-03T11:26:50.700259+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Polícia Federal deflagra operação contra organização suspeita de fraudes com criptomoedas",
-      "resumo": "Uma operação da Polícia Federal cumpriu 65 mandados de busca e apreensão em diversos estados e no Distrito Federal para investigar uma organização suspeita de captação irregular de recursos e fraudes com ativos virtuais. A investigação aponta o uso de uma rede empresarial para ofertar produtos financeiros sem autorização e com promessas de alta rentabilidade.",
-      "corpo_html": "<h2>Detalhes da operação policial</h2><p>A Polícia Federal deflagrou a operação com o objetivo de desarticular um grupo suspeito de atuar na captação irregular de recursos de investidores e em fraudes com criptomoedas. Foram cumpridos 65 mandados de busca e apreensão em cidades do Paraná, Santa Catarina, São Paulo, Espírito Santo e no Distrito Federal. O Juízo de Garantias da 9ª Vara Federal de Curitiba determinou medidas de bloqueio patrimonial contra os investigados e empresas vinculadas.</p><h2>Funcionamento do esquema e investigados</h2><p>Segundo as autoridades, a organização estruturou uma rede empresarial para oferecer investimentos em criptoativos sem registro na Comissão de Valores Mobiliários. Os produtos prometiam retornos mensais elevados e constantes. A investigação aponta indícios de funcionamento semelhante a um esquema do tipo Ponzi, dependendo da entrada de novos recursos para pagar compromissos anteriores, além de suspeitas de lavagem de capitais. Entre as empresas investigadas está a OnilX, que manteve contrato de consultoria com a empresa do ex-ministro Paulo Guedes. A Justiça Federal em Curitiba negou pedidos de busca, apreensão e bloqueio de bens contra o ex-ministro e sua empresa, cuja defesa afirmou ter prestado serviços dentro da legalidade.</p><h2>Apreensões e próximos passos</h2><p>Durante as diligências, foram apreendidos bens de elevado valor, incluindo imóveis, veículos de luxo e uma aeronave, adquiridos por integrantes da organização e familiares. A investigação busca aprofundar a apuração sobre os crimes de organização criminosa, lavagem de capitais, crimes contra o Sistema Financeiro Nacional e estelionato com ativos virtuais, além de preservar provas e buscar a recuperação de ativos para as vítimas.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Cumprimento de 65 mandados de busca e apreensão em 19 cidades de quatro estados e no Distrito Federal.</li><li>Investigação aponta indícios de esquema do tipo Ponzi e lavagem de dinheiro por meio de criptoativos.</li><li>Ex-ministro Paulo Guedes foi investigado por meio de sua empresa, mas a Justiça negou pedidos de busca e bloqueio contra ele.</li></ul></aside>",
-      "slug": "policia-federal-deflagra-operacao-contra-organizacao-suspeita-de--ed848b17",
-      "pagina_local": "policia-federal-deflagra-operacao-contra-organizacao-suspeita-de--ed848b17.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-investiga-organizacao-por-fraudes-com-criptomoedas",
-      "categoria": "Justiça & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/justica.webp",
-      "coletado_em": "2026-12-02T08:55:59.386946+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
