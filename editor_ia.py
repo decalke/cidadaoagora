@@ -107,8 +107,8 @@ def reescrever_com_ia(titulo_original, conteudo_texto, categoria='Notícias', or
         except urllib.error.HTTPError as error:
             status = ''
             try:
-                payload = json.loads(error.read().decode('utf-8'))
-                status = payload.get('error',{}).get('status','')+' '+payload.get('error',{}).get('message','').replace(key,'[REDACTED]')[:240]
+                error_data = json.loads(error.read().decode('utf-8'))
+                status = error_data.get('error',{}).get('status','')+' '+error_data.get('error',{}).get('message','').replace(key,'[REDACTED]')[:240]
             except Exception:
                 pass
             print('Editorial: modelo '+model+' retornou HTTP '+str(error.code)+' '+status+'. Nenhuma chave foi registrada.')
