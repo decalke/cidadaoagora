@@ -11,7 +11,9 @@
     }
     document.querySelectorAll('body>header,body>footer,#menu-mobile').forEach(n=>n.remove());
     document.querySelectorAll('body>.edition-bar,body>.masthead,body>.demo').forEach(n=>n.remove());
-    if(!document.querySelector('link[href*="/assets/v5/v5.css"]')){const v5css=document.createElement('link');v5css.rel='stylesheet';v5css.href='/assets/v5/v5.css?v=5.0';document.head.append(v5css)}
+    if(!document.querySelector('link[href*="/assets/v5/v5.css"]')){const v5css=document.createElement('link');v5css.rel='stylesheet';v5css.href='/assets/v5/v5.css?v=5.3';document.head.append(v5css)}
+    if(!document.querySelector('link[href*="/assets/v5/v5-pages.css"]')){const pcss=document.createElement('link');pcss.rel='stylesheet';pcss.href='/assets/v5/v5-pages.css?v=5.3';document.head.append(pcss)}
+    if(!document.querySelector('script[src*="/assets/v5/v5-pages.js"]')){const pjs=document.createElement('script');pjs.defer=true;pjs.src='/assets/v5/v5-pages.js?v=5.3';document.head.append(pjs)}
     const header=document.createElement('header');header.className='v4-header';header.innerHTML='<div class="v4-width">'+logo+'<nav aria-label="Principal">'+nav+'</nav><button type="button" id="v5-theme-toggle" class="v5-theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">☾</button><a class="v4-header-cta" href="/#ferramentas">O que você precisa? <span>↗</span></a><button type="button" id="v4-menu-toggle" aria-expanded="false" aria-controls="v4-mobile-menu" aria-label="Abrir navegação">☰</button></div><nav id="v4-mobile-menu" aria-label="Navegação no celular" hidden>'+nav+'</nav>';document.body.prepend(header);
     const themeBtn=document.getElementById('v5-theme-toggle');
     function applyTheme(t){document.documentElement.dataset.theme=t;if(themeBtn){themeBtn.textContent=t==='dark'?'☀':'☾';themeBtn.setAttribute('aria-label',t==='dark'?'Ativar modo claro':'Ativar modo escuro');themeBtn.title=t==='dark'?'Ativar modo claro':'Ativar modo escuro'}}
