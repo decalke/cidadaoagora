@@ -1,0 +1,212 @@
+/* Reforma Tributária 2027 — Cidadão Agora v4.2 */
+.tax-shell { padding: 34px 0 60px; }
+.tax-hero-banner {
+  background: linear-gradient(135deg, #0f2d56 0%, #1d4ed8 100%);
+  color: #fff;
+  border-radius: 22px;
+  padding: 28px 30px;
+  margin: 18px 0 26px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.tax-hero-banner .v4-label { color: #93c5fd; margin: 0 0 8px; }
+.tax-hero-banner h2 { margin: 0 0 10px; font-size: 28px; line-height: 1.2; color: #fff; }
+.tax-hero-banner p { margin: 0; font-size: 14px; line-height: 1.7; color: #dbeafe; }
+.tax-hero-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.tax-stat {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  padding: 14px;
+}
+.tax-stat strong { display: block; font-size: 22px; line-height: 1.2; color: #fff; }
+.tax-stat span { display: block; font-size: 11px; color: #dbeafe; margin-top: 4px; line-height: 1.4; }
+
+.tax-toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #f1f6ff;
+  border: 1px solid #c9dbff;
+  border-radius: 14px;
+  cursor: pointer;
+  margin: 12px 0 16px;
+}
+.tax-toggle input { width: 18px; height: 18px; margin-top: 2px; accent-color: #2458e8; cursor: pointer; }
+.tax-toggle strong { display: block; font-size: 14px; color: #142940; }
+.tax-toggle small { display: block; font-size: 12px; color: #52657f; line-height: 1.5; margin-top: 2px; }
+
+.tax-summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 16px 0;
+}
+.tax-kpi {
+  background: #f8fafc;
+  border: 1px solid #dce5ef;
+  border-radius: 14px;
+  padding: 14px;
+}
+.tax-kpi.accent { background: #ecfdf5; border-color: #a7f3d0; }
+.tax-kpi.primary { background: #eff6ff; border-color: #bfdbfe; }
+.tax-kpi span { display: block; font-size: 11px; font-weight: 700; color: #52657f; text-transform: uppercase; letter-spacing: .04em; }
+.tax-kpi strong { display: block; font-size: 22px; color: #142940; margin-top: 4px; }
+.tax-kpi.accent strong { color: #047857; }
+.tax-kpi.primary strong { color: #1d4ed8; }
+.tax-kpi small { display: block; font-size: 11px; color: #64748b; margin-top: 3px; }
+
+.tax-bars { display: flex; flex-direction: column; gap: 10px; margin: 18px 0; }
+.tax-bar-row { display: flex; flex-direction: column; gap: 4px; }
+.tax-bar-head { display: flex; justify-content: space-between; font-size: 12px; color: #334155; }
+.tax-bar-track { height: 9px; border-radius: 999px; background: #e2e8f0; overflow: hidden; }
+.tax-bar-fill { height: 100%; border-radius: 999px; background: #2458e8; transition: width .25s ease; }
+.tax-bar-fill.zero { background: #10b981; }
+.tax-bar-fill.reduced { background: #0ea5e9; }
+.tax-bar-fill.essential { background: #f59e0b; }
+
+.tax-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0;
+}
+.tax-step {
+  background: #fff;
+  border: 1px solid #dce5ef;
+  border-radius: 16px;
+  padding: 18px;
+}
+.tax-step.active { border-color: #2458e8; background: #f4f8ff; }
+.tax-step .year {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #334155;
+  margin-bottom: 10px;
+}
+.tax-step.active .year { background: #2458e8; color: #fff; }
+.tax-step h3 { margin: 0 0 6px; font-size: 15px; color: #142940; }
+.tax-step p { margin: 0; font-size: 13px; line-height: 1.6; color: #52657f; }
+
+.tax-lookup-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 22px 0 18px;
+}
+.tax-item-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 14px 0 26px;
+}
+.tax-item-card {
+  background: #fff;
+  border: 1px solid #dce5ef;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.tax-item-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 45, 86, .08); border-color: #b9cdf7; }
+.tax-item-card h3 { margin: 0; font-size: 16px; color: #142940; }
+.tax-item-card p { margin: 0; font-size: 13px; line-height: 1.6; color: #52657f; }
+.tax-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.tax-badge.zero { background: #dcfce7; color: #166534; }
+.tax-badge.reduced { background: #e0f2fe; color: #075985; }
+.tax-badge.selective { background: #fee2e2; color: #991b1b; }
+.tax-badge.standard { background: #fef3c7; color: #92400e; }
+
+.tax-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0;
+}
+.tax-guide-card {
+  background: #fff;
+  border: 1px solid #dce5ef;
+  border-radius: 18px;
+  padding: 24px;
+}
+.tax-guide-card h2 { margin: 0 0 10px; font-size: 20px; color: #142940; }
+.tax-guide-card p, .tax-guide-card li { font-size: 14px; line-height: 1.75; color: #334155; }
+.tax-guide-card ul { padding-left: 18px; margin: 10px 0 0; }
+.tax-faq details {
+  background: #fff;
+  border: 1px solid #dce5ef;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 10px;
+}
+.tax-faq summary { font-weight: 700; font-size: 15px; color: #142940; cursor: pointer; }
+.tax-faq p { font-size: 14px; line-height: 1.7; color: #52657f; margin: 10px 0 0; }
+
+/* Card especial 2027 na Home */
+.v4-tax-spotlight {
+  margin: 18px 0 42px;
+  background: linear-gradient(135deg, #0f2d56 0%, #1d4ed8 100%);
+  border-radius: 22px;
+  padding: 28px 32px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.v4-tax-spotlight .v4-label { color: #93c5fd; margin: 0 0 6px; }
+.v4-tax-spotlight h2 { margin: 0 0 8px; font-size: 28px; line-height: 1.2; color: #fff; }
+.v4-tax-spotlight p { margin: 0; font-size: 14px; line-height: 1.65; color: #dbeafe; max-width: 560px; }
+.v4-tax-actions { display: flex; flex-wrap: wrap; gap: 10px; flex-shrink: 0; }
+.v4-tax-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  background: #fff;
+  color: #0f2d56;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.v4-tax-btn.ghost {
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, .28);
+}
+.v4-tax-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(0, 0, 0, .18); }
+
+@media (max-width: 900px) {
+  .tax-hero-banner { grid-template-columns: 1fr; }
+  .tax-timeline { grid-template-columns: 1fr 1fr; }
+  .tax-item-grid { grid-template-columns: 1fr 1fr; }
+  .tax-guide-grid { grid-template-columns: 1fr; }
+  .v4-tax-spotlight { flex-direction: column; align-items: flex-start; padding: 24px; }
+}
+@media (max-width: 600px) {
+  .tax-summary-grid, .tax-timeline, .tax-item-grid, .tax-hero-stats { grid-template-columns: 1fr; }
+  .tax-hero-banner h2, .v4-tax-spotlight h2 { font-size: 22px; }
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#2458e8">
+  <title>Qual Imposto Paga em 2027? Cesta Básica, Redução 60% e Seletivo | Cidadão Agora</title>
+  <meta name="description" content="Consulte rapidamente quais alimentos e serviços têm alíquota zero (Cesta Básica Nacional), redução de 60%, Cashback no CadÚnico ou Imposto Seletivo em 2027.">
+  <link rel="canonical" href="https://cidadaoagora.com.br/servicos/guia-cesta-basica-impostos-2027">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=4.2">
+  <link rel="stylesheet" href="/assets/v4/v4-citizen-calculators.css?v=1">
+  <link rel="stylesheet" href="/assets/v4/v4-tax-2027.css?v=1">
+  <script defer src="/assets/v4/v4-shell.js?v=4.2"></script>
+  <script defer src="/assets/v4/v4-tax-2027.js?v=1"></script>
+</head>
+<body>
+  <main class="v4-tools v4-width tax-shell" data-tax-tool="lookup">
+    <a class="v4-label" href="/#ferramentas">← Todas as ferramentas</a>
+    <h1>O que tem imposto zero<br>ou extra em 2027?</h1>
+    <p class="v4-tools-deck">Pesquise produtos e serviços do dia a dia para entender em qual regra da <strong>LC 214/2025</strong> eles se enquadram: Cesta Básica (0%), redução de 60%, Imposto Seletivo (IS) ou alíquota padrão com previsão de Cashback.</p>
+
+    <nav class="v4-tool-tabs" aria-label="Especial Reforma Tributária 2027">
+      <a href="/servicos/simulador-reforma-tributaria-2027">Simulador 2027</a>
+      <a href="/servicos/guia-cesta-basica-impostos-2027" aria-current="page">O que tem imposto zero?</a>
+      <a href="/guias/reforma-tributaria-2027">Guia completo 2027</a>
+    </nav>
+
+    <div class="tax-lookup-controls">
+      <div class="v4-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="tax-search" type="search" placeholder="Busque um item (ex.: arroz, café, escola, luz, cigarros)..." aria-label="Buscar produto ou serviço" aria-controls="tax-item-grid">
+      </div>
+      <div class="v4-filters" aria-label="Filtrar por faixa tributária">
+        <button class="v4-filter" type="button" data-tax-filter="all" aria-pressed="true">Todos</button>
+        <button class="v4-filter" type="button" data-tax-filter="zero" aria-pressed="false">Alíquota 0% (Cesta)</button>
+        <button class="v4-filter" type="button" data-tax-filter="reduced" aria-pressed="false">Redução de 60%</button>
+        <button class="v4-filter" type="button" data-tax-filter="selective" aria-pressed="false">Imposto Seletivo</button>
+        <button class="v4-filter" type="button" data-tax-filter="standard" aria-pressed="false">Padrão / Cashback</button>
+      </div>
+    </div>
+
+    <p id="tax-lookup-status" class="v4-service-count" role="status" aria-live="polite">Carregando lista…</p>
+    <div id="tax-item-grid" class="tax-item-grid"></div>
+
+    <p class="v4-notice"><strong>Importante:</strong> Esta consulta resume grandes grupos previstos na Lei Complementar nº 214/2025 para orientar o cidadão. A aplicação exata depende do código fiscal (NCM/NBS) e de eventuais regulamentações posteriores da Receita Federal.</p>
+    <p class="citizen-muted">Fontes oficiais: <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank" rel="noopener noreferrer">Texto da LC 214/2025 (Planalto) ↗</a> · <a href="https://www.gov.br/receitafederal/pt-br" target="_blank" rel="noopener noreferrer">Receita Federal ↗</a>.</p>
+    <noscript><p>Ative o JavaScript para filtrar e pesquisar os itens.</p></noscript>
+  </main>
+</body>
+</html>

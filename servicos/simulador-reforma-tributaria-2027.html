@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#2458e8">
+  <title>Simulador da Reforma Tributária 2027 (CBS e Cashback) | Cidadão Agora</title>
+  <meta name="description" content="Simule o impacto estimado da CBS, Cesta Básica Nacional (alíquota zero), redução de 60% em saúde/educação e Cashback do CadÚnico no orçamento da sua família em 2027.">
+  <link rel="canonical" href="https://cidadaoagora.com.br/servicos/simulador-reforma-tributaria-2027">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=4.2">
+  <link rel="stylesheet" href="/assets/v4/v4-citizen-calculators.css?v=1">
+  <link rel="stylesheet" href="/assets/v4/v4-tax-2027.css?v=1">
+  <script defer src="/assets/v4/v4-shell.js?v=4.2"></script>
+  <script defer src="/assets/v4/v4-tax-2027.js?v=1"></script>
+</head>
+<body>
+  <main class="v4-tools v4-width tax-shell" data-tax-tool="simulator">
+    <a class="v4-label" href="/#ferramentas">← Todas as ferramentas</a>
+    <h1>Simulador dos Impostos<br>de 2027 (CBS e Cashback)</h1>
+    <p class="v4-tools-deck">Entenda de forma simples quanto da nova <strong>CBS</strong> incide sobre o gasto mensal da sua família, quanto você economiza com a Cesta Básica zerada e qual o cashback estimado para inscritos no CadÚnico.</p>
+
+    <nav class="v4-tool-tabs" aria-label="Especial Reforma Tributária 2027">
+      <a href="/servicos/simulador-reforma-tributaria-2027" aria-current="page">Simulador 2027</a>
+      <a href="/servicos/guia-cesta-basica-impostos-2027">O que tem imposto zero?</a>
+      <a href="/guias/reforma-tributaria-2027">Guia completo 2027</a>
+    </nav>
+
+    <section class="tax-hero-banner" aria-label="Resumo rápido da Reforma Tributária em 2027">
+      <div>
+        <p class="v4-label">EC 132/2023 · LC 214/2025</p>
+        <h2>PIS e Cofins saem. Entra a CBS em 2027.</h2>
+        <p>A cobrança efetiva foi ajustada em acordo homologado pelo STF para <strong>1º de março de 2027</strong> (com PIS e Cofins mantidos até 28/02/2027). Use o simulador abaixo para testar diferentes cenários no seu orçamento.</p>
+      </div>
+      <div class="tax-hero-stats">
+        <div class="tax-stat"><strong>0%</strong><span>Cesta Básica Nacional (alimentos essenciais)</span></div>
+        <div class="tax-stat"><strong>−60%</strong><span>Saúde, educação e medicamentos</span></div>
+        <div class="tax-stat"><strong>10,4%</strong><span>Alíquota CBS de referência estimada</span></div>
+        <div class="tax-stat"><strong>Cashback</strong><span>Devolução prevista para CadÚnico</span></div>
+      </div>
+    </section>
+
+    <div class="v4-workspace">
+      <section class="v4-form-panel" aria-label="Dados do orçamento mensal">
+        <h2>Seu gasto mensal estimado</h2>
+        <div class="v4-form-row">
+          <label class="v4-field" for="sim-cesta">Cesta básica e alimentos essenciais (R$)
+            <input id="sim-cesta" type="number" min="0" step="10" value="800">
+          </label>
+          <label class="v4-field" for="sim-saude">Saúde, educação e medicamentos (R$)
+            <input id="sim-saude" type="number" min="0" step="10" value="450">
+          </label>
+        </div>
+        <div class="v4-form-row">
+          <label class="v4-field" for="sim-essenciais">Luz, gás, água e internet (R$)
+            <input id="sim-essenciais" type="number" min="0" step="10" value="400">
+          </label>
+          <label class="v4-field" for="sim-outros">Outros bens e serviços (R$)
+            <input id="sim-outros" type="number" min="0" step="10" value="900">
+          </label>
+        </div>
+        <label class="v4-field" for="sim-aliquota">Alíquota de referência da CBS (%) — editável
+          <input id="sim-aliquota" type="number" min="0" max="40" step="0.1" value="10.4">
+        </label>
+
+        <label class="tax-toggle" for="sim-cadunico">
+          <input id="sim-cadunico" type="checkbox">
+          <span>
+            <strong>Família inscrita no CadÚnico (simular Cashback)</strong>
+            <small>Estima devolução de até 100% da CBS em luz, gás, água e telecom + 20% em outros itens elegíveis.</small>
+          </span>
+        </label>
+
+        <div class="citizen-actions">
+          <button id="sim-reset" type="button" class="secondary">Restaurar exemplo</button>
+        </div>
+      </section>
+
+      <section class="v4-result-panel" aria-label="Resultado da simulação">
+        <h2>Impacto estimado da CBS</h2>
+        <div class="tax-summary-grid">
+          <div class="tax-kpi primary">
+            <span>CBS líquida estimada</span>
+            <strong id="res-cbs-liquida">R$ 0,00</strong>
+            <small id="res-aliquota-efetiva">0% sobre o gasto</small>
+          </div>
+          <div class="tax-kpi accent">
+            <span>Economia por benefícios</span>
+            <strong id="res-economia-beneficios">R$ 0,00</strong>
+            <small>Cesta zero + redução 60%</small>
+          </div>
+          <div class="tax-kpi">
+            <span>Cashback estimado</span>
+            <strong id="res-cashback">R$ 0,00</strong>
+            <small id="res-cashback-note">Marque CadÚnico para simular</small>
+          </div>
+          <div class="tax-kpi">
+            <span>Gasto mensal informado</span>
+            <strong id="res-total-gasto">R$ 0,00</strong>
+            <small>Sem benefício seria <span id="res-sem-desconto">R$ 0,00</span></small>
+          </div>
+        </div>
+
+        <h3>Distribuição por categoria</h3>
+        <div class="tax-bars">
+          <div class="tax-bar-row">
+            <div class="tax-bar-head"><span>Cesta básica (0%)</span><strong id="lbl-cesta">R$ 0,00</strong></div>
+            <div class="tax-bar-track"><div id="bar-cesta" class="tax-bar-fill zero" style="width:0%"></div></div>
+          </div>
+          <div class="tax-bar-row">
+            <div class="tax-bar-head"><span>Saúde e educação (−60%)</span><strong id="lbl-saude">R$ 0,00</strong></div>
+            <div class="tax-bar-track"><div id="bar-saude" class="tax-bar-fill reduced" style="width:0%"></div></div>
+          </div>
+          <div class="tax-bar-row">
+            <div class="tax-bar-head"><span>Luz, gás, água e telecom</span><strong id="lbl-essenciais">R$ 0,00</strong></div>
+            <div class="tax-bar-track"><div id="bar-essenciais" class="tax-bar-fill essential" style="width:0%"></div></div>
+          </div>
+          <div class="tax-bar-row">
+            <div class="tax-bar-head"><span>Outros bens e serviços</span><strong id="lbl-outros">R$ 0,00</strong></div>
+            <div class="tax-bar-track"><div id="bar-outros" class="tax-bar-fill" style="width:0%"></div></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section aria-label="Linha do tempo da Reforma Tributária">
+      <h2>Quando cada mudança acontece?</h2>
+      <div class="tax-timeline">
+        <div class="tax-step"><span class="year">2026</span><h3>Ano de teste</h3><p>Adequação de notas fiscais eletrônicas e sistemas das empresas com alíquotas-teste simbólicas.</p></div>
+        <div class="tax-step active"><span class="year">2027</span><h3>Chega a CBS e o IS</h3><p>PIS e Cofins são extintos, o IPI zera na maioria dos produtos e entram a CBS (federal) e o Imposto Seletivo. Cobrança efetiva ajustada para 1º/03/2027.</p></div>
+        <div class="tax-step"><span class="year">2029–2032</span><h3>Transição ICMS / ISS</h3><p>Os impostos estaduais e municipais são reduzidos gradualmente enquanto o IBS cresce ano a ano.</p></div>
+        <div class="tax-step"><span class="year">2033</span><h3>Sistema completo</h3><p>Fim da transição: permanecem CBS (federal) e IBS (estados/municípios), além do Imposto Seletivo.</p></div>
+      </div>
+    </section>
+
+    <p class="v4-notice"><strong>Aviso de transparência:</strong> Esta simulação tem caráter educativo e roda 100% no seu navegador (nenhum valor é enviado). A alíquota de 10,4% e os percentuais de cashback são parâmetros de referência baseados em informações públicas e podem sofrer alterações em atos complementares. Não substitui cálculo fiscal, nota fiscal ou orientação contábil. Não inclui ICMS, ISS nem Imposto Seletivo.</p>
+    <p class="citizen-muted">Fontes oficiais: <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank" rel="noopener noreferrer">LC 214/2025 (Planalto) ↗</a> · <a href="https://www.gov.br/receitafederal/pt-br" target="_blank" rel="noopener noreferrer">Receita Federal ↗</a> · <a href="https://www.gov.br/fazenda/pt-br" target="_blank" rel="noopener noreferrer">Ministério da Fazenda ↗</a> · <a href="https://cgibs.gov.br/" target="_blank" rel="noopener noreferrer">Comitê Gestor do IBS ↗</a>.</p>
+    <noscript><p>Ative o JavaScript para usar o simulador no seu navegador.</p></noscript>
+  </main>
+</body>
+</html>
