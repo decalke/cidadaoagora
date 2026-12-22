@@ -151,7 +151,7 @@
 
       grid.replaceChildren();
       status.textContent = found.length
-        ? `${found.length} itens encontrados.`
+        ? (found.length === 1 ? '1 item encontrado.' : `${found.length} itens encontrados.`)
         : 'Nenhum item encontrado. Tente outro termo (ex.: arroz, luz, cigarros, escola).';
 
       found.forEach(item => {

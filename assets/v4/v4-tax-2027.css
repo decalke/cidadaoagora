@@ -189,12 +189,12 @@
   font-weight: 700;
   text-decoration: none;
   background: #fff;
-  color: #0f2d56;
+  color: #0f2d56 !important;
   transition: transform .15s ease, box-shadow .15s ease;
 }
 .v4-tax-btn.ghost {
   background: rgba(255, 255, 255, .14);
-  color: #fff;
+  color: #fff !important;
   border: 1px solid rgba(255, 255, 255, .28);
 }
 .v4-tax-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(0, 0, 0, .18); }
