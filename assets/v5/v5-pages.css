@@ -283,3 +283,85 @@
   .v5-banner-orb,
   .v5-banner-dot { animation: none !important; }
 }
+
+/* Banner animado com GIF customizado dentro de cada página (v5.4) */
+.v5-gif-banner {
+  margin: 30px 0 18px;
+  border-radius: 22px;
+  background: var(--v5-surface, #fff);
+  border: 1px solid var(--v5-border, #dbe4f0);
+  box-shadow: 0 12px 30px rgba(15, 32, 54, 0.06);
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 0;
+  overflow: hidden;
+  align-items: stretch;
+}
+.v5-gif-copy {
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+.v5-gif-copy span.v5-gif-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--v5-primary-soft, #eaf0ff);
+  color: var(--v5-primary, #2458e8);
+}
+.v5-gif-copy h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+  color: var(--v5-text, #0f2036);
+}
+.v5-gif-copy p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--v5-muted, #51657e);
+}
+.v5-gif-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+.v5-gif-pills span {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--v5-surface-2, #f4f7fc);
+  border: 1px solid var(--v5-border, #dbe4f0);
+  color: var(--v5-text, #0f2036);
+}
+.v5-gif-media {
+  position: relative;
+  min-height: 190px;
+  background: #0d274d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.v5-gif-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 760px) {
+  .v5-gif-banner { grid-template-columns: 1fr; }
+  .v5-gif-copy { padding: 20px; }
+  .v5-gif-media { min-height: 170px; }
+}
