@@ -83,7 +83,7 @@
       const a = document.createElement('article');
       a.className = 'v4-story';
       const img = document.createElement('img');
-      img.src = s.image;
+      img.src = s.image + (s.image.includes('?') ? '&' : '?') + 'v=5.2';
       img.alt = s.imageAlt || s.title;
       img.loading = 'lazy';
       img.decoding = 'async';
@@ -104,7 +104,7 @@
       body.append(cat, h, p, note);
       const imageNote = document.createElement('small');
       imageNote.className = 'v4-story-image-note';
-      imageNote.textContent = 'Ilustração · IA';
+      imageNote.textContent = 'Foto ilustrativa · IA';
       a.append(img, imageNote, body);
       grid.append(a);
     });
