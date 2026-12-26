@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-25T22:47:52.769250+00:00",
+  "ultima_atualizacao": "2026-12-26T09:55:44.366983+00:00",
   "total": 80,
   "politica": [
     {
@@ -484,6 +484,23 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Polícia Federal indicia ex-ministro Paulo Guedes em investigação sobre criptomoedas",
+      "resumo": "O ex-ministro da Economia Paulo Guedes foi indiciado pela Polícia Federal por oferta irregular de valores mobiliários no âmbito da Operação Iznop. A defesa do economista negou as acusações e afirmou que o contrato de consultoria investigado é regular.",
+      "corpo_html": "<h2>Investigação da Polícia Federal</h2><p>A Polícia Federal indiciou o ex-ministro da Economia e outras 14 pessoas por oferta irregular de valores mobiliários. O caso faz parte da Operação Iznop, que investiga um grupo suspeito de crimes contra o Sistema Financeiro Nacional por meio da captação fraudulenta de recursos de investidores em criptomoedas.</p><h2>Atuação da rede investigada</h2><p>Segundo a Polícia Federal, o grupo estruturou uma rede empresarial para oferecer produtos de investimento em criptoativos sem autorização da Comissão de Valores Mobiliários. As aplicações prometiam lucros mensais elevados e constantes, sem registro de perdas, utilizando estratégias de marketing e escritórios credenciados.</p><h2>Posicionamento da defesa</h2><p>A defesa de Paulo Guedes declarou em nota que não houve prática de irregularidades e que o contrato de consultoria da empresa do ex-ministro é regular. Os advogados argumentam que a corporação confundiu uma relação comercial comum com atividade criminosa e que o relatório não aponta atos ilícitos praticados por ele.</p>",
+      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>Indiciamento ocorreu nesta quarta-feira (23)</li><li>Investigação apura captação fraudulenta de recursos em criptomoedas</li><li>Defesa nega irregularidades e aponta equívoco da Polícia Federal</li></ul></aside>",
+      "slug": "policia-federal-indicia-ex-ministro-paulo-guedes-em-investigacao--eb86bc6d",
+      "pagina_local": "policia-federal-indicia-ex-ministro-paulo-guedes-em-investigacao--eb86bc6d.html",
+      "link_oficial": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
+      "categoria": "Justiça & direitos",
+      "fonte": "Agência Brasil / EBC",
+      "imagem": "/assets/v4/editorial/justica.webp",
+      "coletado_em": "2026-12-26T09:52:54.100778+00:00",
+      "reescrito_ia": true,
+      "editorial_v4": true,
+      "modelo": "gemini-3.5-flash-lite",
+      "checagem_automatica": true
+    },
     {
       "titulo": "Rui Costa e indicado para o Ministerio de Minas e Energia",
       "resumo": "O presidente Luiz Inacio Lula da Silva anunciou o senador eleito Rui Costa para comandar o Ministerio de Minas e Energia a partir de janeiro de 2027. O encontro oficial ocorreu no Palacio da Alvorada com a participacao do atual titular da pasta, Alexandre Silveira.",
@@ -1822,23 +1839,6 @@
       "fonte": "Agência Brasil / EBC",
       "imagem": "/assets/v4/editorial/instituicoes.webp",
       "coletado_em": "2026-12-08T20:21:53.114464+00:00",
-      "reescrito_ia": true,
-      "editorial_v4": true,
-      "modelo": "gemini-3.5-flash-lite",
-      "checagem_automatica": true
-    },
-    {
-      "titulo": "Proposta de Orçamento Participativo Nacional para 2027",
-      "resumo": "O ministro da Secretaria-Geral da Presidência da República defendeu a implementação de um orçamento participativo em âmbito nacional a partir de janeiro de 2027. A iniciativa busca permitir que a população e os movimentos sociais colaborem na definição de investimentos federais.",
-      "corpo_html": "<h2>Detalhes da Proposta</h2><p>Durante a abertura do Seminário de Participação Social em Brasília, o ministro da Secretaria-Geral da Presidência da República apresentou a intenção de criar um orçamento participativo nacional a partir de janeiro de 2027. O objetivo é possibilitar que os cidadãos colaborem na elaboração do orçamento da União, sugerindo investimentos em grandes temas e obras para o país. A ideia é envolver bilhões de reais em recursos federais e contar com o protagonismo dos movimentos sociais na identificação das necessidades locais.</p><h2>Histórico e Funcionamento</h2><p>No sistema de orçamento participativo, os cidadãos e conselhos sociais discutem e apontam as prioridades para suas regiões por meio de reuniões presenciais ou pela internet, antes que o governo envie a proposta orçamentária ao Congresso Nacional. No Brasil, esse modelo foi instituído pela primeira vez em 1989, na cidade de Porto Alegre, e posteriormente replicado em centenas de municípios e em outros países da América Latina.</p><h2>Seminário e Debates</h2><p>O evento realizado em Brasília aborda temas como o Sistema Nacional de Participação Social, experiências internacionais, inclusão de novos atores sociais e a territorialização de políticas públicas. Representantes de movimentos sociais presentes no seminário ressaltaram a importância de que a participação popular resulte em políticas públicas estruturantes focadas no combate à fome, pobreza e desigualdade.</p>",
-      "destaques_html": "<aside class=\"v4-editorial-note\"><strong>Em poucas palavras</strong><ul><li>A proposta prevê a destinação de bilhões de reais do orçamento federal para decisão popular.</li><li>O modelo permite que cidadãos indiquem obras e serviços prioritários de forma presencial ou pela internet.</li><li>O seminário em Brasília reúne debates sobre participação social e articulação entre governo e sociedade civil.</li></ul></aside>",
-      "slug": "proposta-de-orcamento-participativo-nacional-para-2027-87b0611e",
-      "pagina_local": "proposta-de-orcamento-participativo-nacional-para-2027-87b0611e.html",
-      "link_oficial": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boulos-defende-orcamento-participativo-nacional-partir-de-2027",
-      "categoria": "Política & direitos",
-      "fonte": "Agência Brasil / EBC",
-      "imagem": "/assets/v4/editorial/instituicoes.webp",
-      "coletado_em": "2026-12-08T20:21:08.119004+00:00",
       "reescrito_ia": true,
       "editorial_v4": true,
       "modelo": "gemini-3.5-flash-lite",
