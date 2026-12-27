@@ -1,29 +1,168 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Clima, avisos INMET e El Niño | Cidadão Agora</title>
-  <meta name="description" content="Previsão por município e avisos oficiais do INMET, população do IBGE e boletim ENSO da NOAA, com fonte e data de atualização.">
-  <meta name="robots" content="noindex,follow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1d4ed8">
+  <title>Previsão do Tempo e Clima no Brasil | Cidadão Agora</title>
+  <meta name="description" content="Consulte a previsão do tempo atual, hora a hora e para os próximos 7 dias em qualquer cidade do Brasil, com mapa interativo de chuva e vento, avisos oficiais INMET e boletim NOAA.">
   <link rel="canonical" href="https://cidadaoagora.com.br/clima/">
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/design-system.css?v=3.0">
-  <link rel="stylesheet" href="../css/tailwind.min.css">
-  <link rel="stylesheet" href="clima.css?v=4.0">
-  <script defer src="../js/lucide.min.js"></script>
-  <script defer src="clima.js?v=4.0"></script>
-<link rel="stylesheet" href="/assets/v4/v4.css?v=4.2"><script defer src="/assets/v4/v4-shell.js?v=4.2"></script></head>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=5.6">
+  <link rel="stylesheet" href="/assets/v5/v5.css?v=5.6">
+  <link rel="stylesheet" href="/clima/clima.css?v=6.0">
+  <script defer src="/js/lucide.min.js"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=5.6"></script>
+  <script defer src="/clima/clima.js?v=6.0"></script>
+</head>
 <body>
-<a class="skip" href="#conteudo">Pular para o painel climático</a>
-<div class="demo" role="note"><strong>FONTES OFICIAIS · ATUALIZAÇÃO PERIÓDICA</strong><span>Previsões não são medições. Ausência de aviso não garante ausência de risco. Confira a validade e as orientações na fonte oficial.</span></div>
-<header class="site-header"><a class="brand" href="/"><span class="brand-icon">CA</span><span>Cidadão<b>Agora</b><small>Central de Consultas & Utilidades</small></span></a><nav aria-label="Navegação do painel"><a href="#territorio">Panorama</a><a href="#alertas">Avisos INMET</a><a href="#el-nino">El Niño</a></nav><a class="back" href="/">← Todos os serviços</a></header>
-<main id="conteudo"><section class="climate-hero-v4"><div><p class="v4-label">Sua cidade, seu tempo</p><h1>Antes de sair,<br>veja como o dia vem.</h1><p>Previsão e avisos oficiais, direto ao que você precisa saber.</p><section class="search-section" aria-label="Busca de municípios"><label for="busca">Qual é a sua cidade?</label><div class="search-box"><input id="busca" type="search" autocomplete="off" placeholder="Digite o nome ou o código IBGE" aria-controls="resultados"><button id="buscar" type="button">Buscar →</button></div><p id="busca-ajuda">Carregando os municípios…</p><div id="resultados" aria-live="polite"></div></section></div><figure><img src="/assets/v4/clima-brasil.webp?v=5.2" alt="Foto panorâmica de litoral e montanhas brasileiras entre sol e chuva" width="1536" height="1024"><figcaption>Foto ilustrativa gerada por IA. Não representa a previsão.</figcaption></figure></section><div class="v4-climate-links" aria-label="Monitoramento regional em Santa Catarina"><a class="v4-climate-chip" href="/clima/itajai/"><b>Itajaí / SC</b><span>Rios, chuva e avisos ↗</span></a><a class="v4-climate-chip" href="/clima/blumenau/"><b>Blumenau / SC</b><span>Cotas, chuva e abrigos ↗</span></a><a class="v4-climate-chip" href="/clima/santa-catarina/"><b>Santa Catarina</b><span>Mapa Windy e região ↗</span></a></div><div class="refresh-row"><p id="data-status" role="status">Carregando fontes oficiais…</p><button id="atualizar" type="button">↻ Atualizar</button></div><p class="climate-safety">Previsões não são medições. Confira a validade dos avisos e siga as orientações oficiais.</p>
-<section class="stats" aria-label="Resumo dos avisos"><article><span>UFs com perigo</span><strong id="count-perigo">—</strong><p>Avisos vigentes</p></article><article><span>UFs com perigo potencial</span><strong id="count-atencao">—</strong><p>Maior nível por estado</p></article><article><span>El Niño · NOAA</span><strong id="resumo-cenario" class="smaller">Carregando…</strong><p>Boletim oficial abaixo</p></article><article><span>População IBGE</span><strong>2022</strong><p id="total-municipios">Carregando…</p></article></section>
-<details class="climate-explore"><summary>Explorar o mapa e os avisos do Brasil <span>27 UFs · municípios do Censo 2022</span></summary><div class="dashboard"><section class="panel" id="territorio"><div class="panel-heading"><div><p class="eyebrow">EXPLORE O TERRITÓRIO</p><h2 id="map-title">Brasil em perspectiva</h2><p id="map-desc">População residente · IBGE, Censo 2022.</p></div><span class="badge">TREEMAP</span></div><div class="map-toolbar"><div><button id="brasil" type="button">Brasil</button><span id="estado-atual"></span></div><label for="filtro">Situação <select id="filtro"><option value="-1">Todas</option><option value="0">Sem aviso localizado</option><option value="1">Perigo potencial</option><option value="2">Perigo / grande perigo</option><option value="3">Indisponível</option></select></label></div><div id="treemap" class="treemap" aria-label="Estados por população do Censo 2022"></div><div class="legend"><span><i class="r0"></i>● Sem aviso localizado</span><span><i class="r1"></i>▲ Perigo potencial</span><span><i class="r2"></i>! Perigo / grande perigo</span><span><i class="r3"></i>— Indisponível</span></div><p class="map-foot" id="map-foot">Clique em um estado para explorar seus municípios.</p><details class="accessible-list"><summary>Ver localidades em lista acessível</summary><div id="lista"></div></details></section>
-<aside class="panel" id="alertas"><div class="panel-heading"><div><p class="eyebrow">AVISOS OFICIAIS · INMET</p><h2>Avisos meteorológicos</h2><p>Somente avisos vigentes no feed</p></div><i data-lucide="bell" aria-hidden="true"></i></div><div id="alert-list"></div></aside></div>
-</details>
-<section class="panel enso" id="el-nino"><div><p class="v4-label">De olho no Pacífico</p><h2>El Niño, sem adivinhação.</h2><p id="enso-status" role="status">Carregando boletim…</p><p id="enso-issued" class="small"></p><a id="enso-source" href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml" target="_blank" rel="noopener noreferrer">Ler a análise oficial da NOAA ↗</a></div><div><details><summary>Como isso se relaciona com minha cidade?</summary><p>A situação global do ENSO não define sozinha o tempo ou o risco em um município. Consulte a previsão local e os avisos meteorológicos. O portal não calcula probabilidades próprias nem classifica eventos como “Super El Niño”.</p></details></div></section>
-<details class="climate-methodology"><summary>Fontes, atualização e como interpretar as cores</summary><h2>Fontes, atualização e limites</h2><p><b>Previsão:</b> consultada no INMET ao abrir uma cidade. Temperaturas são mínimas e máximas previstas; não são medições atuais. O INMET recebe a consulta do código municipal, sem CPF, nome ou localização precisa do visitante.</p><p><b>Avisos:</b> cópia do RSS e dos documentos CAP do INMET, atualizada periodicamente. A cor usa apenas avisos cujo período de validade já começou e ainda não terminou. Avisos futuros aparecem nos detalhes. Cópias com mais de três horas deixam o mapa cinza. Um estado resume o nível mais grave encontrado em seus municípios.</p><p><b>Sem aviso localizado</b> significa apenas que não encontramos um aviso no feed para aquele código. Não significa situação segura. “Perigo potencial”, “Perigo” e “Grande perigo” seguem o INMET; os dois últimos compartilham vermelho no mapa, com a severidade exata nos detalhes.</p><p><b>População:</b> IBGE, Censo 2022, tabela 4714, variável 93. Os blocos não usam estimativas inventadas. A base segue as unidades estatísticas desse censo, incluindo Brasília e Fernando de Noronha; mudanças territoriais posteriores podem não estar representadas.</p><p><b>El Niño:</b> status e data do boletim NOAA/CPC, sem extrapolar indicadores de intensidade ou probabilidades. Boletins com mais de 45 dias são destacados como desatualizados.</p><p><a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener noreferrer">Avisos oficiais INMET</a> · <a href="https://portal.inmet.gov.br/" target="_blank" rel="noopener noreferrer">Portal INMET</a> · <a href="https://sidra.ibge.gov.br/tabela/4714" target="_blank" rel="noopener noreferrer">População IBGE</a></p></details><noscript><p>Ative o JavaScript para consultar os dados, ou visite diretamente <a href="https://portal.inmet.gov.br/">o INMET</a>.</p></noscript></main>
-<footer><strong>Cidadão<span>Agora</span></strong><p>Portal independente de consultas e utilidades públicas · Painel climático</p><nav aria-label="Institucional"><a href="../conteudo/politica-privacidade.html">Política de Privacidade (LGPD)</a><a href="../conteudo/termos-de-uso.html">Termos de Uso</a><a href="../conteudo/contato.html">Contato</a></nav><p>© 2026 Cidadão Agora · Fontes: INMET, IBGE e NOAA/CPC.</p></footer>
-<dialog id="detalhes" aria-labelledby="cidade-titulo"><div class="dialog-head"><p class="eyebrow">MUNICÍPIO · FONTES OFICIAIS</p><button id="fechar" type="button" aria-label="Fechar detalhes">✕</button></div><div id="cidade-detalhes"></div><p class="notice">Consulte a validade do aviso e siga as orientações oficiais da Defesa Civil local.</p></dialog>
-</body></html>
+  <main id="conteudo" class="wx-shell v4-width">
+    <!-- BUSCA DE CIDADE -->
+    <section class="wx-topbar" aria-label="Buscar cidade">
+      <div class="wx-topbar-copy">
+        <p class="v4-label">Clima e previsão · Dados abertos</p>
+        <h1 class="wx-sr-title">Previsão do Tempo no Brasil</h1>
+      </div>
+      <div class="wx-search-wrap">
+        <div class="wx-search-box">
+          <span class="wx-search-icon" aria-hidden="true">⌕</span>
+          <input id="wx-search" type="search" autocomplete="off" placeholder="Buscar cidade (ex.: Blumenau, Curitiba, Recife…)" aria-label="Buscar cidade brasileira" aria-controls="wx-suggestions" aria-expanded="false">
+          <button id="wx-search-btn" type="button">Buscar</button>
+        </div>
+        <div id="wx-suggestions" class="wx-suggestions" role="listbox" hidden></div>
+      </div>
+      <div class="wx-quick-cities" aria-label="Cidades rápidas" id="wx-quick-cities"></div>
+    </section>
+
+    <!-- HERO DO TEMPO ATUAL -->
+    <section id="wx-hero" class="wx-hero is-day" aria-live="polite">
+      <div class="wx-hero-main">
+        <div class="wx-hero-location">
+          <div>
+            <div class="wx-city-line">
+              <h2 id="wx-city">São Paulo, SP</h2>
+              <span class="wx-live-pill"><span class="wx-dot"></span>Agora</span>
+            </div>
+            <p id="wx-updated" class="wx-updated">Carregando previsão em tempo real…</p>
+          </div>
+          <button id="wx-refresh" class="wx-refresh-btn" type="button" title="Atualizar previsão">↻ Atualizar</button>
+        </div>
+
+        <div class="wx-hero-temp-row">
+          <div class="wx-hero-icon" id="wx-icon" aria-hidden="true">⛅</div>
+          <div class="wx-hero-temp-wrap">
+            <div class="wx-temp" id="wx-temp">--°</div>
+            <div class="wx-condition" id="wx-condition">Consultando modelo meteorológico…</div>
+            <div class="wx-hilo" id="wx-hilo">Sensação --° · Máx --° / Mín --°</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wx-metrics" aria-label="Condições atuais">
+        <div class="wx-metric"><span>Umidade</span><strong id="wx-humidity">--%</strong></div>
+        <div class="wx-metric"><span>Vento</span><strong id="wx-wind">-- km/h</strong></div>
+        <div class="wx-metric"><span>Chuva agora</span><strong id="wx-precip">-- mm</strong></div>
+        <div class="wx-metric"><span>Índice UV</span><strong id="wx-uv">--</strong></div>
+        <div class="wx-metric"><span>Pressão</span><strong id="wx-pressure">-- hPa</strong></div>
+        <div class="wx-metric"><span>Sol</span><strong id="wx-sun">--:-- / --:--</strong></div>
+      </div>
+    </section>
+
+    <div id="wx-error" class="wx-error" role="alert" hidden></div>
+
+    <!-- PREVISÃO HORA A HORA -->
+    <section class="wx-card" aria-labelledby="wx-hourly-title">
+      <div class="wx-card-head">
+        <h2 id="wx-hourly-title">Próximas 24 horas</h2>
+        <span class="wx-card-sub">Temperatura e chance de chuva</span>
+      </div>
+      <div id="wx-hourly" class="wx-hourly-strip"></div>
+    </section>
+
+    <!-- PREVISÃO 7 DIAS + MAPA INTERATIVO -->
+    <div class="wx-grid-2">
+      <section class="wx-card" aria-labelledby="wx-daily-title">
+        <div class="wx-card-head">
+          <h2 id="wx-daily-title">Próximos 7 dias</h2>
+          <span class="wx-card-sub">Mínima, máxima e chuva</span>
+        </div>
+        <div id="wx-daily" class="wx-daily-list"></div>
+      </section>
+
+      <section class="wx-card wx-map-card" aria-labelledby="wx-map-title">
+        <div class="wx-card-head">
+          <h2 id="wx-map-title">Mapa de chuva e vento</h2>
+          <div class="wx-map-layers" role="group" aria-label="Camada do mapa">
+            <button type="button" data-layer="rain" class="is-active">Chuva</button>
+            <button type="button" data-layer="wind">Vento</button>
+            <button type="button" data-layer="temp">Temp.</button>
+          </div>
+        </div>
+        <div class="wx-map-frame">
+          <iframe id="wx-windy" title="Mapa meteorológico interativo Windy" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://embed.windy.com/embed2.html?lat=-23.55&lon=-46.63&detailLat=-23.55&detailLon=-46.63&width=650&height=360&zoom=6&level=surface&overlay=rain&product=ecmwf&menu=&message=&marker=true&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1"></iframe>
+        </div>
+      </section>
+    </div>
+
+    <!-- AVISOS OFICIAIS INMET + NOAA + MONITORAMENTO REGIONAL -->
+    <section class="wx-card" aria-labelledby="wx-official-title">
+      <div class="wx-card-head">
+        <h2 id="wx-official-title">Avisos oficiais e monitoramento regional</h2>
+        <a class="wx-ext-link" href="https://alertas2.inmet.gov.br/" target="_blank" rel="noopener noreferrer">Abrir INMET oficial ↗</a>
+      </div>
+
+      <div class="wx-official-grid">
+        <div class="wx-official-box">
+          <span class="wx-official-tag">INMET · Alertas no Brasil</span>
+          <strong id="wx-inmet-count">Carregando avisos…</strong>
+          <p id="wx-inmet-summary">Consultando cópia do feed oficial de avisos meteorológicos vigentes.</p>
+          <a href="https://avisos.inmet.gov.br/" target="_blank" rel="noopener noreferrer">Ver mapa oficial de avisos ↗</a>
+        </div>
+
+        <div class="wx-official-box">
+          <span class="wx-official-tag">NOAA / CPC · El Niño &amp; La Niña</span>
+          <strong id="wx-enso-status">Carregando boletim…</strong>
+          <p id="wx-enso-date">Análise oficial de temperatura do Oceano Pacífico.</p>
+          <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml" target="_blank" rel="noopener noreferrer">Ler boletim oficial NOAA ↗</a>
+        </div>
+      </div>
+
+      <div class="wx-regional-links" aria-label="Monitoramento regional em Santa Catarina">
+        <a class="wx-regional-chip" href="/clima/itajai/">
+          <b>Itajaí / SC</b>
+          <span>Rios, chuva e Defesa Civil ↗</span>
+        </a>
+        <a class="wx-regional-chip" href="/clima/blumenau/">
+          <b>Blumenau / SC</b>
+          <span>Cotas, chuva e abrigos (AlertaBlu) ↗</span>
+        </a>
+        <a class="wx-regional-chip" href="/clima/santa-catarina/">
+          <b>Santa Catarina</b>
+          <span>Mapa Windy ampliado e região ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ANÚNCIO DISCRETO APÓS O CONTEÚDO PRINCIPAL -->
+    <div class="v4-ad" aria-label="Publicidade" style="margin:1.5rem 0;">
+      <span>PUBLICIDADE</span>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1173007636108448" data-ad-slot="2396617448" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    </div>
+
+    <!-- TRANSPARÊNCIA E FONTES -->
+    <section class="wx-sources">
+      <strong>Fontes de dados e aviso importante</strong>
+      <p>
+        A previsão em tempo real, horária e de 7 dias é obtida gratuitamente via <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>, que agrega modelos meteorológicos oficiais públicos (NOAA/GFS, DWD/ICON e ECMWF). Os avisos severos e o monitoramento do Pacífico utilizam referências do <a href="https://portal.inmet.gov.br/" target="_blank" rel="noopener noreferrer">INMET</a> e da <a href="https://www.cpc.ncep.noaa.gov/" target="_blank" rel="noopener noreferrer">NOAA/CPC</a>. O mapa interativo é fornecido pelo <a href="https://www.windy.com/" target="_blank" rel="noopener noreferrer">Windy</a>.
+      </p>
+      <p>
+        Previsões são estimativas de modelos meteorológicos e não substituem alertas oficiais do INMET ou da Defesa Civil local. O Cidadão Agora é um portal independente e não é site do governo.
+      </p>
+    </section>
+
+    <noscript>
+      <p>Ative o JavaScript para consultar a previsão interativa ou acesse diretamente o <a href="https://portal.inmet.gov.br/">INMET</a>.</p>
+    </noscript>
+  </main>
+</body>
+</html>

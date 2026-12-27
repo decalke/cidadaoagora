@@ -1,76 +1,392 @@
-/* Dados oficiais: IBGE, INMET e NOAA. Sem dados meteorológicos simulados. */
 (() => {
   'use strict';
-  const $=id=>document.getElementById(id);
-  const labels=['Sem aviso localizado','Perigo potencial','Perigo / grande perigo','Indisponível'];
-  const marks=['●','▲','!','—'];
-  const fmt=n=>Number(n).toLocaleString('pt-BR');
-  const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  const date=s=>new Date(s).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'});
-  let states=[],cities=[],snapshot=null,selected=null,lastFocus,requestVersion=0;
-  const active=a=>Date.parse(a.start)<=Date.now()&&Date.parse(a.end)>Date.now();
-  const fresh=()=>snapshot?.complete&&Date.now()-Date.parse(snapshot.collectedAt)>=0&&Date.now()-Date.parse(snapshot.collectedAt)<3*3600000;
-  const severity=a=>({Moderate:1,Severe:2,Extreme:2})[a.severity]??3;
-  const cityAlerts=c=>snapshot?.alerts?.filter(a=>a.cities.includes(c.id)&&active(a))||[];
-  function cityRisk(c){if(!fresh())return 3;const found=cityAlerts(c);if(found.length)return Math.max(...found.map(severity));return snapshot.unmapped?3:0}
-  function stateRisk(s){if(!fresh())return 3;const values=cities.filter(c=>c.uf===s.uf).map(cityRisk);return values.includes(2)?2:values.includes(1)?1:values.includes(3)?3:0}
-  function split(items,x=0,y=0,w=100,h=100){if(items.length===1)return[{...items[0],x,y,w,h}];if(!items.length)return[];const total=items.reduce((s,a)=>s+a.pop,0);let n=1,part=items[0].pop;while(n<items.length-1&&part+items[n].pop<=total/2)part+=items[n++].pop;const r=part/total;return w>=h?[...split(items.slice(0,n),x,y,w*r,h),...split(items.slice(n),x+w*r,y,w*(1-r),h)]:[...split(items.slice(0,n),x,y,w,h*r),...split(items.slice(n),x,y+h*r,w,h*(1-r))]}
-  function el(tag,text,cls){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node}
-  function sourceLink(text,url){const a=el('a',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
-  function render(){
-    const items=(selected?cities.filter(c=>c.uf===selected.uf):states).map(t=>({...t,risk:selected?cityRisk(t):stateRisk(t)})).sort((a,b)=>b.pop-a.pop);
-    $('map-title').textContent=selected?selected.name:'Brasil · avisos INMET';$('estado-atual').textContent=selected?' › '+selected.uf:'';
-    $('map-desc').textContent='Área proporcional à população residente · Censo IBGE 2022.';
-    $('map-foot').textContent=selected?'A cor considera avisos vigentes associados pelo INMET ao código do município.':'A cor do estado resume o aviso vigente mais grave localizado em seus municípios.';
-    $('treemap').replaceChildren();$('lista').replaceChildren();const filter=+$('filtro').value;
-    split(items).forEach(t=>{
-      const text=t.name+' · '+labels[t.risk]+' · '+fmt(t.pop)+' habitantes';
-      const b=el('button',undefined,'tile r'+t.risk+(filter!==-1&&filter!==t.risk?' dim':''));b.type='button';b.title=text;b.setAttribute('aria-label',text);
-      Object.assign(b.style,{left:t.x+'%',top:t.y+'%',width:t.w+'%',height:t.h+'%'});
-      if(t.w>5&&t.h>7)b.append(el('strong',selected?t.name:t.uf));
-      if(t.w>14&&t.h>16)b.append(el('small',marks[t.risk]+' '+labels[t.risk]),el('small',fmt(t.pop)+' hab.'));
-      const action=()=>{if(selected)openCity(t);else{selected=t;$('filtro').value=-1;render();$('brasil').focus()}};b.addEventListener('click',action);$('treemap').append(b);
-      if(filter===-1||filter===t.risk){const row=el('button',marks[t.risk]+' '+text);row.type='button';row.addEventListener('click',action);$('lista').append(row)}
-    });
-    $('count-perigo').textContent=fresh()?states.filter(s=>stateRisk(s)===2).length+' / 27':'—';
-    $('count-atencao').textContent=fresh()?states.filter(s=>stateRisk(s)===1).length+' / 27':'—';
-    $('data-status').textContent=snapshot?'INMET consultado em '+date(snapshot.collectedAt)+(fresh()?' · atualização periódica':' · cópia desatualizada; classificação indisponível'):'Avisos INMET indisponíveis. Consulte a fonte oficial.';
-  }
-  function alertBlock(a){const box=el('details',undefined,'official-alert');box.append(el('summary',a.event+' · '+({Moderate:'Perigo potencial',Severe:'Perigo',Extreme:'Grande perigo'}[a.severity]||a.severity)),el('p','Validade: '+date(a.start)+' até '+date(a.end)),el('p',a.description),el('p',a.instruction),sourceLink('Consultar aviso original no INMET →',a.url));return box}
-  async function openCity(c){
-    lastFocus=document.activeElement;const version=++requestVersion,content=$('cidade-detalhes');content.replaceChildren();content.append(el('h2',c.name+' / '+c.uf));content.firstChild.id='cidade-titulo';
-    const risk=cityRisk(c);content.append(el('div',marks[risk]+' '+labels[risk],'city-status r'+risk),el('p','População residente: '+fmt(c.pop)+' · IBGE, Censo 2022.'));
-    if(risk===0)content.append(el('p','Nenhum aviso vigente foi localizado para este código no feed consultado. Isso não é garantia de ausência de risco.'));
-    if(risk===3)content.append(el('p','Não foi possível confirmar a situação dos avisos. Consulte diretamente o INMET e a Defesa Civil local.'));
-    cityAlerts(c).forEach(a=>content.append(alertBlock(a)));
-    const upcoming=(snapshot?.alerts||[]).filter(a=>a.cities.includes(c.id)&&Date.parse(a.start)>Date.now()&&Date.parse(a.end)>Date.now());
-    if(fresh()&&upcoming.length){content.append(el('h3','Avisos com início futuro'));upcoming.forEach(a=>content.append(alertBlock(a)))}
-    const forecast=el('section');forecast.append(el('h3','Previsão do INMET'),el('p','Consultando a fonte oficial…'));content.append(forecast);content.insertBefore(forecast,content.children[3]||null);
-    $('detalhes').showModal();$('fechar').focus();
-    try{
-      const response=await fetch('https://apiprevmet3.inmet.gov.br/previsao/'+encodeURIComponent(c.id),{signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('Fonte indisponível');const json=await response.json();
-      if(version!==requestVersion)return;const days=json[c.id];if(!days||typeof days!=='object')throw Error('Previsão não encontrada');
-      forecast.replaceChildren(el('h3','Previsão do INMET'));
-      const entries=Object.entries(days).filter(([key])=>/^\d{2}\/\d{2}\/\d{4}$/.test(key)).sort(([a],[b])=>a.split('/').reverse().join('-').localeCompare(b.split('/').reverse().join('-')));
-      const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Sao_Paulo'});let count=0;
-      for(const [day,value]of entries){const iso=day.split('/').reverse().join('-');if(iso<today)continue;const periods=value.manha||value.tarde||value.noite?Object.entries(value).filter(([key])=>['manha','tarde','noite'].includes(key)):[['dia',value]];
-        const card=el('details',undefined,'forecast-day');card.open=count===0;card.append(el('summary',day));
-        for(const [period,p]of periods){if(!p||typeof p!=='object')continue;const heading={manha:'Manhã',tarde:'Tarde',noite:'Noite',dia:'Dia'}[period];card.append(el('p',heading+': '+(p.resumo||'Descrição não informada')));const number=n=>n!==null&&n!==''&&n!==undefined&&Number.isFinite(Number(n))?String(n)+' °C':'não informada';card.append(el('p','Mínima: '+number(p.temp_min)+' · Máxima: '+number(p.temp_max)));if(p.int_vento)card.append(el('p','Vento: '+p.int_vento+(p.dir_vento?' · '+p.dir_vento:'')));}
-        forecast.append(card);count++;
+
+  const QUICK_CITIES = [
+    { name: 'São Paulo', state: 'SP', lat: -23.5505, lon: -46.6333 },
+    { name: 'Rio de Janeiro', state: 'RJ', lat: -22.9068, lon: -43.1729 },
+    { name: 'Brasília', state: 'DF', lat: -15.7939, lon: -47.8828 },
+    { name: 'Florianópolis', state: 'SC', lat: -27.5954, lon: -48.5480 },
+    { name: 'Itajaí', state: 'SC', lat: -26.9078, lon: -48.6619 },
+    { name: 'Blumenau', state: 'SC', lat: -26.9194, lon: -49.0661 },
+    { name: 'Curitiba', state: 'PR', lat: -25.4284, lon: -49.2733 },
+    { name: 'Porto Alegre', state: 'RS', lat: -30.0346, lon: -51.2177 },
+    { name: 'Belo Horizonte', state: 'MG', lat: -19.9167, lon: -43.9345 },
+    { name: 'Salvador', state: 'BA', lat: -12.9714, lon: -38.5014 },
+    { name: 'Recife', state: 'PE', lat: -8.0476, lon: -34.8770 },
+    { name: 'Manaus', state: 'AM', lat: -3.1190, lon: -60.0217 },
+  ];
+
+  const WMO = {
+    0: ['Céu limpo', '☀️', '🌙', 'is-sunny'],
+    1: ['Predominantemente limpo', '🌤️', '🌙', 'is-sunny'],
+    2: ['Parcialmente nublado', '⛅', '☁️', 'is-sunny'],
+    3: ['Nublado', '☁️', '☁️', 'is-cloudy'],
+    45: ['Neblina', '🌫️', '🌫️', 'is-cloudy'],
+    48: ['Nevoeiro com geada', '🌫️', '🌫️', 'is-cloudy'],
+    51: ['Garoa fraca', '🌦️', '🌧️', 'is-rain'],
+    53: ['Garoa moderada', '🌦️', '🌧️', 'is-rain'],
+    55: ['Garoa forte', '🌧️', '🌧️', 'is-rain'],
+    56: ['Garoa congelante', '🌧️', '🌧️', 'is-rain'],
+    57: ['Garoa congelante forte', '🌧️', '🌧️', 'is-rain'],
+    61: ['Chuva fraca', '🌦️', '🌧️', 'is-rain'],
+    63: ['Chuva moderada', '🌧️', '🌧️', 'is-rain'],
+    65: ['Chuva forte', '🌧️', '🌧️', 'is-rain'],
+    66: ['Chuva congelante', '🌧️', '🌧️', 'is-rain'],
+    67: ['Chuva congelante forte', '🌧️', '🌧️', 'is-rain'],
+    71: ['Neve fraca', '🌨️', '🌨️', 'is-cloudy'],
+    73: ['Neve moderada', '🌨️', '🌨️', 'is-cloudy'],
+    75: ['Neve forte', '❄️', '❄️', 'is-cloudy'],
+    80: ['Pancadas de chuva fracas', '🌦️', '🌧️', 'is-rain'],
+    81: ['Pancadas de chuva', '🌧️', '🌧️', 'is-rain'],
+    82: ['Pancadas fortes de chuva', '⛈️', '⛈️', 'is-storm'],
+    95: ['Trovoada', '⛈️', '⛈️', 'is-storm'],
+    96: ['Trovoada com granizo', '⛈️', '⛈️', 'is-storm'],
+    99: ['Tempestade severa', '⛈️', '⛈️', 'is-storm'],
+  };
+
+  const STORAGE_KEY = 'cidadao_clima_city_v6';
+  let currentCity = loadSavedCity() || QUICK_CITIES[0];
+  let currentLayer = 'rain';
+  let searchTimer = null;
+
+  const $ = id => document.getElementById(id);
+
+  function loadSavedCity() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return null;
+      const obj = JSON.parse(raw);
+      if (obj && typeof obj.name === 'string' && Number.isFinite(obj.lat) && Number.isFinite(obj.lon)) {
+        return obj;
       }
-      if(!count)throw Error('Sem previsão válida para hoje ou dias seguintes');
-      forecast.append(el('p','Consultado em '+date(new Date().toISOString())+'. Valores previstos, não medições de estação.'),sourceLink('Fonte: INMET · previsão por município','https://portal.inmet.gov.br/'));
-    }catch(error){if(version!==requestVersion)return;forecast.replaceChildren(el('h3','Previsão do INMET'),el('p','Previsão indisponível no momento. Nenhum valor foi estimado pelo portal.'),sourceLink('Consultar o INMET','https://portal.inmet.gov.br/'))}
+    } catch {}
+    return null;
   }
-  function search(){const q=norm($('busca').value.trim());$('resultados').replaceChildren();if(q.length<2)return;const matches=cities.filter(c=>norm(c.name+' '+c.uf+' '+c.id).includes(q));$('resultados').append(el('p',matches.length+' município(s) na base do Censo 2022.','small'));matches.slice(0,15).forEach(c=>{const b=el('button');b.type='button';b.append(el('strong',c.name+' / '+c.uf),el('span',labels[cityRisk(c)]));b.addEventListener('click',()=>{selected=states.find(s=>s.uf===c.uf);$('filtro').value=-1;render();openCity(c)});$('resultados').append(b)});if(matches.length>15)$('resultados').append(el('p','Digite mais letras para refinar os 15 resultados exibidos.','small'))}
-  function showAlerts(){const target=$('alert-list');target.replaceChildren();if(!fresh()){target.append(el('p','Avisos indisponíveis ou cópia desatualizada. Consulte a fonte oficial.','notice'));return}const list=snapshot.alerts.filter(active).sort((a,b)=>severity(b)-severity(a));if(!list.length)target.append(el('p','Nenhum aviso vigente no feed consultado. Isso não garante ausência de risco.','notice'));list.slice(0,8).forEach(a=>{const card=el('div',undefined,'alert');card.append(sourceLink(a.event+' · '+({Moderate:'Perigo potencial',Severe:'Perigo',Extreme:'Grande perigo'}[a.severity]||a.severity),a.url),el('p',a.area||'Veja a área no aviso original.'),el('p','Até '+date(a.end)));target.append(card)});if(list.length>8)target.append(sourceLink('Ver todos os avisos no INMET →','https://avisos.inmet.gov.br/'))}
-  async function load(){
-    try{const r=await fetch('data/municipios.json',{cache:'no-cache'});if(!r.ok)throw Error();const data=await r.json();states=data.states;cities=data.cities;$('total-municipios').textContent=fmt(cities.length)+' municípios / unidades estatísticas · Censo 2022';$('busca-ajuda').textContent='Busque por nome, UF ou código IBGE. População: Censo 2022.'}catch{$('data-status').textContent='Base de municípios indisponível. Tente recarregar a página.';return}
-    try{const r=await fetch('data/avisos.json',{cache:'no-cache'});if(!r.ok)throw Error();snapshot=await r.json()}catch{snapshot=null}
-    render();showAlerts();search();
-    try{const r=await fetch('data/enso.json',{cache:'no-cache'});if(!r.ok)throw Error();const e=await r.json();if(!e.source.startsWith('https://www.cpc.ncep.noaa.gov/'))throw Error();const statuses={'El Niño Advisory':'El Niño · aviso NOAA','La Niña Advisory':'La Niña · aviso NOAA','El Niño Watch':'El Niño · monitoramento NOAA','La Niña Watch':'La Niña · monitoramento NOAA','Not Active':'Sem aviso ENSO ativo'};const issued=Date.parse(e.issued+'T12:00:00Z');const aged=Date.now()-issued>45*86400000;const title=statuses[e.status]||'Consultar boletim oficial';$('resumo-cenario').textContent=aged?'Boletim desatualizado':title;$('enso-status').textContent=title;$('enso-issued').textContent='Boletim de '+new Date(issued).toLocaleDateString('pt-BR',{timeZone:'UTC'})+' · fonte consultada em '+date(e.collectedAt)+(aged?' · consulte a NOAA para atualização':'');$('enso-source').href=e.source}catch{$('resumo-cenario').textContent='Indisponível';$('enso-status').textContent='Não foi possível carregar o boletim oficial.'}
+
+  function saveCity(city) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(city));
+    } catch {}
   }
-  $('brasil').addEventListener('click',()=>{selected=null;$('filtro').value=-1;render()});$('filtro').addEventListener('change',render);$('busca').addEventListener('input',search);$('buscar').addEventListener('click',()=>{search();$('resultados').querySelector('button')?.focus()});$('busca').addEventListener('keydown',e=>{if(e.key==='Enter')$('buscar').click();if(e.key==='Escape'){$('busca').value='';search()}});$('fechar').addEventListener('click',()=>$('detalhes').close());$('detalhes').addEventListener('close',()=>{requestVersion++;lastFocus?.focus()});$('atualizar').addEventListener('click',load);
-  setInterval(()=>{if(cities.length){render();showAlerts()}},60000);
-  load();window.lucide?.createIcons();
+
+  function describe(code, isDay) {
+    const info = WMO[code] || ['Tempo variável', '⛅', '☁️', 'is-cloudy'];
+    return {
+      label: info[0],
+      icon: isDay === 0 ? info[2] : info[1],
+      theme: isDay === 0 ? 'is-night' : info[3],
+    };
+  }
+
+  function fmtHour(iso) {
+    if (!iso) return '--:--';
+    const parts = iso.split('T');
+    return parts[1] ? parts[1].slice(0, 5) : '--:--';
+  }
+
+  function uvLabel(uv) {
+    if (!Number.isFinite(uv)) return '--';
+    const v = Math.round(uv);
+    if (v <= 2) return `${v} (Baixo)`;
+    if (v <= 5) return `${v} (Moderado)`;
+    if (v <= 7) return `${v} (Alto)`;
+    if (v <= 10) return `${v} (Muito alto)`;
+    return `${v} (Extremo)`;
+  }
+
+  function dayLabel(dateStr, idx) {
+    if (idx === 0) return 'Hoje';
+    if (idx === 1) return 'Amanhã';
+    const d = new Date(dateStr + 'T12:00:00');
+    return d.toLocaleDateString('pt-BR', { weekday: 'short' }).replace('.', '');
+  }
+
+  function updateWindy() {
+    const frame = $('wx-windy');
+    if (!frame) return;
+    const { lat, lon } = currentCity;
+    frame.src =
+      `https://embed.windy.com/embed2.html?lat=${lat.toFixed(2)}&lon=${lon.toFixed(2)}` +
+      `&detailLat=${lat.toFixed(2)}&detailLon=${lon.toFixed(2)}` +
+      `&width=650&height=360&zoom=7&level=surface&overlay=${currentLayer}` +
+      `&product=ecmwf&menu=&message=&marker=true&calendar=now&pressure=&type=map` +
+      `&location=coordinates&detail=&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1`;
+  }
+
+  function renderQuickCities() {
+    const wrap = $('wx-quick-cities');
+    if (!wrap) return;
+    wrap.replaceChildren();
+    QUICK_CITIES.forEach(c => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'wx-pill' + (c.name === currentCity.name && c.state === currentCity.state ? ' is-active' : '');
+      btn.textContent = c.name;
+      btn.addEventListener('click', () => selectCity(c));
+      wrap.append(btn);
+    });
+  }
+
+  function showError(msg) {
+    const el = $('wx-error');
+    if (!el) return;
+    if (!msg) {
+      el.hidden = true;
+      el.textContent = '';
+    } else {
+      el.hidden = false;
+      el.textContent = msg;
+    }
+  }
+
+  async function fetchWeather(city) {
+    showError('');
+    $('wx-city').textContent = city.state ? `${city.name}, ${city.state}` : city.name;
+    $('wx-updated').textContent = 'Atualizando previsão…';
+
+    const params = new URLSearchParams({
+      latitude: String(city.lat),
+      longitude: String(city.lon),
+      timezone: 'America/Sao_Paulo',
+      current: 'temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,pressure_msl,wind_speed_10m',
+      hourly: 'temperature_2m,precipitation_probability,weather_code,is_day,uv_index',
+      daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max',
+      forecast_days: '7',
+    });
+
+    try {
+      const res = await fetch(`https://api.open-meteo.com/v1/forecast?${params.toString()}`, { cache: 'no-cache' });
+      if (!res.ok) throw new Error('Falha ao consultar serviço de meteorologia.');
+      const data = await res.json();
+      renderWeather(data);
+    } catch (err) {
+      showError('Não foi possível atualizar a previsão agora. Tente novamente em instantes ou consulte o INMET.');
+      $('wx-updated').textContent = 'Indisponível temporariamente';
+    }
+  }
+
+  function renderWeather(data) {
+    const cur = data.current || {};
+    const daily = data.daily || {};
+    const hourly = data.hourly || {};
+    const cond = describe(cur.weather_code, cur.is_day);
+
+    const hero = $('wx-hero');
+    hero.className = 'wx-hero ' + cond.theme;
+
+    $('wx-icon').textContent = cond.icon;
+    $('wx-temp').textContent = Number.isFinite(cur.temperature_2m) ? `${Math.round(cur.temperature_2m)}°` : '--°';
+    $('wx-condition').textContent = cond.label;
+
+    const hi = Array.isArray(daily.temperature_2m_max) ? Math.round(daily.temperature_2m_max[0]) : '--';
+    const lo = Array.isArray(daily.temperature_2m_min) ? Math.round(daily.temperature_2m_min[0]) : '--';
+    const feels = Number.isFinite(cur.apparent_temperature) ? `${Math.round(cur.apparent_temperature)}°` : '--°';
+    $('wx-hilo').textContent = `Sensação ${feels} · Máx ${hi}° / Mín ${lo}°`;
+
+    $('wx-humidity').textContent = Number.isFinite(cur.relative_humidity_2m) ? `${Math.round(cur.relative_humidity_2m)}%` : '--%';
+    $('wx-wind').textContent = Number.isFinite(cur.wind_speed_10m) ? `${Math.round(cur.wind_speed_10m)} km/h` : '-- km/h';
+    $('wx-precip').textContent = Number.isFinite(cur.precipitation) ? `${cur.precipitation.toFixed(1).replace('.', ',')} mm` : '-- mm';
+
+    const uvMax = Array.isArray(daily.uv_index_max) ? daily.uv_index_max[0] : NaN;
+    $('wx-uv').textContent = uvLabel(uvMax);
+    $('wx-pressure').textContent = Number.isFinite(cur.pressure_msl) ? `${Math.round(cur.pressure_msl)} hPa` : '-- hPa';
+
+    const sr = Array.isArray(daily.sunrise) ? fmtHour(daily.sunrise[0]) : '--:--';
+    const ss = Array.isArray(daily.sunset) ? fmtHour(daily.sunset[0]) : '--:--';
+    $('wx-sun').textContent = `${sr} / ${ss}`;
+
+    const nowStr = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' });
+    $('wx-updated').textContent = `Atualizado às ${nowStr} (horário de Brasília) · Modelo Open-Meteo`;
+
+    // Hourly (next 24 hours starting from current hour)
+    const hWrap = $('wx-hourly');
+    hWrap.replaceChildren();
+    const times = hourly.time || [];
+    const curHourPrefix = (cur.time || '').slice(0, 13);
+    let startIdx = times.findIndex(t => t.slice(0, 13) >= curHourPrefix);
+    if (startIdx < 0) startIdx = 0;
+
+    for (let i = startIdx; i < Math.min(startIdx + 24, times.length); i++) {
+      const card = document.createElement('div');
+      card.className = 'wx-hour-card' + (i === startIdx ? ' is-now' : '');
+      const hCond = describe(hourly.weather_code?.[i], hourly.is_day?.[i]);
+      const rainProb = hourly.precipitation_probability?.[i];
+      card.innerHTML =
+        `<span class="wx-hour-time">${i === startIdx ? 'Agora' : fmtHour(times[i])}</span>` +
+        `<span class="wx-hour-icon" aria-hidden="true">${hCond.icon}</span>` +
+        `<span class="wx-hour-temp">${Math.round(hourly.temperature_2m?.[i] ?? 0)}°</span>` +
+        `<span class="wx-hour-rain">${rainProb > 0 ? '💧 ' + rainProb + '%' : ''}</span>`;
+      hWrap.append(card);
+    }
+
+    // 7-day forecast with relative min/max bar
+    const dWrap = $('wx-daily');
+    dWrap.replaceChildren();
+    const days = daily.time || [];
+    const mins = daily.temperature_2m_min || [];
+    const maxs = daily.temperature_2m_max || [];
+    const gMin = Math.min(...mins);
+    const gMax = Math.max(...maxs);
+    const span = Math.max(1, gMax - gMin);
+
+    days.forEach((day, idx) => {
+      const row = document.createElement('div');
+      row.className = 'wx-day-row';
+      const dCond = describe(daily.weather_code?.[idx], 1);
+      const loV = Math.round(mins[idx] ?? 0);
+      const hiV = Math.round(maxs[idx] ?? 0);
+      const leftPct = ((mins[idx] - gMin) / span) * 100;
+      const widthPct = Math.max(10, ((maxs[idx] - mins[idx]) / span) * 100);
+      const rainP = daily.precipitation_probability_max?.[idx] ?? 0;
+
+      row.innerHTML =
+        `<span class="wx-day-name">${dayLabel(day, idx)}</span>` +
+        `<span class="wx-day-icon" title="${dCond.label}">${dCond.icon}</span>` +
+        `<span class="wx-day-rain">${rainP > 0 ? '💧 ' + rainP + '%' : ''}</span>` +
+        `<span class="wx-day-min">${loV}°</span>` +
+        `<div class="wx-bar-track"><div class="wx-bar-fill" style="left:${leftPct.toFixed(1)}%;width:${Math.min(100 - leftPct, widthPct).toFixed(1)}%;"></div></div>` +
+        `<span class="wx-day-max">${hiV}°</span>`;
+      dWrap.append(row);
+    });
+  }
+
+  function selectCity(city) {
+    currentCity = city;
+    saveCity(city);
+    $('wx-suggestions').hidden = true;
+    $('wx-search').setAttribute('aria-expanded', 'false');
+    $('wx-search').value = '';
+    renderQuickCities();
+    fetchWeather(city);
+    updateWindy();
+  }
+
+  async function searchCities(query) {
+    const box = $('wx-suggestions');
+    const q = query.trim();
+    if (q.length < 2) {
+      box.hidden = true;
+      $('wx-search').setAttribute('aria-expanded', 'false');
+      return;
+    }
+
+    try {
+      const url = `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=8&language=pt&format=json&countryCode=BR`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error();
+      const data = await res.json();
+      const results = Array.isArray(data.results) ? data.results : [];
+      box.replaceChildren();
+      if (!results.length) {
+        const empty = document.createElement('div');
+        empty.className = 'wx-suggestion-item';
+        empty.textContent = 'Nenhuma cidade encontrada no Brasil.';
+        box.append(empty);
+      } else {
+        results.forEach(r => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'wx-suggestion-item';
+          const uf = r.admin1 || '';
+          const cityObj = { name: r.name, state: uf, lat: r.latitude, lon: r.longitude };
+          btn.innerHTML = `<span><strong>${r.name}</strong></span><small>${uf ? uf + ' · ' : ''}Brasil</small>`;
+          btn.addEventListener('click', () => selectCity(cityObj));
+          box.append(btn);
+        });
+      }
+      box.hidden = false;
+      $('wx-search').setAttribute('aria-expanded', 'true');
+    } catch {
+      box.hidden = true;
+    }
+  }
+
+  async function loadOfficialData() {
+    // INMET avisos.json
+    try {
+      const res = await fetch('/clima/data/avisos.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error();
+      const data = await res.json();
+      const alerts = Array.isArray(data.alerts) ? data.alerts : [];
+      const now = Date.now();
+      const active = alerts.filter(a => {
+        const start = a.onset ? Date.parse(a.onset) : 0;
+        const end = a.expires ? Date.parse(a.expires) : Infinity;
+        return (!start || start <= now) && (!end || end >= now);
+      });
+      $('wx-inmet-count').textContent = active.length
+        ? `${active.length} aviso${active.length === 1 ? '' : 's'} vigente${active.length === 1 ? '' : 's'}`
+        : 'Nenhum aviso vigente localizado na cópia local';
+      $('wx-inmet-summary').textContent = active.length
+        ? 'Consulte as regiões atingidas e orientações diretamente no mapa oficial do INMET.'
+        : 'Ausência de aviso no feed local não garante ausência de risco. Confira sempre o site oficial.';
+    } catch {
+      $('wx-inmet-count').textContent = 'Consulte o INMET oficial';
+      $('wx-inmet-summary').textContent = 'Não foi possível ler a cópia local de avisos agora.';
+    }
+
+    // NOAA ENSO
+    try {
+      const res = await fetch('/clima/data/enso.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error();
+      const data = await res.json();
+      $('wx-enso-status').textContent = data.status || 'Consulte o boletim NOAA';
+      $('wx-enso-date').textContent = data.issued ? `Boletim oficial emitido em: ${data.issued}` : 'Análise periódica do Oceano Pacífico Equatorial.';
+    } catch {
+      $('wx-enso-status').textContent = 'Consulte o boletim NOAA';
+    }
+  }
+
+  function init() {
+    renderQuickCities();
+    fetchWeather(currentCity);
+    updateWindy();
+    loadOfficialData();
+
+    const input = $('wx-search');
+    input.addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => searchCities(input.value), 260);
+    });
+    input.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        $('wx-suggestions').hidden = true;
+        input.setAttribute('aria-expanded', 'false');
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        const first = $('wx-suggestions').querySelector('button.wx-suggestion-item');
+        if (first) first.click();
+        else searchCities(input.value);
+      }
+    });
+
+    $('wx-search-btn').addEventListener('click', () => {
+      const first = $('wx-suggestions').querySelector('button.wx-suggestion-item');
+      if (!$('wx-suggestions').hidden && first) first.click();
+      else searchCities(input.value);
+    });
+
+    $('wx-refresh').addEventListener('click', () => fetchWeather(currentCity));
+
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.wx-search-wrap')) {
+        $('wx-suggestions').hidden = true;
+        input.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    document.querySelectorAll('.wx-map-layers button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentLayer = btn.dataset.layer;
+        document.querySelectorAll('.wx-map-layers button').forEach(b => b.classList.toggle('is-active', b === btn));
+        updateWindy();
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
