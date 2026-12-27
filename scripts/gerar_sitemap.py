@@ -97,10 +97,8 @@ def gerar_sitemap():
         slug = os.path.basename(f).replace(".html", "")
         add(f"{DOMINIO_BASE}/conteudo/{slug}", f, "weekly", "0.75")
 
-    # 5. Matérias editoriais publicáveis (URL limpa sem .html)
+    # 5. Outros conteúdos editoriais existentes (ex.: atualidades)
     pastas_noticias = [
-        ("noticias", "0.65", "weekly"),
-        ("politica", "0.65", "weekly"),
         ("atualidades", "0.65", "weekly"),
     ]
 
