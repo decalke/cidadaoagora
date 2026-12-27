@@ -1309,6 +1309,18 @@
     <priority>0.65</priority>
   </url>
   <url>
+    <loc>https://cidadaoagora.com.br/noticias/incendio-em-casa-de-repouso-deixa-14-mortos-no-litoral-norte-de-s-3317e8eb</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://cidadaoagora.com.br/noticias/incendio-em-casa-de-repouso-em-porto-belo-resulta-em-mortes-e-res-b0657ae5</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
     <loc>https://cidadaoagora.com.br/noticias/incendio-em-lar-de-idosos-em-porto-belo-resulta-em-mortes-e-ferid-cc65268f</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -1394,6 +1406,12 @@
   </url>
   <url>
     <loc>https://cidadaoagora.com.br/noticias/justica-decreta-prisao-de-responsavel-por-obra-em-franco-da-rocha-76b25556</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://cidadaoagora.com.br/noticias/justica-determina-restabelecimento-de-energia-eletrica-no-rio-de--5bf19dcd</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
@@ -1861,6 +1879,12 @@
     <priority>0.65</priority>
   </url>
   <url>
+    <loc>https://cidadaoagora.com.br/noticias/prefeitura-de-porto-belo-confirma-regularidade-de-alvaras-de-casa-e4f718d7</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
     <loc>https://cidadaoagora.com.br/noticias/prefeitura-de-sao-paulo-desliga-enfeites-de-natal-apos-apontament-1d829943</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -2049,6 +2073,12 @@
   <url>
     <loc>https://cidadaoagora.com.br/noticias/repercussao-sobre-inadimplencia-no-agronegocio-e-banco-do-brasil-bb2ba4a5</loc>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://cidadaoagora.com.br/noticias/rio-de-janeiro-enfrenta-onda-de-calor-extremo-e-problemas-no-forn-d565a75d</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
