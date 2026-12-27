@@ -7,6 +7,14 @@
 /atualidades/ /conteudo/atualidades 301
 /atualidades/index.html /conteudo/atualidades 301
 
+# Arquivo antigo de Notícias e Política encerrado (1.818 URLs)
+/conteudo/noticias /guias/ 301
+/conteudo/noticias.html /guias/ 301
+/conteudo/politica /guias/ 301
+/conteudo/politica.html /guias/ 301
+/noticias/* / 301
+/politica/* / 301
+
 # Páginas finas/duplicadas consolidadas na ferramenta principal
 /servicos/consulta-mei-gratis /servicos/consulta-mei-cnpj 301
 /servicos/consulta-mei-gratis.html /servicos/consulta-mei-cnpj 301
