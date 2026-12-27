@@ -36,6 +36,9 @@
     const path = location.pathname;
     if (path === '/' || path === '/index.html') return;
     if (path.startsWith('/clima')) return; // clima já possui seu próprio hero fotográfico
+    // Não aplicar banner/subtítulo genérico de "Ferramenta gratuita..." em matérias, editorias, páginas institucionais, guias ou 404
+    if (/^\/(noticias|politica|atualidades|guias|404)/.test(path)) return;
+    if (/^\/conteudo\/(sobre|contato|noticias|politica|politica-privacidade|termos-de-uso|atualidades)/.test(path)) return;
     if (document.querySelector('.v5-page-banner')) return;
 
     const main = document.querySelector('main');
@@ -125,7 +128,7 @@
   function injectGifBanner() {
     const path = location.pathname;
     if (path === '/' || path === '/index.html') return;
-    if (!path.startsWith('/servicos/') && !path.startsWith('/guias/') && !path.startsWith('/clima')) return;
+    if (!path.startsWith('/servicos/') && !path.startsWith('/clima')) return;
     if (document.querySelector('.v5-gif-banner')) return;
     const main = document.querySelector('main');
     if (!main) return;

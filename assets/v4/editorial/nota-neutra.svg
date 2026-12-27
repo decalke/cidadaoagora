@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Imagem neutra institucional do portal Cidadão Agora">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#94a3b8" stroke-width="1" fill="none">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="200" y1="0" x2="200" y2="675"/>
+    <line x1="400" y1="0" x2="400" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="800" y1="0" x2="800" y2="675"/>
+    <line x1="1000" y1="0" x2="1000" y2="675"/>
+  </g>
+  <rect x="88" y="88" width="1024" height="499" rx="20" fill="none" stroke="#334155" stroke-width="2"/>
+  <rect x="128" y="138" width="76" height="6" rx="3" fill="#64748b"/>
+  <circle cx="166" cy="240" r="34" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+  <path d="M166 223v22M166 254v2" stroke="#e2e8f0" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="230" y="232" fill="#e2e8f0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Nota informativa</text>
+  <text x="230" y="274" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="400">Cidadão Agora · Imagem neutra institucional</text>
+  <line x1="128" y1="330" x2="1072" y2="330" stroke="#334155" stroke-width="1.5"/>
+  <text x="128" y="392" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21">Esta imagem não retrata o local, as pessoas ou os fatos citados na matéria.</text>
+  <text x="128" y="428" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18">Para registros fotográficos originais e atualizações, consulte o link da fonte oficial informado no texto.</text>
+  <text x="128" y="520" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="600" letter-spacing="1.4">CIDADAOAGORA.COM.BR · PORTAL INDEPENDENTE</text>
+</svg>

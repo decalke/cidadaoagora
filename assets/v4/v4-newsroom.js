@@ -83,7 +83,7 @@
       const a = document.createElement('article');
       a.className = 'v4-story';
       const img = document.createElement('img');
-      img.src = s.image + (s.image.includes('?') ? '&' : '?') + 'v=5.2';
+      img.src = s.image + (s.image.includes('?') ? '&' : '?') + 'v=5.5';
       img.alt = s.imageAlt || s.title;
       img.loading = 'lazy';
       img.decoding = 'async';
@@ -99,12 +99,12 @@
       const p = document.createElement('p');
       p.textContent = s.summary;
       const note = document.createElement('small');
-      const dateStr = s.date ? new Date(s.date).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }) : '';
+      const dateStr = s.dateFormatted || (s.date ? new Date(s.date).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' }) : '');
       note.textContent = dateStr ? `Síntese automatizada com IA · ${dateStr}` : 'Síntese automatizada com IA';
       body.append(cat, h, p, note);
       const imageNote = document.createElement('small');
       imageNote.className = 'v4-story-image-note';
-      imageNote.textContent = 'Foto ilustrativa · IA';
+      imageNote.textContent = s.isNeutralImage ? 'Imagem neutra institucional' : 'Ilustração · IA';
       a.append(img, imageNote, body);
       grid.append(a);
     });

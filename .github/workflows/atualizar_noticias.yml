@@ -1,8 +1,8 @@
-name: Fluxo anterior — substituído pelo Editorial v4
+name: Fluxo anterior — PAUSADO (publicação automática desligada)
 on:
   workflow_dispatch:
 jobs:
   orientacao:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Utilize Editorial com IA e testes v4. O fluxo anterior foi desativado para não publicar cópias como fallback."
+      - run: echo "Publicação automática desligada. Qualquer matéria exige revisão humana explícita antes de ir ao ar."

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2458e8">
+  <title>Comparador CLT x MEI x PJ (estimativa educativa) | Cidadão Agora</title>
+  <meta name="description" content="Compare CLT, MEI e PJ em termos educativos: salário líquido, 13º, férias, FGTS, DAS MEI e imposto estimado do Simples.">
+  <link rel="canonical" href="https://cidadaoagora.com.br/servicos/comparador-clt-mei-pj">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=5.5">
+  <style>
+  .ca-tool-card { background:#fff; border:1px solid #d9e1ec; border-radius:18px; padding:1.4rem; margin:1.25rem 0; box-shadow:0 4px 16px rgba(15,23,42,.05); }
+  .ca-form-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.9rem; margin-bottom:1rem; }
+  .ca-field label { display:block; font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.35rem; }
+  .ca-field input, .ca-field select { width:100%; padding:0.72rem 0.85rem; border:1px solid #cbd5e1; border-radius:10px; font-size:1rem; background:#fff; color:#0f172a; box-sizing:border-box; }
+  .ca-field input:focus, .ca-field select:focus { outline:2px solid #2563eb; border-color:#2563eb; }
+  .ca-result-box { background:linear-gradient(135deg,#eff6ff,#f8fafc); border:1px solid #bfdbfe; border-radius:14px; padding:1.2rem; margin-top:1rem; }
+  .ca-result-main { font-size:clamp(1.6rem,4vw,2.3rem); font-weight:900; color:#1d4ed8; margin:0.15rem 0 0.5rem; }
+  .ca-result-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px,1fr)); gap:0.65rem; margin-top:0.75rem; }
+  .ca-metric { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:0.65rem 0.8rem; }
+  .ca-metric small { display:block; font-size:0.76rem; color:#475569; }
+  .ca-metric strong { font-size:1rem; color:#0f172a; }
+  .ca-warn { background:#fffbeb; border-left:4px solid #d97706; border-radius:0 12px 12px 0; padding:0.85rem 1rem; font-size:0.9rem; color:#78350f; margin:1.1rem 0; }
+  .ca-faq details { border:1px solid #e2e8f0; border-radius:12px; padding:0.85rem 1rem; margin:0.6rem 0; background:#fff; }
+  .ca-faq summary { font-weight:700; cursor:pointer; color:#0f172a; }
+  .ca-faq p { margin:0.5rem 0 0; color:#334155; font-size:0.95rem; }
+  .ca-table { width:100%; border-collapse:collapse; margin:0.75rem 0; font-size:0.92rem; }
+  .ca-table th, .ca-table td { border:1px solid #e2e8f0; padding:0.6rem 0.7rem; text-align:left; }
+  .ca-table th { background:#f1f5f9; color:#0f172a; }
+  html[data-theme="dark"] .ca-tool-card, html[data-theme="dark"] .ca-metric, html[data-theme="dark"] .ca-faq details { background:#111827; border-color:#334155; color:#e2e8f0; }
+  html[data-theme="dark"] .ca-field label, html[data-theme="dark"] .ca-metric strong, html[data-theme="dark"] .ca-faq summary { color:#f1f5f9; }
+  html[data-theme="dark"] .ca-field input, html[data-theme="dark"] .ca-field select { background:#0f172a; border-color:#475569; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-result-box { background:#172033; border-color:#334155; }
+  html[data-theme="dark"] .ca-result-main { color:#93c5fd; }
+  html[data-theme="dark"] .ca-warn { background:#271c0a; color:#fde68a; border-left-color:#f59e0b; }
+  html[data-theme="dark"] .ca-table th { background:#1e293b; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-table td { border-color:#334155; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "MEI pode faturar qualquer valor?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O limite anual geral de referência do MEI é R$ 81.000/ano (R$ 6.750/mês). Acima disso, é preciso migrar para ME/EPP."}}, {"@type": "Question", "name": "Esse cálculo inclui plano de saúde e vale-refeição?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Considere somar esses benefícios ao avaliar uma proposta CLT versus PJ."}}]}</script>
+  <script defer src="/js/lucide.min.js"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=5.5"></script>
+</head>
+<body>
+  <main class="v4-tools v4-width" style="max-width:920px; margin:0 auto; padding:1.5rem 1.25rem 3rem;">
+    <a href="/#ferramentas" class="v4-label">← Todas as ferramentas</a>
+    <p class="v4-label">Trabalho &amp; Renda · Estimativa</p>
+    <h1>Comparador CLT x MEI x PJ</h1>
+    <p class="v4-tools-deck">Compare de forma educativa a renda anual líquida aproximada entre contrato CLT, MEI e PJ (Simples Nacional).</p>
+
+    <section class="ca-tool-card" aria-label="Calculadora">
+      
+        <div class="ca-form-grid">
+          <div class="ca-field"><label for="cmp-clt">Salário bruto CLT (R$/mês)</label><input id="cmp-clt" type="number" min="0" step="100" value="4500"></div>
+          <div class="ca-field"><label for="cmp-pj">Faturamento mensal PJ / MEI (R$/mês)</label><input id="cmp-pj" type="number" min="0" step="100" value="6500"></div>
+          <div class="ca-field"><label for="cmp-aliq">Alíquota estimada PJ (%)</label><input id="cmp-aliq" type="number" min="1" max="30" step="0.5" value="6"></div>
+          <div class="ca-field"><label for="cmp-cont">Contador mensal PJ (R$)</label><input id="cmp-cont" type="number" min="0" step="50" value="250"></div>
+        </div>
+        <button type="button" class="v4-btn" id="cmp-calc">Comparar cenários</button>
+        
+      <div class="ca-result-box" id="ca-result" aria-live="polite">
+        <small>Comparativo anual estimado</small><div class='ca-result-main'>—</div>
+      </div>
+    </section>
+
+    <div class="v4-ad" aria-label="Publicidade" style="margin:1.75rem 0;">
+  <span>PUBLICIDADE</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1173007636108448" data-ad-slot="2396617448" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+
+    <div class="ca-warn">
+      <strong>Estimativa educativa — não substitui órgão oficial:</strong> Esta comparação é puramente educativa. Ela não substitui análise de contador (especialmente para Fator R, Anexo III x V, pró-labore, INSS e benefícios não monetários como plano de saúde e VR).
+      O Cidadão Agora é um portal privado e independente (não é site do governo).
+    </div>
+
+    <section style="margin-top:1.75rem;">
+      <h2>Como funciona a regra usada</h2>
+      <p>O CLT inclui 12 salários líquidos estimados + 13º + 1/3 de férias + FGTS (8%/mês). O MEI considera 12 meses de faturamento menos DAS fixo de referência (R$ 86/mês para serviços), respeitando o teto de R$ 81.000/ano. O PJ desconta a alíquota informada e o custo mensal de contador.</p>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2>Fonte oficial</h2>
+      <p><a href="https://www8.receita.fazenda.gov.br/SimplesNacional/" target="_blank" rel="noopener noreferrer">Portal do Empreendedor / Simples Nacional — Receita Federal ↗</a></p>
+    </section>
+
+    <section class="ca-faq" style="margin-top:1.75rem;">
+      <h2>Perguntas frequentes</h2>
+      <details><summary>MEI pode faturar qualquer valor?</summary><p>Não. O limite anual geral de referência do MEI é R$ 81.000/ano (R$ 6.750/mês). Acima disso, é preciso migrar para ME/EPP.</p></details>
+<details><summary>Esse cálculo inclui plano de saúde e vale-refeição?</summary><p>Não. Considere somar esses benefícios ao avaliar uma proposta CLT versus PJ.</p></details>
+    </section>
+
+    <section style="margin-top:2rem;">
+      <h2>Ferramentas vizinhas</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:0.75rem;">
+        <a class="v4-btn secondary" href="/servicos/das-mei-faturamento" style="justify-content:space-between;">DAS MEI e Limite de Faturamento <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/salario-liquido-2027" style="justify-content:space-between;">Salário Líquido 2027 <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/buscador-cnae" style="justify-content:space-between;">Buscador de CNAE <span>→</span></a>
+      </div>
+    </section>
+  </main>
+  <script>
+        (function(){
+          const fmt = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+          function inss(b){
+            const f=[[1621,0.075],[2902.84,0.09],[4354.27,0.12],[8475.55,0.14]];
+            let p=0,t=0; for(const [l,a] of f){ if(b<=p)break; t+=(Math.min(b,l)-p)*a; p=l; } return t;
+          }
+          function irrf(base){
+            if(base<=2428.80)return 0; if(base<=2826.65)return Math.max(0,base*0.075-182.16);
+            if(base<=3751.05)return Math.max(0,base*0.15-394.16); if(base<=4664.68)return Math.max(0,base*0.225-675.49);
+            return Math.max(0,base*0.275-908.73);
+          }
+          function run(){
+            const cltB = Math.max(0, Number(document.getElementById('cmp-clt').value)||0);
+            const pjB = Math.max(0, Number(document.getElementById('cmp-pj').value)||0);
+            const aliq = Math.max(0, Number(document.getElementById('cmp-aliq').value)||0)/100;
+            const cont = Math.max(0, Number(document.getElementById('cmp-cont').value)||0);
+            const cltDesc = inss(cltB) + Math.min(irrf(cltB-inss(cltB)), irrf(cltB-607.20));
+            const cltLiqM = Math.max(0, cltB - cltDesc);
+            const cltAnual = cltLiqM*13 + (cltB/3)*0.85 + cltB*0.08*12;
+            const meiOk = pjB*12 <= 81000;
+            const meiAnual = Math.max(0, (pjB - 86.05)*12);
+            const pjAnual = Math.max(0, (pjB*(1-aliq) - cont)*12);
+            document.getElementById('ca-result').innerHTML =
+              '<small>Comparativo de ganho anual estimado (com FGTS no CLT)</small>' +
+              '<div class="ca-result-grid">' +
+              '<div class="ca-metric"><small>CLT (12 + 13º + 1/3 + FGTS)</small><strong>'+fmt(cltAnual)+'</strong></div>' +
+              '<div class="ca-metric"><small>MEI '+(meiOk?'(dentro do limite)':'(ACIMA de R$ 81 mil/ano)')+'</small><strong>'+fmt(meiAnual)+'</strong></div>' +
+              '<div class="ca-metric"><small>PJ Simples ('+(aliq*100).toFixed(1)+'% + cont.)</small><strong>'+fmt(pjAnual)+'</strong></div>' +
+              '</div>';
+          }
+          document.getElementById('cmp-calc').addEventListener('click', run);
+          ['cmp-clt','cmp-pj','cmp-aliq','cmp-cont'].forEach(id=>document.getElementById(id).addEventListener('input', run));
+          run();
+        })();
+        </script>
+</body>
+</html>

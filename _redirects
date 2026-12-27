@@ -10,3 +10,20 @@
 /politica/index.html /conteudo/politica 301
 /atualidades/ /conteudo/atualidades 301
 /atualidades/index.html /conteudo/atualidades 301
+
+# Páginas finas/duplicadas consolidadas na ferramenta principal
+/servicos/consulta-mei-gratis /servicos/consulta-mei-cnpj 301
+/servicos/consulta-mei-gratis.html /servicos/consulta-mei-cnpj 301
+/servicos/como-saber-se-cnpj-ta-ativo /servicos/consulta-mei-cnpj 301
+/servicos/como-saber-se-cnpj-ta-ativo.html /servicos/consulta-mei-cnpj 301
+/servicos/validar-cpf-online /servicos/validador-cpf 301
+/servicos/validar-cpf-online.html /servicos/validador-cpf 301
+/servicos/como-descobrir-estado-do-cpf /servicos/validador-cpf 301
+/servicos/como-descobrir-estado-do-cpf.html /servicos/validador-cpf 301
+/servicos/calcular-demissao-sem-justa-causa /servicos/calculadora-rescisao-clt 301
+/servicos/calcular-demissao-sem-justa-causa.html /servicos/calculadora-rescisao-clt 301
+/servicos/consulta-placa-com-foto /servicos/consulta-veicular-fipe 301
+/servicos/consulta-placa-com-foto.html /servicos/consulta-veicular-fipe 301
+
+# Alias de guia
+/guias/declaracao-conteudo /guias/declaracao-de-conteudo-correios 301

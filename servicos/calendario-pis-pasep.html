@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2458e8">
+  <title>Calendário PIS/Pasep: regras e estimativa do abono salarial | Cidadão Agora</title>
+  <meta name="description" content="Simulador de valor proporcional do abono salarial PIS/Pasep, requisitos oficiais e links para Caixa e Banco do Brasil.">
+  <link rel="canonical" href="https://cidadaoagora.com.br/servicos/calendario-pis-pasep">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=5.5">
+  <style>
+  .ca-tool-card { background:#fff; border:1px solid #d9e1ec; border-radius:18px; padding:1.4rem; margin:1.25rem 0; box-shadow:0 4px 16px rgba(15,23,42,.05); }
+  .ca-form-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.9rem; margin-bottom:1rem; }
+  .ca-field label { display:block; font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.35rem; }
+  .ca-field input, .ca-field select { width:100%; padding:0.72rem 0.85rem; border:1px solid #cbd5e1; border-radius:10px; font-size:1rem; background:#fff; color:#0f172a; box-sizing:border-box; }
+  .ca-field input:focus, .ca-field select:focus { outline:2px solid #2563eb; border-color:#2563eb; }
+  .ca-result-box { background:linear-gradient(135deg,#eff6ff,#f8fafc); border:1px solid #bfdbfe; border-radius:14px; padding:1.2rem; margin-top:1rem; }
+  .ca-result-main { font-size:clamp(1.6rem,4vw,2.3rem); font-weight:900; color:#1d4ed8; margin:0.15rem 0 0.5rem; }
+  .ca-result-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px,1fr)); gap:0.65rem; margin-top:0.75rem; }
+  .ca-metric { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:0.65rem 0.8rem; }
+  .ca-metric small { display:block; font-size:0.76rem; color:#475569; }
+  .ca-metric strong { font-size:1rem; color:#0f172a; }
+  .ca-warn { background:#fffbeb; border-left:4px solid #d97706; border-radius:0 12px 12px 0; padding:0.85rem 1rem; font-size:0.9rem; color:#78350f; margin:1.1rem 0; }
+  .ca-faq details { border:1px solid #e2e8f0; border-radius:12px; padding:0.85rem 1rem; margin:0.6rem 0; background:#fff; }
+  .ca-faq summary { font-weight:700; cursor:pointer; color:#0f172a; }
+  .ca-faq p { margin:0.5rem 0 0; color:#334155; font-size:0.95rem; }
+  .ca-table { width:100%; border-collapse:collapse; margin:0.75rem 0; font-size:0.92rem; }
+  .ca-table th, .ca-table td { border:1px solid #e2e8f0; padding:0.6rem 0.7rem; text-align:left; }
+  .ca-table th { background:#f1f5f9; color:#0f172a; }
+  html[data-theme="dark"] .ca-tool-card, html[data-theme="dark"] .ca-metric, html[data-theme="dark"] .ca-faq details { background:#111827; border-color:#334155; color:#e2e8f0; }
+  html[data-theme="dark"] .ca-field label, html[data-theme="dark"] .ca-metric strong, html[data-theme="dark"] .ca-faq summary { color:#f1f5f9; }
+  html[data-theme="dark"] .ca-field input, html[data-theme="dark"] .ca-field select { background:#0f172a; border-color:#475569; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-result-box { background:#172033; border-color:#334155; }
+  html[data-theme="dark"] .ca-result-main { color:#93c5fd; }
+  html[data-theme="dark"] .ca-warn { background:#271c0a; color:#fde68a; border-left-color:#f59e0b; }
+  html[data-theme="dark"] .ca-table th { background:#1e293b; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-table td { border-color:#334155; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Onde confirmo se tenho direito e a data exata?", "acceptedAnswer": {"@type": "Answer", "text": "No aplicativo Carteira de Trabalho Digital ou no Portal Gov.br."}}, {"@type": "Question", "name": "Quem trabalhou menos de 12 meses recebe quanto?", "acceptedAnswer": {"@type": "Answer", "text": "Recebe proporcional: cada mês trabalhado (mínimo de 15 dias) equivale a 1/12 do salário mínimo."}}]}</script>
+  <script defer src="/js/lucide.min.js"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=5.5"></script>
+</head>
+<body>
+  <main class="v4-tools v4-width" style="max-width:920px; margin:0 auto; padding:1.5rem 1.25rem 3rem;">
+    <a href="/#ferramentas" class="v4-label">← Todas as ferramentas</a>
+    <p class="v4-label">Trabalhista · Abono Salarial</p>
+    <h1>Calendário PIS/Pasep e abono salarial</h1>
+    <p class="v4-tools-deck">Calcule o valor proporcional estimado do abono salarial pelos meses trabalhados no ano-base e confira o canal oficial.</p>
+
+    <section class="ca-tool-card" aria-label="Calculadora">
+      
+        <div class="ca-form-grid">
+          <div class="ca-field"><label for="pis-meses">Meses trabalhados no ano-base</label><input id="pis-meses" type="number" min="1" max="12" step="1" value="12"></div>
+          <div class="ca-field"><label for="pis-sm">Salário mínimo de referência (R$)</label><input id="pis-sm" type="number" min="0" step="0.01" value="1621"></div>
+        </div>
+        <button type="button" class="v4-btn" id="pis-calc">Estimar abono salarial</button>
+        
+      <div class="ca-result-box" id="ca-result" aria-live="polite">
+        <small>Abono salarial estimado</small><div class='ca-result-main'>—</div>
+      </div>
+    </section>
+
+    <div class="v4-ad" aria-label="Publicidade" style="margin:1.75rem 0;">
+  <span>PUBLICIDADE</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1173007636108448" data-ad-slot="2396617448" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+
+    <div class="ca-warn">
+      <strong>Estimativa educativa — não substitui órgão oficial:</strong> As datas de pagamento por mês de nascimento são definidas anualmente pelo Codefat/MTE. Não publicamos datas não confirmadas; consulte o app Carteira de Trabalho Digital.
+      O Cidadão Agora é um portal privado e independente (não é site do governo).
+    </div>
+
+    <section style="margin-top:1.75rem;">
+      <h2>Como funciona a regra usada</h2>
+      <p>O valor do abono salarial corresponde a 1/12 do salário mínimo vigente multiplicado pelos meses trabalhados no ano-base (frações de 15 dias ou mais contam como 1 mês). Em geral, o pagamento do PIS (iniciativa privada) é feito pela Caixa e o do Pasep (servidores públicos) pelo Banco do Brasil.</p>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2>Fonte oficial</h2>
+      <p><a href="https://www.gov.br/pt-br/servicos/receber-o-abono-salarial" target="_blank" rel="noopener noreferrer">Gov.br — Abono Salarial (MTE) ↗</a></p>
+    </section>
+
+    <section class="ca-faq" style="margin-top:1.75rem;">
+      <h2>Perguntas frequentes</h2>
+      <details><summary>Onde confirmo se tenho direito e a data exata?</summary><p>No aplicativo Carteira de Trabalho Digital ou no Portal Gov.br.</p></details>
+<details><summary>Quem trabalhou menos de 12 meses recebe quanto?</summary><p>Recebe proporcional: cada mês trabalhado (mínimo de 15 dias) equivale a 1/12 do salário mínimo.</p></details>
+    </section>
+
+    <section style="margin-top:2rem;">
+      <h2>Ferramentas vizinhas</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:0.75rem;">
+        <a class="v4-btn secondary" href="/servicos/calendario-feriados" style="justify-content:space-between;">Calendário de Feriados <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/agenda-cidada" style="justify-content:space-between;">Agenda de Contas e Prazos <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/salario-liquido-2027" style="justify-content:space-between;">Salário Líquido 2027 <span>→</span></a>
+      </div>
+    </section>
+  </main>
+  <script>
+        (function(){
+          const fmt = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+          function run(){
+            const m = Math.min(12, Math.max(1, Math.floor(Number(document.getElementById('pis-meses').value)||12)));
+            const sm = Math.max(0, Number(document.getElementById('pis-sm').value)||0);
+            const valor = (sm / 12) * m;
+            document.getElementById('ca-result').innerHTML =
+              '<small>Abono proporcional estimado ('+m+'/12 do salário mínimo)</small>' +
+              '<div class="ca-result-main">'+fmt(valor)+'</div>' +
+              '<div class="ca-result-grid">' +
+              '<div class="ca-metric"><small>PIS (privado)</small><strong><a href="https://www.caixa.gov.br/beneficios-trabalhador/abono-salarial/" target="_blank" rel="noopener noreferrer">Caixa ↗</a></strong></div>' +
+              '<div class="ca-metric"><small>Pasep (público)</small><strong><a href="https://www.bb.com.br/site/setor-publico/beneficios-sociais/pasep/" target="_blank" rel="noopener noreferrer">Banco do Brasil ↗</a></strong></div>' +
+              '</div>';
+          }
+          document.getElementById('pis-calc').addEventListener('click', run);
+          ['pis-meses','pis-sm'].forEach(id=>document.getElementById(id).addEventListener('input', run));
+          run();
+        })();
+        </script>
+</body>
+</html>

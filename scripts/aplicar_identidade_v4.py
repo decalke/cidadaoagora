@@ -28,6 +28,7 @@ def process(path):
 
 def editorial_feed():
     from scripts.editorial_images import image_for
+    from scripts.editorial_templates import format_date_ptbr
     entries=[]
     for rel in ['noticias/noticias.json','conteudo/politica.json','conteudo/atualidades.json']:
         p=ROOT/rel
@@ -40,7 +41,9 @@ def editorial_feed():
             if not item.get('editorial_v4'):
                 continue
             illustration=image_for(item)
-            entries.append({'title':item['titulo'],'summary':item.get('resumo',''),'category':item.get('categoria','Notícias'),'url':'/'+folder+'/'+item.get('pagina_local',item['slug']+'.html'),'image':illustration['src'],'imageAlt':illustration['alt'],'source':item.get('link_oficial',''),'date':item.get('coletado_em','')})
+            page_file=item.get('pagina_local',item['slug']+'.html')
+            url='/'+folder+'/'+re.sub(r'\.html$','',page_file)
+            entries.append({'title':item['titulo'],'summary':item.get('resumo',''),'category':item.get('categoria','Notícias'),'url':url,'image':illustration['src'],'imageAlt':illustration['alt'],'imageCaption':illustration['caption'],'isNeutralImage':bool(illustration.get('is_neutral')),'source':item.get('link_oficial',''),'date':item.get('coletado_em',''),'dateFormatted':format_date_ptbr(item.get('coletado_em',''))})
     (ROOT/'assets/v4/editorial.json').write_text(json.dumps({'items':entries},ensure_ascii=False),encoding='utf-8')
 
 if __name__=='__main__':

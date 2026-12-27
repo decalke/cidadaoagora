@@ -11,11 +11,37 @@
   <link rel="stylesheet" href="/assets/v4/v4.css?v=5.1">
   <link rel="stylesheet" href="/assets/v4/v4-tax-2027.css?v=5.1">
   <link rel="stylesheet" href="/assets/v5/v5.css?v=5.3">
-  <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=5.4">
+  <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=5.5">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Cidadão Agora",
+        "url": "https://cidadaoagora.com.br/",
+        "logo": "https://cidadaoagora.com.br/apple-touch-icon.png",
+        "description": "Portal independente de utilidade pública com calculadoras, geradores de documentos em PDF, consultas e guias práticos. Não é site do governo.",
+        "email": "redacao@cidadaoagora.com.br"
+      },
+      {
+        "@type": "WebSite",
+        "name": "Cidadão Agora",
+        "url": "https://cidadaoagora.com.br/",
+        "inLanguage": "pt-BR",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://cidadaoagora.com.br/?q={search_term_string}#ferramentas",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
   <script defer src="/js/lucide.min.js"></script>
-  <script defer src="/assets/v4/v4-shell.js?v=5.4"></script>
-  <script defer src="/assets/v4/v4-home.js?v=5.2"></script>
-  <script defer src="/assets/v5/v5-2027.js?v=5.1"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=5.5"></script>
+  <script defer src="/assets/v4/v4-home.js?v=5.5"></script>
+  <script defer src="/assets/v5/v5-2027.js?v=5.5"></script>
 </head>
 <body>
   <main class="v4-home v5-home">
@@ -38,7 +64,7 @@
       <!-- HERO v5 -->
       <section class="v4-hero">
         <div class="v4-hero-copy">
-          <p class="v4-label">Sua vida acontece aqui · v5.0</p>
+          <p class="v4-label">Portal independente · Não é site do governo</p>
           <h1>Resolva o dia.<br><span>Pronto para 2027.</span></h1>
           <p>Simule os novos impostos de 2027, gere documentos em PDF, consulte CNPJ e CPF e acompanhe o clima da sua cidade — tudo grátis e sem cadastro.</p>
           <div class="v4-search">
@@ -47,18 +73,22 @@
             <kbd class="v5-kbd" aria-hidden="true">/</kbd>
             <button id="v4-search-go" type="button" aria-label="Ver ferramentas encontradas">→</button>
           </div>
-          <div class="v4-chips">
-            <a href="/servicos/simulador-reforma-tributaria-2027">Simular CBS 2027</a>
-            <a href="/servicos/guia-cesta-basica-impostos-2027">Imposto zero 2027</a>
-            <a href="/servicos/consulta-mei-cnpj">Consultar CNPJ</a>
+          <div class="v4-chips" aria-label="Atalhos mais buscados">
+            <a href="/servicos/consulta-mei-cnpj">CNPJ</a>
+            <a href="/servicos/validador-cpf">CPF</a>
             <a href="/servicos/calculadora-rescisao-clt">Rescisão CLT</a>
+            <a href="/servicos/das-mei-faturamento">DAS / MEI</a>
+            <a href="/servicos/consulta-cep">CEP</a>
+            <a href="/clima/">Clima</a>
+            <a href="/servicos/simulador-reforma-tributaria-2027">Simulador CBS 2027</a>
+            <a href="/servicos/gerador-recibo-pagamento">Recibo</a>
           </div>
         </div>
         <figure class="v4-hero-image">
           <img src="/assets/v4/brasil-cotidiano.webp?v=5.2" alt="Foto realista do cotidiano brasileiro: pessoas caminhando em uma rua ensolarada com comércio local, café e árvores" width="1536" height="1024" fetchpriority="high">
           <div class="v4-floating-note">
             <span aria-hidden="true">✦</span>
-            <div><b>35 ferramentas gratuitas.</b>100% no seu navegador.</div>
+            <div><b>Ferramentas gratuitas.</b>100% no seu navegador.</div>
           </div>
           <figcaption>Foto ilustrativa gerada por IA.</figcaption>
         </figure>
@@ -220,8 +250,13 @@
           <button class="v4-filter" type="button" data-filter="organizar-dia" aria-pressed="false">Organização</button>
           <button class="v4-filter" type="button" data-filter="favorites" aria-pressed="false">★ Favoritos</button>
         </div>
-        <p id="v4-count" class="v4-service-count" role="status">Carregando ferramentas…</p>
-        <div id="v4-grid" class="v4-tool-grid"></div>
+        <p id="v4-count" class="v4-service-count" role="status">Catálogo de ferramentas gratuitas, sem cadastro.</p>
+        <div id="v4-grid" class="v4-tool-grid">
+          <article class="v4-tool-card"><h3><a href="/servicos/consulta-mei-cnpj">Consulta CNPJ e MEI</a></h3><p>Situação cadastral, abertura, CNAE e endereço fiscal.</p><a href="/servicos/consulta-mei-cnpj">Abrir ferramenta ↗</a></article>
+          <article class="v4-tool-card"><h3><a href="/servicos/validador-cpf">Validador de CPF</a></h3><p>Confira dígitos verificadores e região fiscal no navegador.</p><a href="/servicos/validador-cpf">Abrir ferramenta ↗</a></article>
+          <article class="v4-tool-card"><h3><a href="/servicos/calculadora-rescisao-clt">Calculadora de Rescisão CLT</a></h3><p>Estime verbas rescisórias, férias, 13º e multa do FGTS.</p><a href="/servicos/calculadora-rescisao-clt">Abrir ferramenta ↗</a></article>
+          <article class="v4-tool-card"><h3><a href="/servicos/simulador-reforma-tributaria-2027">Simulador Reforma Tributária 2027</a></h3><p>Estime o impacto da CBS, Cesta Básica zero e Cashback.</p><a href="/servicos/simulador-reforma-tributaria-2027">Abrir ferramenta ↗</a></article>
+        </div>
         <div id="v4-more-wrap" class="v4-more-wrap"></div>
         <noscript>
           <p>Ative o JavaScript para buscar no catálogo. Você também pode acessar diretamente <a href="/servicos/simulador-reforma-tributaria-2027">Simulador 2027</a>, <a href="/servicos/guia-cesta-basica-impostos-2027">O que tem imposto zero?</a> e <a href="/servicos/consumo-energia">consumo de energia</a>.</p>
@@ -241,7 +276,7 @@
           </div>
           <a href="/conteudo/noticias">Ver notícias ↗</a>
         </div>
-        <div class="v4-news-grid" id="v4-news" aria-live="polite">Carregando a edição…</div>
+        <div class="v4-news-grid" id="v4-news" aria-live="polite"><p>Acesse a <a href="/conteudo/noticias">editoria de notícias</a> ou <a href="/conteudo/politica">política</a> para consultar as sínteses com fonte identificada.</p></div>
       </section>
 
       <section class="v4-home-end">

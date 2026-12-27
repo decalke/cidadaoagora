@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2458e8">
+  <title>IPVA por Estado e Final de Placa (SC, SP, RJ e MG) | Cidadão Agora</title>
+  <meta name="description" content="Estimativa de IPVA para SC, SP, RJ e MG por valor venal e alíquota de referência, com atalhos oficiais das Secretarias da Fazenda.">
+  <link rel="canonical" href="https://cidadaoagora.com.br/servicos/ipva-estados-placa">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=5.5">
+  <style>
+  .ca-tool-card { background:#fff; border:1px solid #d9e1ec; border-radius:18px; padding:1.4rem; margin:1.25rem 0; box-shadow:0 4px 16px rgba(15,23,42,.05); }
+  .ca-form-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.9rem; margin-bottom:1rem; }
+  .ca-field label { display:block; font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.35rem; }
+  .ca-field input, .ca-field select { width:100%; padding:0.72rem 0.85rem; border:1px solid #cbd5e1; border-radius:10px; font-size:1rem; background:#fff; color:#0f172a; box-sizing:border-box; }
+  .ca-field input:focus, .ca-field select:focus { outline:2px solid #2563eb; border-color:#2563eb; }
+  .ca-result-box { background:linear-gradient(135deg,#eff6ff,#f8fafc); border:1px solid #bfdbfe; border-radius:14px; padding:1.2rem; margin-top:1rem; }
+  .ca-result-main { font-size:clamp(1.6rem,4vw,2.3rem); font-weight:900; color:#1d4ed8; margin:0.15rem 0 0.5rem; }
+  .ca-result-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px,1fr)); gap:0.65rem; margin-top:0.75rem; }
+  .ca-metric { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:0.65rem 0.8rem; }
+  .ca-metric small { display:block; font-size:0.76rem; color:#475569; }
+  .ca-metric strong { font-size:1rem; color:#0f172a; }
+  .ca-warn { background:#fffbeb; border-left:4px solid #d97706; border-radius:0 12px 12px 0; padding:0.85rem 1rem; font-size:0.9rem; color:#78350f; margin:1.1rem 0; }
+  .ca-faq details { border:1px solid #e2e8f0; border-radius:12px; padding:0.85rem 1rem; margin:0.6rem 0; background:#fff; }
+  .ca-faq summary { font-weight:700; cursor:pointer; color:#0f172a; }
+  .ca-faq p { margin:0.5rem 0 0; color:#334155; font-size:0.95rem; }
+  .ca-table { width:100%; border-collapse:collapse; margin:0.75rem 0; font-size:0.92rem; }
+  .ca-table th, .ca-table td { border:1px solid #e2e8f0; padding:0.6rem 0.7rem; text-align:left; }
+  .ca-table th { background:#f1f5f9; color:#0f172a; }
+  html[data-theme="dark"] .ca-tool-card, html[data-theme="dark"] .ca-metric, html[data-theme="dark"] .ca-faq details { background:#111827; border-color:#334155; color:#e2e8f0; }
+  html[data-theme="dark"] .ca-field label, html[data-theme="dark"] .ca-metric strong, html[data-theme="dark"] .ca-faq summary { color:#f1f5f9; }
+  html[data-theme="dark"] .ca-field input, html[data-theme="dark"] .ca-field select { background:#0f172a; border-color:#475569; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-result-box { background:#172033; border-color:#334155; }
+  html[data-theme="dark"] .ca-result-main { color:#93c5fd; }
+  html[data-theme="dark"] .ca-warn { background:#271c0a; color:#fde68a; border-left-color:#f59e0b; }
+  html[data-theme="dark"] .ca-table th { background:#1e293b; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-table td { border-color:#334155; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "As datas de vencimento de 2027 já estão confirmadas aqui?", "acceptedAnswer": {"@type": "Answer", "text": "Não exibimos datas inventadas. Use o link oficial da Secretaria da Fazenda do seu estado na tabela acima para conferir o calendário exato do final da sua placa."}}, {"@type": "Question", "name": "O IPVA pode ter isenção?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Cada estado define regras próprias de isenção por ano de fabricação, PcD, táxi ou tipo de combustível."}}]}</script>
+  <script defer src="/js/lucide.min.js"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=5.5"></script>
+</head>
+<body>
+  <main class="v4-tools v4-width" style="max-width:920px; margin:0 auto; padding:1.5rem 1.25rem 3rem;">
+    <a href="/#ferramentas" class="v4-label">← Todas as ferramentas</a>
+    <p class="v4-label">Veículos · SC, SP, RJ e MG</p>
+    <h1>IPVA por estado e final de placa</h1>
+    <p class="v4-tools-deck">Calcule uma estimativa de IPVA pela alíquota de referência do estado e acesse o link oficial da Secretaria da Fazenda.</p>
+
+    <section class="ca-tool-card" aria-label="Calculadora">
+      
+        <div class="ca-form-grid">
+          <div class="ca-field"><label for="ipva-uf">Estado (UF)</label><select id="ipva-uf"><option value="SC">Santa Catarina (SC) — ref. 2%</option><option value="SP">São Paulo (SP) — ref. 4%</option><option value="RJ">Rio de Janeiro (RJ) — ref. 4%</option><option value="MG">Minas Gerais (MG) — ref. 4%</option></select></div>
+          <div class="ca-field"><label for="ipva-tipo">Tipo de veículo</label><select id="ipva-tipo"><option value="carro">Automóvel de passeio</option><option value="moto">Motocicleta</option></select></div>
+          <div class="ca-field"><label for="ipva-val">Valor venal / FIPE (R$)</label><input id="ipva-val" type="number" min="0" step="100" value="65000"></div>
+          <div class="ca-field"><label for="ipva-placa">Final da placa (0 a 9)</label><select id="ipva-placa"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></div>
+        </div>
+        <button type="button" class="v4-btn" id="ipva-calc">Estimar IPVA</button>
+        
+      <div class="ca-result-box" id="ca-result" aria-live="polite">
+        <small>Estimativa de IPVA</small><div class='ca-result-main'>—</div>
+      </div>
+    </section>
+
+    <div class="v4-ad" aria-label="Publicidade" style="margin:1.75rem 0;">
+  <span>PUBLICIDADE</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1173007636108448" data-ad-slot="2396617448" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+
+    <div class="ca-warn">
+      <strong>Estimativa educativa — não substitui órgão oficial:</strong> As datas exatas de vencimento e descontos de cota única mudam todo ano em cada estado. Confira sempre o calendário oficial na Secretaria da Fazenda do seu estado antes de pagar.
+      O Cidadão Agora é um portal privado e independente (não é site do governo).
+    </div>
+
+    <section style="margin-top:1.75rem;">
+      <h2>Como funciona a regra usada</h2>
+      <p>Alíquotas de referência mais comuns para automóveis de passeio e motocicletas (sujeitas a isenções por idade do veículo, GNV, híbridos/elétricos ou PcD em cada estado):</p>
+        <table class="ca-table"><thead><tr><th>Estado</th><th>Carro (ref.)</th><th>Moto (ref.)</th><th>Consulta oficial</th></tr></thead><tbody>
+        <tr><td>SC</td><td>2%</td><td>1%</td><td><a href="https://www.sef.sc.gov.br/servicos/ipva" target="_blank" rel="noopener noreferrer">SEF/SC ↗</a></td></tr>
+        <tr><td>SP</td><td>4%</td><td>2%</td><td><a href="https://portal.fazenda.sp.gov.br/servicos/ipva" target="_blank" rel="noopener noreferrer">Sefaz/SP ↗</a></td></tr>
+        <tr><td>RJ</td><td>4%</td><td>2%</td><td><a href="https://www.fazenda.rj.gov.br/ipva" target="_blank" rel="noopener noreferrer">Sefaz/RJ ↗</a></td></tr>
+        <tr><td>MG</td><td>4%</td><td>2%</td><td><a href="https://www.fazenda.mg.gov.br/empresas/impostos/ipva/" target="_blank" rel="noopener noreferrer">SEF/MG ↗</a></td></tr>
+        </tbody></table>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2>Fonte oficial</h2>
+      <p><a href="https://portalservicos.senatran.serpro.gov.br/" target="_blank" rel="noopener noreferrer">Portal Senatran / Gov.br (links estaduais abaixo) ↗</a></p>
+    </section>
+
+    <section class="ca-faq" style="margin-top:1.75rem;">
+      <h2>Perguntas frequentes</h2>
+      <details><summary>As datas de vencimento de 2027 já estão confirmadas aqui?</summary><p>Não exibimos datas inventadas. Use o link oficial da Secretaria da Fazenda do seu estado na tabela acima para conferir o calendário exato do final da sua placa.</p></details>
+<details><summary>O IPVA pode ter isenção?</summary><p>Sim. Cada estado define regras próprias de isenção por ano de fabricação, PcD, táxi ou tipo de combustível.</p></details>
+    </section>
+
+    <section style="margin-top:2rem;">
+      <h2>Ferramentas vizinhas</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:0.75rem;">
+        <a class="v4-btn secondary" href="/servicos/consulta-veicular-fipe" style="justify-content:space-between;">Consulta Veicular &amp; Tabela FIPE <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/como-saber-estado-pela-placa" style="justify-content:space-between;">Como Saber o Estado pela Placa <span>→</span></a>
+<a class="v4-btn secondary" href="/guias/compra-de-veiculo-usado" style="justify-content:space-between;">Guia: Compra de Veículo Usado <span>→</span></a>
+      </div>
+    </section>
+  </main>
+  <script>
+        (function(){
+          const fmt = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+          const DATA = {
+            SC: { carro: 0.02, moto: 0.01, url: 'https://www.sef.sc.gov.br/servicos/ipva', nome: 'SEF/SC' },
+            SP: { carro: 0.04, moto: 0.02, url: 'https://portal.fazenda.sp.gov.br/servicos/ipva', nome: 'Sefaz/SP' },
+            RJ: { carro: 0.04, moto: 0.02, url: 'https://www.fazenda.rj.gov.br/ipva', nome: 'Sefaz/RJ' },
+            MG: { carro: 0.04, moto: 0.02, url: 'https://www.fazenda.mg.gov.br/empresas/impostos/ipva/', nome: 'SEF/MG' },
+          };
+          function run(){
+            const uf = document.getElementById('ipva-uf').value;
+            const tipo = document.getElementById('ipva-tipo').value;
+            const val = Math.max(0, Number(document.getElementById('ipva-val').value)||0);
+            const placa = document.getElementById('ipva-placa').value;
+            const info = DATA[uf];
+            const aliq = info[tipo];
+            const total = val * aliq;
+            document.getElementById('ca-result').innerHTML =
+              '<small>IPVA estimado em '+uf+' (final '+placa+')</small>' +
+              '<div class="ca-result-main">'+fmt(total)+'</div>' +
+              '<div class="ca-result-grid">' +
+              '<div class="ca-metric"><small>Alíquota de referência</small><strong>'+(aliq*100).toFixed(1)+'%</strong></div>' +
+              '<div class="ca-metric"><small>Consulta oficial de vencimentos</small><strong><a href="'+info.url+'" target="_blank" rel="noopener noreferrer">'+info.nome+' ↗</a></strong></div>' +
+              '</div>';
+          }
+          document.getElementById('ipva-calc').addEventListener('click', run);
+          ['ipva-uf','ipva-tipo','ipva-val','ipva-placa'].forEach(id=>document.getElementById(id).addEventListener('input', run));
+          run();
+        })();
+        </script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2458e8">
+  <title>Calculadora de FGTS: depósito mensal e multa estimada | Cidadão Agora</title>
+  <meta name="description" content="Calcule o depósito mensal do FGTS, projeção por meses trabalhados e multa rescisória de 40% ou 20% direto no navegador.">
+  <link rel="canonical" href="https://cidadaoagora.com.br/servicos/calculadora-fgts">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=5.5">
+  <style>
+  .ca-tool-card { background:#fff; border:1px solid #d9e1ec; border-radius:18px; padding:1.4rem; margin:1.25rem 0; box-shadow:0 4px 16px rgba(15,23,42,.05); }
+  .ca-form-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.9rem; margin-bottom:1rem; }
+  .ca-field label { display:block; font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.35rem; }
+  .ca-field input, .ca-field select { width:100%; padding:0.72rem 0.85rem; border:1px solid #cbd5e1; border-radius:10px; font-size:1rem; background:#fff; color:#0f172a; box-sizing:border-box; }
+  .ca-field input:focus, .ca-field select:focus { outline:2px solid #2563eb; border-color:#2563eb; }
+  .ca-result-box { background:linear-gradient(135deg,#eff6ff,#f8fafc); border:1px solid #bfdbfe; border-radius:14px; padding:1.2rem; margin-top:1rem; }
+  .ca-result-main { font-size:clamp(1.6rem,4vw,2.3rem); font-weight:900; color:#1d4ed8; margin:0.15rem 0 0.5rem; }
+  .ca-result-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px,1fr)); gap:0.65rem; margin-top:0.75rem; }
+  .ca-metric { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:0.65rem 0.8rem; }
+  .ca-metric small { display:block; font-size:0.76rem; color:#475569; }
+  .ca-metric strong { font-size:1rem; color:#0f172a; }
+  .ca-warn { background:#fffbeb; border-left:4px solid #d97706; border-radius:0 12px 12px 0; padding:0.85rem 1rem; font-size:0.9rem; color:#78350f; margin:1.1rem 0; }
+  .ca-faq details { border:1px solid #e2e8f0; border-radius:12px; padding:0.85rem 1rem; margin:0.6rem 0; background:#fff; }
+  .ca-faq summary { font-weight:700; cursor:pointer; color:#0f172a; }
+  .ca-faq p { margin:0.5rem 0 0; color:#334155; font-size:0.95rem; }
+  .ca-table { width:100%; border-collapse:collapse; margin:0.75rem 0; font-size:0.92rem; }
+  .ca-table th, .ca-table td { border:1px solid #e2e8f0; padding:0.6rem 0.7rem; text-align:left; }
+  .ca-table th { background:#f1f5f9; color:#0f172a; }
+  html[data-theme="dark"] .ca-tool-card, html[data-theme="dark"] .ca-metric, html[data-theme="dark"] .ca-faq details { background:#111827; border-color:#334155; color:#e2e8f0; }
+  html[data-theme="dark"] .ca-field label, html[data-theme="dark"] .ca-metric strong, html[data-theme="dark"] .ca-faq summary { color:#f1f5f9; }
+  html[data-theme="dark"] .ca-field input, html[data-theme="dark"] .ca-field select { background:#0f172a; border-color:#475569; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-result-box { background:#172033; border-color:#334155; }
+  html[data-theme="dark"] .ca-result-main { color:#93c5fd; }
+  html[data-theme="dark"] .ca-warn { background:#271c0a; color:#fde68a; border-left-color:#f59e0b; }
+  html[data-theme="dark"] .ca-table th { background:#1e293b; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-table td { border-color:#334155; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Onde consultar meu saldo real do FGTS?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo aplicativo oficial FGTS da Caixa Econômica Federal ou em fgts.gov.br."}}, {"@type": "Question", "name": "O valor estimado já inclui juros e lucros?", "acceptedAnswer": {"@type": "Answer", "text": "Não. É uma conta linear (8% × meses) sem correção pela TR, juros ou distribuição de lucros."}}]}</script>
+  <script defer src="/js/lucide.min.js"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=5.5"></script>
+</head>
+<body>
+  <main class="v4-tools v4-width" style="max-width:920px; margin:0 auto; padding:1.5rem 1.25rem 3rem;">
+    <a href="/#ferramentas" class="v4-label">← Todas as ferramentas</a>
+    <p class="v4-label">Trabalhista · FGTS</p>
+    <h1>FGTS: saque e multa estimada</h1>
+    <p class="v4-tools-deck">Estime o depósito mensal de 8% do FGTS, o saldo acumulado e a multa rescisória de 40% (ou 20% em acordo).</p>
+
+    <section class="ca-tool-card" aria-label="Calculadora">
+      
+        <div class="ca-form-grid">
+          <div class="ca-field"><label for="fg-sal">Salário bruto mensal (R$)</label><input id="fg-sal" type="number" min="0" step="0.01" value="3000"></div>
+          <div class="ca-field"><label for="fg-meses">Meses trabalhados</label><input id="fg-meses" type="number" min="0" step="1" value="24"></div>
+          <div class="ca-field"><label for="fg-saldo">Saldo atual já depositado (opcional, R$)</label><input id="fg-saldo" type="number" min="0" step="0.01" value="0"></div>
+          <div class="ca-field"><label for="fg-multa">Tipo de desligamento</label><select id="fg-multa"><option value="0.4">Sem justa causa (multa 40%)</option><option value="0.2">Acordo trabalhista (multa 20%)</option><option value="0">Pedido de demissão (sem multa)</option></select></div>
+        </div>
+        <button type="button" class="v4-btn" id="fg-calc">Calcular FGTS</button>
+        
+      <div class="ca-result-box" id="ca-result" aria-live="polite">
+        <small>Total estimado (saldo + multa)</small><div class='ca-result-main'>—</div>
+      </div>
+    </section>
+
+    <div class="v4-ad" aria-label="Publicidade" style="margin:1.75rem 0;">
+  <span>PUBLICIDADE</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1173007636108448" data-ad-slot="2396617448" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+
+    <div class="ca-warn">
+      <strong>Estimativa educativa — não substitui órgão oficial:</strong> Esta projeção não inclui rendimentos mensais (TR + 3% ao ano + distribuição de lucro do FGTS). O saldo exato só pode ser consultado no app oficial FGTS da Caixa.
+      O Cidadão Agora é um portal privado e independente (não é site do governo).
+    </div>
+
+    <section style="margin-top:1.75rem;">
+      <h2>Como funciona a regra usada</h2>
+      <p>O empregador deposita 8% do salário bruto todo mês (2% para jovem aprendiz). Em caso de demissão sem justa causa, paga multa de 40% sobre todo o saldo depositado durante o contrato (ou 20% em caso de acordo formal entre empregado e empresa).</p>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2>Fonte oficial</h2>
+      <p><a href="https://www.fgts.gov.br/" target="_blank" rel="noopener noreferrer">Caixa Econômica Federal — FGTS ↗</a></p>
+    </section>
+
+    <section class="ca-faq" style="margin-top:1.75rem;">
+      <h2>Perguntas frequentes</h2>
+      <details><summary>Onde consultar meu saldo real do FGTS?</summary><p>Pelo aplicativo oficial FGTS da Caixa Econômica Federal ou em fgts.gov.br.</p></details>
+<details><summary>O valor estimado já inclui juros e lucros?</summary><p>Não. É uma conta linear (8% × meses) sem correção pela TR, juros ou distribuição de lucros.</p></details>
+    </section>
+
+    <section style="margin-top:2rem;">
+      <h2>Ferramentas vizinhas</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:0.75rem;">
+        <a class="v4-btn secondary" href="/servicos/calculadora-rescisao-clt" style="justify-content:space-between;">Calculadora de Rescisão CLT <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/calculadora-seguro-desemprego" style="justify-content:space-between;">Seguro-Desemprego <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/salario-liquido-2027" style="justify-content:space-between;">Salário Líquido 2027 <span>→</span></a>
+      </div>
+    </section>
+  </main>
+  <script>
+        (function(){
+          const fmt = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+          function run(){
+            const sal = Math.max(0, Number(document.getElementById('fg-sal').value)||0);
+            const meses = Math.max(0, Math.floor(Number(document.getElementById('fg-meses').value)||0));
+            const saldoIn = Math.max(0, Number(document.getElementById('fg-saldo').value)||0);
+            const taxaMulta = Number(document.getElementById('fg-multa').value)||0;
+            const depMensal = sal * 0.08;
+            const baseSaldo = saldoIn > 0 ? saldoIn : depMensal * meses;
+            const multa = baseSaldo * taxaMulta;
+            const saque = taxaMulta === 0.2 ? baseSaldo * 0.8 + multa : (taxaMulta === 0.4 ? baseSaldo + multa : 0);
+            document.getElementById('ca-result').innerHTML =
+              '<small>'+(taxaMulta>0?'Saque estimado (saldo + multa)':'Saldo acumulado estimado (pedido de demissão não libera saque)')+'</small>' +
+              '<div class="ca-result-main">'+fmt(taxaMulta>0?saque:baseSaldo)+'</div>' +
+              '<div class="ca-result-grid">' +
+              '<div class="ca-metric"><small>Depósito mensal (8%)</small><strong>'+fmt(depMensal)+'</strong></div>' +
+              '<div class="ca-metric"><small>Saldo base</small><strong>'+fmt(baseSaldo)+'</strong></div>' +
+              '<div class="ca-metric"><small>Multa rescisória</small><strong>'+fmt(multa)+'</strong></div>' +
+              '</div>';
+          }
+          document.getElementById('fg-calc').addEventListener('click', run);
+          ['fg-sal','fg-meses','fg-saldo','fg-multa'].forEach(id=>document.getElementById(id).addEventListener('input', run));
+          run();
+        })();
+        </script>
+</body>
+</html>

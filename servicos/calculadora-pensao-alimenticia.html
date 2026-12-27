@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2458e8">
+  <title>Calculadora de Pensão Alimentícia Estimada | Cidadão Agora</title>
+  <meta name="description" content="Simulador educativo de pensão alimentícia por percentual da renda ou salário mínimo. Aviso explícito: não substitui decisão judicial.">
+  <link rel="canonical" href="https://cidadaoagora.com.br/servicos/calculadora-pensao-alimenticia">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=5.5">
+  <style>
+  .ca-tool-card { background:#fff; border:1px solid #d9e1ec; border-radius:18px; padding:1.4rem; margin:1.25rem 0; box-shadow:0 4px 16px rgba(15,23,42,.05); }
+  .ca-form-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.9rem; margin-bottom:1rem; }
+  .ca-field label { display:block; font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.35rem; }
+  .ca-field input, .ca-field select { width:100%; padding:0.72rem 0.85rem; border:1px solid #cbd5e1; border-radius:10px; font-size:1rem; background:#fff; color:#0f172a; box-sizing:border-box; }
+  .ca-field input:focus, .ca-field select:focus { outline:2px solid #2563eb; border-color:#2563eb; }
+  .ca-result-box { background:linear-gradient(135deg,#eff6ff,#f8fafc); border:1px solid #bfdbfe; border-radius:14px; padding:1.2rem; margin-top:1rem; }
+  .ca-result-main { font-size:clamp(1.6rem,4vw,2.3rem); font-weight:900; color:#1d4ed8; margin:0.15rem 0 0.5rem; }
+  .ca-result-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px,1fr)); gap:0.65rem; margin-top:0.75rem; }
+  .ca-metric { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:0.65rem 0.8rem; }
+  .ca-metric small { display:block; font-size:0.76rem; color:#475569; }
+  .ca-metric strong { font-size:1rem; color:#0f172a; }
+  .ca-warn { background:#fffbeb; border-left:4px solid #d97706; border-radius:0 12px 12px 0; padding:0.85rem 1rem; font-size:0.9rem; color:#78350f; margin:1.1rem 0; }
+  .ca-faq details { border:1px solid #e2e8f0; border-radius:12px; padding:0.85rem 1rem; margin:0.6rem 0; background:#fff; }
+  .ca-faq summary { font-weight:700; cursor:pointer; color:#0f172a; }
+  .ca-faq p { margin:0.5rem 0 0; color:#334155; font-size:0.95rem; }
+  .ca-table { width:100%; border-collapse:collapse; margin:0.75rem 0; font-size:0.92rem; }
+  .ca-table th, .ca-table td { border:1px solid #e2e8f0; padding:0.6rem 0.7rem; text-align:left; }
+  .ca-table th { background:#f1f5f9; color:#0f172a; }
+  html[data-theme="dark"] .ca-tool-card, html[data-theme="dark"] .ca-metric, html[data-theme="dark"] .ca-faq details { background:#111827; border-color:#334155; color:#e2e8f0; }
+  html[data-theme="dark"] .ca-field label, html[data-theme="dark"] .ca-metric strong, html[data-theme="dark"] .ca-faq summary { color:#f1f5f9; }
+  html[data-theme="dark"] .ca-field input, html[data-theme="dark"] .ca-field select { background:#0f172a; border-color:#475569; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-result-box { background:#172033; border-color:#334155; }
+  html[data-theme="dark"] .ca-result-main { color:#93c5fd; }
+  html[data-theme="dark"] .ca-warn { background:#271c0a; color:#fde68a; border-left-color:#f59e0b; }
+  html[data-theme="dark"] .ca-table th { background:#1e293b; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-table td { border-color:#334155; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A lei fixa 30% de pensão alimentícia?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O Código Civil determina que os alimentos sejam fixados conforme a necessidade de quem recebe e a possibilidade de quem paga."}}, {"@type": "Question", "name": "Este cálculo tem valor judicial?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Serve apenas como simulação educativa para organizar contas."}}]}</script>
+  <script defer src="/js/lucide.min.js"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=5.5"></script>
+</head>
+<body>
+  <main class="v4-tools v4-width" style="max-width:920px; margin:0 auto; padding:1.5rem 1.25rem 3rem;">
+    <a href="/#ferramentas" class="v4-label">← Todas as ferramentas</a>
+    <p class="v4-label">Família · Estimativa Educativa</p>
+    <h1>Pensão alimentícia estimada</h1>
+    <p class="v4-tools-deck">Simule um valor de referência por percentual da renda líquida ou salário mínimo. Não é decisão judicial.</p>
+
+    <section class="ca-tool-card" aria-label="Calculadora">
+      
+        <div class="ca-form-grid">
+          <div class="ca-field"><label for="pa-base">Base de cálculo (renda líquida ou salário mínimo, R$)</label><input id="pa-base" type="number" min="0" step="0.01" value="3200"></div>
+          <div class="ca-field"><label for="pa-pct">Percentual simulado (%)</label><input id="pa-pct" type="number" min="1" max="50" step="1" value="20"></div>
+          <div class="ca-field"><label for="pa-filhos">Número de filhos (para rateio ilustrativo)</label><input id="pa-filhos" type="number" min="1" max="10" step="1" value="1"></div>
+        </div>
+        <button type="button" class="v4-btn" id="pa-calc">Simular valor</button>
+        
+      <div class="ca-result-box" id="ca-result" aria-live="polite">
+        <small>Simulação educativa de pensão</small><div class='ca-result-main'>—</div>
+      </div>
+    </section>
+
+    <div class="v4-ad" aria-label="Publicidade" style="margin:1.75rem 0;">
+  <span>PUBLICIDADE</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1173007636108448" data-ad-slot="2396617448" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+
+    <div class="ca-warn">
+      <strong>Estimativa educativa — não substitui órgão oficial:</strong> ATENÇÃO: Esta ferramenta NÃO é decisão judicial nem tabela obrigatória. No Brasil não existe percentual fixo em lei para pensão alimentícia — o juiz avalia o trinômio necessidade de quem recebe, possibilidade de quem paga e proporcionalidade.
+      O Cidadão Agora é um portal privado e independente (não é site do governo).
+    </div>
+
+    <section style="margin-top:1.75rem;">
+      <h2>Como funciona a regra usada</h2>
+      <p>O percentual de 20% a 30% é apenas uma referência comum em acordos, mas <strong>não está previsto em lei</strong>. Cada família tem despesas diferentes (escola, saúde, moradia, alimentação). Procure a Defensoria Pública ou um advogado de família para formalizar acordo ou ação.</p>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2>Fonte oficial</h2>
+      <p><a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm" target="_blank" rel="noopener noreferrer">Código Civil (arts. 1.694 a 1.710) — Planalto ↗</a></p>
+    </section>
+
+    <section class="ca-faq" style="margin-top:1.75rem;">
+      <h2>Perguntas frequentes</h2>
+      <details><summary>A lei fixa 30% de pensão alimentícia?</summary><p>Não. O Código Civil determina que os alimentos sejam fixados conforme a necessidade de quem recebe e a possibilidade de quem paga.</p></details>
+<details><summary>Este cálculo tem valor judicial?</summary><p>Não. Serve apenas como simulação educativa para organizar contas.</p></details>
+    </section>
+
+    <section style="margin-top:2rem;">
+      <h2>Ferramentas vizinhas</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:0.75rem;">
+        <a class="v4-btn secondary" href="/servicos/salario-liquido-2027" style="justify-content:space-between;">Salário Líquido 2027 <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/planejador-financeiro" style="justify-content:space-between;">Planejador Financeiro do Mês <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/gerador-declaracao-hipossuficiencia" style="justify-content:space-between;">Declaração de Hipossuficiência <span>→</span></a>
+      </div>
+    </section>
+  </main>
+  <script>
+        (function(){
+          const fmt = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+          function run(){
+            const base = Math.max(0, Number(document.getElementById('pa-base').value)||0);
+            const pct = Math.min(50, Math.max(1, Number(document.getElementById('pa-pct').value)||0));
+            const filhos = Math.max(1, Math.floor(Number(document.getElementById('pa-filhos').value)||1));
+            const total = base * (pct/100);
+            document.getElementById('ca-result').innerHTML =
+              '<small>Estimativa mensal educativa ('+pct+'% da base informada)</small>' +
+              '<div class="ca-result-main">'+fmt(total)+'</div>' +
+              '<div class="ca-result-grid">' +
+              '<div class="ca-metric"><small>Valor por filho (rateio simples)</small><strong>'+fmt(total/filhos)+'</strong></div>' +
+              '<div class="ca-metric"><small>Renda restante após simulação</small><strong>'+fmt(Math.max(0, base-total))+'</strong></div>' +
+              '</div>';
+          }
+          document.getElementById('pa-calc').addEventListener('click', run);
+          ['pa-base','pa-pct','pa-filhos'].forEach(id=>document.getElementById(id).addEventListener('input', run));
+          run();
+        })();
+        </script>
+</body>
+</html>

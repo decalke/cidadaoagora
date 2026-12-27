@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2458e8">
+  <title>Calculadora de Salário Líquido 2027 (INSS e IRRF) | Cidadão Agora</title>
+  <meta name="description" content="Calcule seu salário líquido estimado para 2027 com descontos de INSS e IRRF. Mostra a regra usada, limites da estimativa e fontes oficiais.">
+  <link rel="canonical" href="https://cidadaoagora.com.br/servicos/salario-liquido-2027">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/v4/v4.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5.css?v=5.5">
+  <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=5.5">
+  <style>
+  .ca-tool-card { background:#fff; border:1px solid #d9e1ec; border-radius:18px; padding:1.4rem; margin:1.25rem 0; box-shadow:0 4px 16px rgba(15,23,42,.05); }
+  .ca-form-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.9rem; margin-bottom:1rem; }
+  .ca-field label { display:block; font-size:0.86rem; font-weight:700; color:#1e293b; margin-bottom:0.35rem; }
+  .ca-field input, .ca-field select { width:100%; padding:0.72rem 0.85rem; border:1px solid #cbd5e1; border-radius:10px; font-size:1rem; background:#fff; color:#0f172a; box-sizing:border-box; }
+  .ca-field input:focus, .ca-field select:focus { outline:2px solid #2563eb; border-color:#2563eb; }
+  .ca-result-box { background:linear-gradient(135deg,#eff6ff,#f8fafc); border:1px solid #bfdbfe; border-radius:14px; padding:1.2rem; margin-top:1rem; }
+  .ca-result-main { font-size:clamp(1.6rem,4vw,2.3rem); font-weight:900; color:#1d4ed8; margin:0.15rem 0 0.5rem; }
+  .ca-result-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px,1fr)); gap:0.65rem; margin-top:0.75rem; }
+  .ca-metric { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:0.65rem 0.8rem; }
+  .ca-metric small { display:block; font-size:0.76rem; color:#475569; }
+  .ca-metric strong { font-size:1rem; color:#0f172a; }
+  .ca-warn { background:#fffbeb; border-left:4px solid #d97706; border-radius:0 12px 12px 0; padding:0.85rem 1rem; font-size:0.9rem; color:#78350f; margin:1.1rem 0; }
+  .ca-faq details { border:1px solid #e2e8f0; border-radius:12px; padding:0.85rem 1rem; margin:0.6rem 0; background:#fff; }
+  .ca-faq summary { font-weight:700; cursor:pointer; color:#0f172a; }
+  .ca-faq p { margin:0.5rem 0 0; color:#334155; font-size:0.95rem; }
+  .ca-table { width:100%; border-collapse:collapse; margin:0.75rem 0; font-size:0.92rem; }
+  .ca-table th, .ca-table td { border:1px solid #e2e8f0; padding:0.6rem 0.7rem; text-align:left; }
+  .ca-table th { background:#f1f5f9; color:#0f172a; }
+  html[data-theme="dark"] .ca-tool-card, html[data-theme="dark"] .ca-metric, html[data-theme="dark"] .ca-faq details { background:#111827; border-color:#334155; color:#e2e8f0; }
+  html[data-theme="dark"] .ca-field label, html[data-theme="dark"] .ca-metric strong, html[data-theme="dark"] .ca-faq summary { color:#f1f5f9; }
+  html[data-theme="dark"] .ca-field input, html[data-theme="dark"] .ca-field select { background:#0f172a; border-color:#475569; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-result-box { background:#172033; border-color:#334155; }
+  html[data-theme="dark"] .ca-result-main { color:#93c5fd; }
+  html[data-theme="dark"] .ca-warn { background:#271c0a; color:#fde68a; border-left-color:#f59e0b; }
+  html[data-theme="dark"] .ca-table th { background:#1e293b; color:#f1f5f9; }
+  html[data-theme="dark"] .ca-table td { border-color:#334155; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "As tabelas de 2027 já estão fechadas?", "acceptedAnswer": {"@type": "Answer", "text": "Não totalmente. O cálculo usa as faixas progressivas de referência vigentes como estimativa educativa. Sempre confira o contracheque e as tabelas publicadas pela Receita Federal e pelo INSS para 2027."}}, {"@type": "Question", "name": "Preciso informar CPF para calcular?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A conta roda 100% no seu navegador sem cadastro nem envio de dados."}}, {"@type": "Question", "name": "Desconto de vale-transporte entra automaticamente?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Você pode somar vale-transporte, pensão ou plano de saúde no campo 'Outros descontos'."}}]}</script>
+  <script defer src="/js/lucide.min.js"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=5.5"></script>
+</head>
+<body>
+  <main class="v4-tools v4-width" style="max-width:920px; margin:0 auto; padding:1.5rem 1.25rem 3rem;">
+    <a href="/#ferramentas" class="v4-label">← Todas as ferramentas</a>
+    <p class="v4-label">Trabalhista · Estimativa 2027</p>
+    <h1>Calculadora de Salário Líquido 2027</h1>
+    <p class="v4-tools-deck">Estime seu salário líquido descontando INSS e IRRF diretamente no navegador, sem cadastro e sem informar CPF.</p>
+
+    <section class="ca-tool-card" aria-label="Calculadora">
+      
+        <div class="ca-form-grid">
+          <div class="ca-field"><label for="sl-bruto">Salário bruto mensal (R$)</label><input id="sl-bruto" type="number" min="0" step="0.01" value="3500"></div>
+          <div class="ca-field"><label for="sl-dep">Dependentes para IRRF</label><input id="sl-dep" type="number" min="0" step="1" value="0"></div>
+          <div class="ca-field"><label for="sl-outros">Outros descontos (VT, plano etc.) (R$)</label><input id="sl-outros" type="number" min="0" step="0.01" value="0"></div>
+        </div>
+        <button type="button" class="v4-btn" id="sl-calc">Calcular salário líquido</button>
+        
+      <div class="ca-result-box" id="ca-result" aria-live="polite">
+        <small>Salário líquido estimado</small><div class='ca-result-main'>—</div>
+      </div>
+    </section>
+
+    <div class="v4-ad" aria-label="Publicidade" style="margin:1.75rem 0;">
+  <span>PUBLICIDADE</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1173007636108448" data-ad-slot="2396617448" data-ad-format="auto" data-full-width-responsive="true"></ins>
+</div>
+
+    <div class="ca-warn">
+      <strong>Estimativa educativa — não substitui órgão oficial:</strong> Como as faixas definitivas de INSS e IRRF para 2027 dependem de publicação oficial anual (INSS/MPS e Receita Federal), esta calculadora usa as alíquotas progressivas de referência vigentes e pode sofrer ajuste quando as tabelas finais de 2027 forem publicadas.
+      O Cidadão Agora é um portal privado e independente (não é site do governo).
+    </div>
+
+    <section style="margin-top:1.75rem;">
+      <h2>Como funciona a regra usada</h2>
+      <p>O cálculo aplica primeiro o desconto progressivo do INSS por faixa salarial (7,5%, 9%, 12% e 14% até o teto de referência de 2026) e, depois, calcula a base do IRRF subtraindo o INSS e a dedução por dependente (R$ 189,59 cada) — comparando automaticamente com o desconto simplificado mensal de referência para exibir o cenário mais favorável ao trabalhador.</p><p><strong>Regra 2027:</strong> os valores finais de salário mínimo, teto do INSS e eventual atualização do IRRF de 2027 devem ser conferidos no Diário Oficial da União e na Receita Federal assim que publicados.</p>
+    </section>
+
+    <section style="margin-top:1.5rem;">
+      <h2>Fonte oficial</h2>
+      <p><a href="https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas" target="_blank" rel="noopener noreferrer">Receita Federal — Tabelas de IRRF e Previdência Social ↗</a></p>
+    </section>
+
+    <section class="ca-faq" style="margin-top:1.75rem;">
+      <h2>Perguntas frequentes</h2>
+      <details><summary>As tabelas de 2027 já estão fechadas?</summary><p>Não totalmente. O cálculo usa as faixas progressivas de referência vigentes como estimativa educativa. Sempre confira o contracheque e as tabelas publicadas pela Receita Federal e pelo INSS para 2027.</p></details>
+<details><summary>Preciso informar CPF para calcular?</summary><p>Não. A conta roda 100% no seu navegador sem cadastro nem envio de dados.</p></details>
+<details><summary>Desconto de vale-transporte entra automaticamente?</summary><p>Não. Você pode somar vale-transporte, pensão ou plano de saúde no campo &#x27;Outros descontos&#x27;.</p></details>
+    </section>
+
+    <section style="margin-top:2rem;">
+      <h2>Ferramentas vizinhas</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:0.75rem;">
+        <a class="v4-btn secondary" href="/servicos/calculadora-rescisao-clt" style="justify-content:space-between;">Calculadora de Rescisão CLT <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/calculadora-hora-extra" style="justify-content:space-between;">Hora Extra e Adicional Noturno <span>→</span></a>
+<a class="v4-btn secondary" href="/servicos/comparador-clt-mei-pj" style="justify-content:space-between;">Comparador CLT x MEI x PJ <span>→</span></a>
+      </div>
+    </section>
+  </main>
+  <script>
+        (function(){
+          const fmt = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+          function calcINSS(b){
+            const faixas = [[1621.00,0.075],[2902.84,0.09],[4354.27,0.12],[8475.55,0.14]];
+            let prev = 0, total = 0;
+            for (const [lim, aliq] of faixas){
+              if (b <= prev) break;
+              const slice = Math.min(b, lim) - prev;
+              total += slice * aliq;
+              prev = lim;
+            }
+            return total;
+          }
+          function calcIRRF(base){
+            if (base <= 2428.80) return 0;
+            if (base <= 2826.65) return Math.max(0, base*0.075 - 182.16);
+            if (base <= 3751.05) return Math.max(0, base*0.15 - 394.16);
+            if (base <= 4664.68) return Math.max(0, base*0.225 - 675.49);
+            return Math.max(0, base*0.275 - 908.73);
+          }
+          function run(){
+            const bruto = Math.max(0, Number(document.getElementById('sl-bruto').value)||0);
+            const dep = Math.max(0, Math.floor(Number(document.getElementById('sl-dep').value)||0));
+            const outros = Math.max(0, Number(document.getElementById('sl-outros').value)||0);
+            const inss = calcINSS(bruto);
+            const baseLegal = Math.max(0, bruto - inss - dep*189.59);
+            const baseSimp = Math.max(0, bruto - 607.20);
+            const irrf = Math.min(calcIRRF(baseLegal), calcIRRF(baseSimp));
+            const liquido = Math.max(0, bruto - inss - irrf - outros);
+            document.getElementById('ca-result').innerHTML =
+              '<small>Salário líquido mensal estimado</small>' +
+              '<div class="ca-result-main">'+fmt(liquido)+'</div>' +
+              '<div class="ca-result-grid">' +
+              '<div class="ca-metric"><small>Salário bruto</small><strong>'+fmt(bruto)+'</strong></div>' +
+              '<div class="ca-metric"><small>INSS estimado</small><strong>− '+fmt(inss)+'</strong></div>' +
+              '<div class="ca-metric"><small>IRRF estimado</small><strong>− '+fmt(irrf)+'</strong></div>' +
+              '<div class="ca-metric"><small>Outros descontos</small><strong>− '+fmt(outros)+'</strong></div>' +
+              '</div>';
+          }
+          document.getElementById('sl-calc').addEventListener('click', run);
+          ['sl-bruto','sl-dep','sl-outros'].forEach(id=>document.getElementById(id).addEventListener('input', run));
+          run();
+        })();
+        </script>
+</body>
+</html>
