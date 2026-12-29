@@ -1,3 +1,4 @@
+import copies from '../../assets/portal/copies.js';
 import {createServerClient} from '@supabase/ssr';
 import {parseCookieHeader,serializeCookieHeader} from '@supabase/ssr';
 const origin='https://cidadaoagora.com.br', back=origin+'/minha-conta/';
@@ -51,13 +52,14 @@ export async function onRequest({request:r,env:e}){
   return error?send({},503):send({email:user.email,profile:data});
  }
  if(path==='save'){
+  b.saved=copies.collection(b.saved);
   if(typeof b.full_name!=='string'||b.full_name.length>120||!/^([0-9]{7})?$/.test(b.city_id)||typeof b.city_id!=='string'||!b.saved||Object.keys(b.saved).some(k=>!['agenda','budget','shopping','favorites'].includes(k)))return send({},400);
   const {error}=await table.upsert({id:user.id,full_name:b.full_name,city_id:b.city_id,saved:b.saved});
   return send({},error?400:200);
  }
  if(path==='password' && typeof b.password==='string' && b.password.length>=12 && b.password.length<=128){
   const {data}=await auth.getClaims();
-  if(data?.claims.sub!==user.id||!data.claims.session_id||!data.claims.amr?.some(a=>['password','otp','recovery','oauth'].includes(a.method)&&Math.abs(Date.now()/1000-a.timestamp)<600))return send({},403);
+  if(data?.claims.sub!==user.id||!data.claims.session_id||!data.claims.amr?.some(a=>['password','otp','recovery','oauth'].includes(a.method)&&a.timestamp<=Date.now()/1000&&Date.now()/1000-a.timestamp<600))return send({},403);
   const {error}=await auth.updateUser({password:b.password});
   if(error)return send({},400);
   await auth.signOut();return send({});

@@ -429,3 +429,19 @@ html[data-theme="dark"] .v4-story-image-note {
 @media (prefers-reduced-motion: reduce) {
   .v5-pulse { animation: none; }
 }
+
+/* O fundo do tema deve prevalecer sobre a folha de estilos legada. */
+html[data-theme=dark] body.v4-site{background:var(--v5-bg)!important;color:var(--v5-text)}
+html[data-theme=dark] .v4-header :is(.v4-logo b,#v4-menu-toggle){color:#9bc4ff!important}
+html[data-theme=dark] #v4-menu-toggle{background:#172b4b!important}
+html[data-theme=dark] :is(.v4-tools,.v4-home,.v4-article,#panel){--v4-ink:var(--v5-text);--v4-muted:var(--v5-muted);--v4-paper:var(--v5-bg)}
+html[data-theme=dark] :is(.v4-tools,.v4-home,.v4-article) :is(.v4-label,.v4-field,.v4-service-count,.v4-section-head a,.v4-form-panel label,.v4-result-panel p,.v4-notice,.v4-tool-card>a,.v4-tool-tabs a,.v4-filter){color:var(--v5-text)!important}
+html[data-theme=dark] :is(.v4-notice,.v4-tool-tabs a,.v4-discover-card,.v4-shopping-row,.v4-chips a,.v4-money-card,.v4-money-card input,.v4-form-panel input,.v4-form-panel textarea,.v4-tools select,.v4-internal article.bg-white){background:var(--v5-surface-2)!important;color:var(--v5-text)!important;border-color:var(--v5-border)!important}
+html[data-theme=dark] :is(.v4-tool-tabs a[aria-current],.v4-filter[aria-pressed=true]){background:#1b54c4!important;color:white!important}
+html[data-theme=dark] :is(.v4-money-card,.v4-discover-card,.v4-tools .v4-result-panel,.v4-shopping-row) :is(small,p,label){color:var(--v5-muted)!important}
+html[data-theme=dark] .v4-tools .bridge :is(p,h3),html[data-theme=dark] .v4-home .instalar h2{color:var(--v5-text)!important}
+html[data-theme=dark] .v4-home .searchbox input::placeholder{color:var(--v5-muted)}
+html[data-theme=dark] .v4-home .v4-tool-card .v4-favorite{background:var(--v5-surface-2);color:var(--v5-text)}
+html[data-theme=dark] .v4-home .v4-tool-card .v4-favorite[aria-pressed=true]{color:#ffd679}
+@media(max-width:1100px){.v4-header .v4-header-cta{display:none!important}}
+@media(max-width:380px){.v4-header .v4-logo small{display:none}.v4-header>.v4-width{gap:5px!important}.v4-header .v4-logo-mark{width:30px;height:30px}}

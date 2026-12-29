@@ -62,7 +62,7 @@ REDIRECTS = {line.split()[0].lstrip('/') for line in (ROOT / '_redirects').read_
 
 def audit():
     catalog = json.loads((ROOT / 'assets/v4/services.json').read_text(encoding='utf-8'))
-    paths = {Path('index.html'), Path('guias/index.html')}
+    paths = {Path('minha-conta/index.html'), Path('index.html'), Path('guias/index.html')}
     paths.update(Path(p) for p in ('clima/index.html', 'clima/itajai/index.html', 'clima/blumenau/index.html', 'clima/santa-catarina/index.html'))
     paths.update(Path('conteudo') / name for name in ('sobre.html', 'contato.html', 'politica-privacidade.html', 'termos-de-uso.html'))
     errors = []

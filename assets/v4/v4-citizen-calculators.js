@@ -63,6 +63,7 @@
       });
       if (!items.length) list.append(el('p', 'Adicione os aparelhos para montar sua estimativa.', 'citizen-muted'));
       $('energy-total-kwh').textContent = number(total) + ' kWh/mês';
+      $('energy-total-cost').dataset.amount=tariff===null?'':String(total*tariff);
       if ($('energy-rate').checkValidity()) { $('energy-total-cost').textContent = tariff === null ? 'Informe a tarifa' : money(total * tariff);$('energy-tariff-note').textContent = tariff === null ? 'Use a tarifa por kWh da sua conta para estimar o custo.' : 'Custo estimado dos aparelhos informados. Não é o total da fatura.'; }
     }
     $('energy-form').addEventListener('submit', event => {

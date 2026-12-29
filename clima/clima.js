@@ -81,7 +81,7 @@
   function fmtHour(iso) {
     if (!iso) return '--:--';
     const parts = iso.split('T');
-    return parts[1] ? parts[1].slice(0, 5) : '--:--';
+    return /^\d{2}:\d{2}/.test(parts[1]) ? parts[1].slice(0, 5) : '--:--';
   }
 
   function uvLabel(uv) {
@@ -102,6 +102,7 @@
   }
 
   function updateWindy() {
+    if(!currentCity)return;
     const frame = $('wx-windy');
     if (!frame) return;
     const { lat, lon } = currentCity;
@@ -139,7 +140,14 @@
     }
   }
 
+  let forecastRequest=0,selection=0;
+  function resetWeather(){
+    for(const id of ['icon','temp','condition','hilo','humidity','wind','precip','uv','pressure','sun'])$('wx-'+id).textContent='—';
+    $('wx-hourly').replaceChildren();$('wx-daily').replaceChildren();
+  }
   async function fetchWeather(city) {
+    const request=++forecastRequest;
+    resetWeather();
     showError('');
     $('wx-city').textContent = city.state ? `${city.name}, ${city.state}` : city.name;
     $('wx-updated').textContent = 'Atualizando previsão…';
@@ -158,8 +166,11 @@
       const res = await fetch(`https://api.open-meteo.com/v1/forecast?${params.toString()}`, { cache: 'no-cache' });
       if (!res.ok) throw new Error('Falha ao consultar serviço de meteorologia.');
       const data = await res.json();
+      if(request!==forecastRequest)return;
+      if(!Number.isFinite(data.current?.temperature_2m))throw Error();
       renderWeather(data);
     } catch (err) {
+      if(request!==forecastRequest)return;resetWeather();
       showError('Não foi possível atualizar a previsão agora. Tente novamente em instantes ou consulte o INMET.');
       $('wx-updated').textContent = 'Indisponível temporariamente';
     }
@@ -178,8 +189,8 @@
     $('wx-temp').textContent = Number.isFinite(cur.temperature_2m) ? `${Math.round(cur.temperature_2m)}°` : '--°';
     $('wx-condition').textContent = cond.label;
 
-    const hi = Array.isArray(daily.temperature_2m_max) ? Math.round(daily.temperature_2m_max[0]) : '--';
-    const lo = Array.isArray(daily.temperature_2m_min) ? Math.round(daily.temperature_2m_min[0]) : '--';
+    const hi = Number.isFinite(daily.temperature_2m_max?.[0]) ? Math.round(daily.temperature_2m_max[0]) : '--';
+    const lo = Number.isFinite(daily.temperature_2m_min?.[0]) ? Math.round(daily.temperature_2m_min[0]) : '--';
     const feels = Number.isFinite(cur.apparent_temperature) ? `${Math.round(cur.apparent_temperature)}°` : '--°';
     $('wx-hilo').textContent = `Sensação ${feels} · Máx ${hi}° / Mín ${lo}°`;
 
@@ -210,11 +221,11 @@
       const card = document.createElement('div');
       card.className = 'wx-hour-card' + (i === startIdx ? ' is-now' : '');
       const hCond = describe(hourly.weather_code?.[i], hourly.is_day?.[i]);
-      const rainProb = hourly.precipitation_probability?.[i];
+      const rainProb = Number(hourly.precipitation_probability?.[i]);
       card.innerHTML =
         `<span class="wx-hour-time">${i === startIdx ? 'Agora' : fmtHour(times[i])}</span>` +
         `<span class="wx-hour-icon" aria-hidden="true">${hCond.icon}</span>` +
-        `<span class="wx-hour-temp">${Math.round(hourly.temperature_2m?.[i] ?? 0)}°</span>` +
+        `<span class="wx-hour-temp">${Number.isFinite(hourly.temperature_2m?.[i])?Math.round(hourly.temperature_2m[i]):'—'}°</span>` +
         `<span class="wx-hour-rain">${rainProb > 0 ? '💧 ' + rainProb + '%' : ''}</span>`;
       hWrap.append(card);
     }
@@ -225,19 +236,20 @@
     const days = daily.time || [];
     const mins = daily.temperature_2m_min || [];
     const maxs = daily.temperature_2m_max || [];
-    const gMin = Math.min(...mins);
-    const gMax = Math.max(...maxs);
+    const gMin = Math.min(...mins.filter(Number.isFinite));
+    const gMax = Math.max(...maxs.filter(Number.isFinite));
     const span = Math.max(1, gMax - gMin);
 
     days.forEach((day, idx) => {
       const row = document.createElement('div');
       row.className = 'wx-day-row';
       const dCond = describe(daily.weather_code?.[idx], 1);
-      const loV = Math.round(mins[idx] ?? 0);
+      if(!Number.isFinite(mins[idx])||!Number.isFinite(maxs[idx]))return;
+      const loV = Math.round(mins[idx]);
       const hiV = Math.round(maxs[idx] ?? 0);
       const leftPct = ((mins[idx] - gMin) / span) * 100;
       const widthPct = Math.max(10, ((maxs[idx] - mins[idx]) / span) * 100);
-      const rainP = daily.precipitation_probability_max?.[idx] ?? 0;
+      const rainP = Number(daily.precipitation_probability_max?.[idx]);
 
       row.innerHTML =
         `<span class="wx-day-name">${dayLabel(day, idx)}</span>` +
@@ -250,9 +262,10 @@
     });
   }
 
-  function selectCity(city) {
+  function selectCity(city,remember=true) {
+    selection++;
     currentCity = city;
-    saveCity(city);
+    if(remember)saveCity(city);
     $('wx-suggestions').hidden = true;
     $('wx-search').setAttribute('aria-expanded', 'false');
     $('wx-search').value = '';
@@ -289,7 +302,7 @@
           btn.className = 'wx-suggestion-item';
           const uf = r.admin1 || '';
           const cityObj = { name: r.name, state: uf, lat: r.latitude, lon: r.longitude };
-          btn.innerHTML = `<span><strong>${r.name}</strong></span><small>${uf ? uf + ' · ' : ''}Brasil</small>`;
+          btn.textContent=r.name+' · '+(uf?uf+' · ':'')+'Brasil';
           btn.addEventListener('click', () => selectCity(cityObj));
           box.append(btn);
         });
@@ -307,7 +320,8 @@
       const res = await fetch('/clima/data/avisos.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error();
       const data = await res.json();
-      const alerts = Array.isArray(data.alerts) ? data.alerts : [];
+      if(!Array.isArray(data.alerts))throw Error();
+      const alerts=data.alerts;
       const now = Date.now();
       const age=now-Date.parse(data.collectedAt);
       if(!(age>=0 && age<=10800000))throw Error();
@@ -315,7 +329,7 @@
       $('wx-inmet-count').textContent = active.length
         ? `${active.length} aviso${active.length === 1 ? '' : 's'} vigente${active.length === 1 ? '' : 's'}`
         : 'Nenhum aviso vigente localizado na cópia local';
-      if(!data.complete || data.unmapped) $('wx-inmet-count').textContent='Cobertura parcial · '+active.length+' aviso(s) identificado(s)';
+      if(!data.complete || data.failed || data.unmapped) $('wx-inmet-count').textContent='Cobertura parcial · '+active.length+' aviso(s) identificado(s)';
       $('wx-inmet-summary').textContent = active.length
         ? 'Consulte as regiões atingidas e orientações diretamente no mapa oficial do INMET.'
         : 'Ausência de aviso no feed local não garante ausência de risco. Confira sempre o site oficial.';
@@ -336,10 +350,34 @@
     }
   }
 
+  async function fromHome(id){
+    const start=selection;
+    try{
+      const data=await PortalLocal.get('/clima/data/municipios.json');
+      const c=data.cities.find(x=>x.id===id);
+      if(!c)throw Error();
+      const fast=QUICK_CITIES.find(x=>x.name===c.name&&x.state===c.uf);
+      if(selection!==start)return;
+      if(fast){selectCity(fast,false);return}
+      const byName=await PortalLocal.get('https://geocoding-api.open-meteo.com/v1/search?countryCode=BR&language=pt&count=40&name='+encodeURIComponent(c.name));
+      const state=data.states.find(x=>x.uf===c.uf)?.name;
+      const eq=(a,b)=>a&&b&&PortalLocal.norm(a)===PortalLocal.norm(b);
+      const r=byName.results?.find(x=>x.country_code==='BR'&&eq(x.admin1,state)&&eq(x.name,c.name)&&(!x.admin2||eq(x.admin2,c.name))&&Number.isFinite(x.latitude)&&Number.isFinite(x.longitude));
+      if(!r)throw Error();
+      if(selection===start)selectCity({name:c.name,state:c.uf,lat:r.latitude,lon:r.longitude},false);
+    }catch{
+      if(selection!==start)return;
+      $('wx-city').textContent='Selecione a cidade';
+      $('wx-updated').textContent='Previsão indisponível';
+      showError('Não conseguimos confirmar a cidade e o estado. Use a busca para selecionar uma localização.');
+    }
+  }
   function init() {
     renderQuickCities();
-    fetchWeather(currentCity);
-    updateWindy();
+    const id=location.hash.match(/^#cidade-([0-9]{7})$/)?.[1];
+    if(id){resetWeather();$('wx-city').textContent='Buscando município…';currentCity=null;fromHome(id)}
+    else{fetchWeather(currentCity);updateWindy()}
+    setInterval(()=>{if(!document.hidden)loadOfficialData()},300000);
     loadOfficialData();
 
     const input = $('wx-search');
@@ -365,7 +403,7 @@
       else searchCities(input.value);
     });
 
-    $('wx-refresh').addEventListener('click', () => fetchWeather(currentCity));
+    $('wx-refresh').addEventListener('click', () => currentCity?fetchWeather(currentCity):$('wx-search').focus());
 
     document.addEventListener('click', e => {
       if (!e.target.closest('.wx-search-wrap')) {

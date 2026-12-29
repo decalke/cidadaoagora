@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#2458e8">
-  <title>Cidadão Agora 2027 — Ferramentas, Novos Impostos e Utilidades</title>
-  <meta name="description" content="Consultas, simulador da Reforma Tributária 2027 (CBS e Cashback), documentos em PDF, clima em tempo real e informação clara para o dia a dia brasileiro.">
+  <title>Cidadão Agora | Minha cidade, serviços e ferramentas gratuitas</title>
+  <meta name="description" content="Veja avisos do INMET para sua cidade, consulte serviços públicos e use calculadoras, agenda e lista de compras sem cadastro.">
   <link rel="canonical" href="https://cidadaoagora.com.br/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/assets/v4/v4.css?v=6.1">
   <link rel="stylesheet" href="/assets/v4/v4-tax-2027.css?v=5.1">
-  <link rel="stylesheet" href="/assets/v5/v5.css?v=6.1">
+  <link rel="stylesheet" href="/assets/v5/v5.css?v=7">
   <link rel="stylesheet" href="/assets/v5/v5-pages.css?v=6.1">
   <script type="application/ld+json">
   {
@@ -39,88 +39,112 @@
   }
   </script>
   <script defer src="/js/lucide.min.js"></script>
-  <script defer src="/assets/v4/v4-shell.js?v=6.3"></script>
-  <script defer src="/assets/v4/v4-home.js?v=6.4"></script>
+  <script defer src="/assets/v4/v4-shell.js?v=7"></script>
+  <script defer src="/assets/v4/v4-home.js?v=7"></script>
   <script defer src="/assets/v5/v5-2027.js?v=5.5"></script>
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/portal/portal.css?v=2">
+  <script defer src="/assets/portal/local.js?v=2"></script>
+  <script defer src="/assets/portal/hoje.js?v=2"></script>
+  <script defer src="/assets/portal/app.js?v=2"></script>
 </head>
 <body>
   <main class="v4-home v5-home">
     <div class="v4-width">
-      <div class="v4-greeting">
-        <strong id="v4-date"></strong>
-        <span>Edição Brasil 2027 · Feito para facilitar sua vida.</span>
-      </div>
-
-      <!-- TICKER / CONTAGEM REGRESSIVA REFORMA TRIBUTÁRIA 2027 -->
-      <div class="v5-ticker" role="region" aria-label="Novos impostos em 2027">
-        <div class="v5-ticker-left">
-          <span class="v5-pulse" aria-hidden="true"></span>
-          <span><strong>Reforma Tributária 2027:</strong> CBS entra no lugar de PIS/Cofins em 1º de março</span>
-          <span class="v5-ticker-countdown" id="v5-countdown">Contando…</span>
+      <section class="hoje" aria-label="Sua central de serviços">
+        <div class="intro">
+          <p class="tagline"><span></span> Portal independente · Sem cadastro obrigatório</p>
+          <h1>O que você precisa<br><em>resolver hoje?</em></h1>
+          <p class="lead">Busque um serviço, organize suas contas ou veja o que está acontecendo na sua cidade.</p>
+          <div class="searchbox">
+           <i data-lucide="search" aria-hidden="true"></i>
+           <input id="v4-search" type="search" placeholder="Ex.: calcular férias" aria-label="Buscar ferramentas" aria-controls="v4-grid">
+           <button id="v4-search-go" type="button">Buscar</button>
+          </div>
+          <div class="pillrow"><a href="/servicos/consulta-cep">CEP</a><a href="/servicos/consulta-mei-cnpj">CNPJ</a><a href="/servicos/calculadora-rescisao-clt">Rescisão</a><a href="/servicos/gerador-recibo-pagamento">Recibo</a><a href="#ferramentas">Ver todas ↓</a></div>
         </div>
-        <a href="/servicos/simulador-reforma-tributaria-2027">Simular agora ↗</a>
-      </div>
-
-      <!-- HERO v5 -->
-      <section class="v4-hero">
-        <div class="v4-hero-copy">
-          <p class="v4-label">Portal independente · Não é site do governo</p>
-          <h1>Resolva o dia.<br><span>Pronto para 2027.</span></h1>
-          <p>Simule os novos impostos de 2027, gere documentos em PDF, consulte CNPJ e CPF e acompanhe o clima da sua cidade — tudo grátis e sem cadastro.</p>
-          <div class="v4-search">
-            <span aria-hidden="true">⌕</span>
-            <input id="v4-search" type="search" placeholder="Como podemos facilitar seu dia?" aria-label="Buscar uma ferramenta" aria-controls="v4-grid">
-            <kbd class="v5-kbd" aria-hidden="true">/</kbd>
-            <button id="v4-search-go" type="button" aria-label="Ver ferramentas encontradas">→</button>
+        <section id="cidade" aria-label="Minha cidade">
+          <div class="panorama">
+            <div class="day"><i data-lucide="map-pin" aria-hidden="true"></i><span id="v4-date"></span></div>
+            <h2 id="place">Minha cidade</h2>
+            <button class="pick" id="choose" type="button" aria-haspopup="dialog">Escolher cidade</button>
           </div>
-          <div class="v4-chips" aria-label="Atalhos mais buscados">
-            <a href="/servicos/consulta-mei-cnpj">CNPJ</a>
-            <a href="/servicos/validador-cpf">CPF</a>
-            <a href="/servicos/calculadora-rescisao-clt">Rescisão CLT</a>
-            <a href="/servicos/das-mei-faturamento">DAS / MEI</a>
-            <a href="/servicos/consulta-cep">CEP</a>
-            <a href="/clima/">Clima</a>
-            <a href="/servicos/simulador-reforma-tributaria-2027">Simulador CBS 2027</a>
-            <a href="/servicos/gerador-recibo-pagamento">Recibo</a>
+          <div class="localbody">
+            <div id="localdata" role="status">Escolha uma cidade para conferir avisos do INMET e serviços da região.</div>
+            <div class="citylinks" id="citylinks"><a href="/clima/">Central do clima ↗</a><a href="https://www.gov.br/pt-br/servicos">Serviços gov.br ↗</a></div>
           </div>
-        </div>
-        <figure class="v4-hero-image">
-          <img src="/assets/v4/brasil-cotidiano.webp?v=5.2" alt="Foto realista do cotidiano brasileiro: pessoas caminhando em uma rua ensolarada com comércio local, café e árvores" width="1536" height="1024" fetchpriority="high">
-          <div class="v4-floating-note">
-            <span aria-hidden="true">✦</span>
-            <div><b>Ferramentas gratuitas.</b>100% no seu navegador.</div>
-          </div>
-          <figcaption>Foto ilustrativa gerada por IA.</figcaption>
-        </figure>
+        </section>
       </section>
+      <dialog id="picker" aria-labelledby="picker-title">
+        <form method="dialog"><button aria-label="Fechar" class="xclose">×</button></form>
+        <h2 id="picker-title">Escolha sua cidade</h2>
+        <p>Use a busca sem GPS. Você pode alterar a escolha quando quiser.</p>
+        <input type="search" id="cityquery" aria-label="Nome do município ou UF" placeholder="Nome do município ou UF" autocomplete="off">
+        <label><input type="checkbox" id="remember"> Lembrar neste navegador</label>
+        <div id="options"></div>
+        <button id="forget" type="button">Esquecer cidade neste navegador</button>
+      </dialog>
+      <section id="updates" hidden aria-label="Informação regional"></section>
+      <section class="daily" aria-label="Ferramentas do dia">
+        <a href="/servicos/agenda-cidada"><i data-lucide="calendar-days"></i><span>Agenda<small id="agenda-state">Contas e prazos</small></span></a>
+        <a href="/servicos/lista-compras"><i data-lucide="shopping-basket"></i><span>Lista de compras<small id="list-state">Preços e limite</small></span></a>
+        <a href="/servicos/planejador-financeiro"><i data-lucide="wallet"></i><span>Meu orçamento<small id="budget-state">Planejar o mês</small></span></a>
+        <a href="/minha-conta/"><i data-lucide="user-round"></i><span>Minha área<small>Perfil e atividades</small></span></a>
+      </section>
+      <div id="pins" class="pillrow" hidden></div>
+      <noscript>Ative o JavaScript para selecionar uma cidade e consultar os avisos.</noscript>
+      <!-- CATÁLOGO DE FERRAMENTAS -->
+      <section id="ferramentas">
+        <div class="v4-section-head">
+          <div>
+            <p class="v4-label">Escolha seu próximo passo</p>
+            <h2>Ferramentas e serviços</h2>
+          </div>
+          <a href="/guias/">Precisa de orientação? ↗</a>
+        </div>
+        <div class="v4-filters" aria-label="Categorias de ferramentas">
+          <button class="v4-filter" type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button class="v4-filter" type="button" data-filter="consultar-dados" aria-pressed="false">Consultas</button>
+          <button class="v4-filter" type="button" data-filter="fazer-calculos" aria-pressed="false">Cálculos</button>
+          <button class="v4-filter" type="button" data-filter="criar-documentos" aria-pressed="false">Documentos</button>
+          <button class="v4-filter" type="button" data-filter="organizar-dia" aria-pressed="false">Organização</button>
+          <button class="v4-filter" type="button" data-filter="favorites" aria-pressed="false">★ Favoritos</button>
+        </div>
+        <p id="v4-count" class="v4-service-count" role="status">47 ferramentas gratuitas, organizadas no navegador.</p>
+        <div class="v4-filters" aria-label="Grupos rápidos de ferramentas" style="margin-bottom:0.75rem;">
+          <a class="v4-filter" href="/servicos/calculadora-rescisao-clt">Trabalho</a>
+          <a class="v4-filter" href="/servicos/das-mei-faturamento">MEI</a>
+          <a class="v4-filter" href="/servicos/validador-cpf">Documentos</a>
+          <a class="v4-filter" href="/servicos/calculadora-reajuste-aluguel">Casa</a>
+          <a class="v4-filter" href="/servicos/simulador-reforma-tributaria-2027">2027</a>
+        </div>
+        <div id="v4-grid" class="v4-tool-grid">
+          <article class="v4-tool-card"><h3><a href="/servicos/consulta-mei-cnpj">Consulta CNPJ e MEI</a></h3><p>Situação cadastral, abertura, CNAE e endereço fiscal.</p><a href="/servicos/consulta-mei-cnpj">Abrir ferramenta ↗</a></article>
+          <article class="v4-tool-card"><h3><a href="/servicos/das-mei-faturamento">DAS MEI e Limite de Faturamento</a></h3><p>Estime a guia mensal DAS MEI e o limite anual.</p><a href="/servicos/das-mei-faturamento">Abrir ferramenta ↗</a></article>
+          <article class="v4-tool-card"><h3><a href="/servicos/validador-cpf">Validador de CPF</a></h3><p>Confira dígitos verificadores e região fiscal no navegador.</p><a href="/servicos/validador-cpf">Abrir ferramenta ↗</a></article>
+          <article class="v4-tool-card"><h3><a href="/servicos/calculadora-rescisao-clt">Calculadora de Rescisão CLT</a></h3><p>Estime verbas rescisórias, férias, 13º e multa do FGTS.</p><a href="/servicos/calculadora-rescisao-clt">Abrir ferramenta ↗</a></article>
+          <article class="v4-tool-card"><h3><a href="/servicos/salario-liquido-2027">Salário Líquido 2027</a></h3><p>Estime INSS, IRRF e valor líquido mensal.</p><a href="/servicos/salario-liquido-2027">Abrir ferramenta ↗</a></article>
+          <article class="v4-tool-card"><h3><a href="/servicos/simulador-reforma-tributaria-2027">Simulador Reforma Tributária 2027</a></h3><p>Estime o impacto da CBS, Cesta Básica zero e Cashback.</p><a href="/servicos/simulador-reforma-tributaria-2027">Abrir ferramenta ↗</a></article>
+        </div>
+        <div id="v4-more-wrap" class="v4-more-wrap"></div>
 
-      <!-- ATALHOS RÁPIDOS -->
-      <div class="v4-quick-grid">
-        <a class="v4-quick" href="#ferramentas" onclick="document.querySelector('[data-filter=consultar-dados]').click()">
-          <i data-lucide="search" aria-hidden="true"></i>
-          <div><b>Consultas rápidas</b><small>CNPJ, CPF, CEP e mais</small></div>
-        </a>
-        <a class="v4-quick" href="#ferramentas" onclick="document.querySelector('[data-filter=fazer-calculos]').click()">
-          <i data-lucide="calculator" aria-hidden="true"></i>
-          <div><b>Contas sem mistério</b><small>CBS 2027, trabalho e aluguel</small></div>
-        </a>
-        <a class="v4-quick" href="#ferramentas" onclick="document.querySelector('[data-filter=criar-documentos]').click()">
-          <i data-lucide="file-text" aria-hidden="true"></i>
-          <div><b>Documentos prontos</b><small>Preencha e gere seu PDF</small></div>
-        </a>
-        <a class="v4-quick" href="#ferramentas" onclick="document.querySelector('[data-filter=favorites]').click()">
-          <i data-lucide="star" aria-hidden="true"></i>
-          <div><b>Seus favoritos</b><small>Guarde o que mais usa</small></div>
-        </a>
-      </div>
-
+        </section>
+      <section class="instalar" id="aplicativo">
+        <div><p class="tagline">No seu dispositivo</p><h2>Leve o Cidadão Agora com você</h2>
+        <p>Instale pelo navegador ou prepare a agenda, a lista e os cálculos do dia a dia para usar sem internet.</p></div>
+        <div><button id="install">Como instalar</button><button id="offline">Ativar modo offline</button>
+        <button id="remind">Ativar lembretes</button></div>
+        <small>Os lembretes usam a agenda salva neste aparelho e funcionam apenas com esta página aberta. Não incluem alertas de emergência.</small>
+        <p role="status" id="appstate"></p>
+      </section>
       <!-- BENTO GRID v5 (CLIMA + MINI SIMULADOR 2027 + MINI ORÇAMENTO) -->
       <section class="v5-bento" aria-label="Painel rápido do dia">
         <article class="v4-climate-card">
           <div>
             <p class="v4-label">De olho no tempo</p>
             <h2>Antes de sair,<br>olhe para o céu.</h2>
-            <p>Previsão da sua cidade e avisos oficiais INMET e NOAA em tempo real.</p>
+            <p>Previsão, mapas e avisos com indicação de validade.</p>
             <a href="/clima/">Ver o clima da minha cidade <span>↗</span></a>
           </div>
           <img src="/assets/v4/clima-brasil.webp?v=5.2" alt="Foto panorâmica de litoral e montanhas brasileiras com sol de um lado e nuvens de chuva se aproximando do outro" loading="lazy">
@@ -233,42 +257,7 @@
         </div>
       </section>
 
-      <!-- CATÁLOGO DE FERRAMENTAS -->
-      <section id="ferramentas">
-        <div class="v4-section-head">
-          <div>
-            <p class="v4-label">Escolha seu próximo passo</p>
-            <h2>Pra tudo que pede<br>uma mãozinha.</h2>
-          </div>
-          <a href="/guias/">Precisa de orientação? ↗</a>
-        </div>
-        <div class="v4-filters" aria-label="Categorias de ferramentas">
-          <button class="v4-filter" type="button" data-filter="all" aria-pressed="true">Todas</button>
-          <button class="v4-filter" type="button" data-filter="consultar-dados" aria-pressed="false">Consultas</button>
-          <button class="v4-filter" type="button" data-filter="fazer-calculos" aria-pressed="false">Cálculos</button>
-          <button class="v4-filter" type="button" data-filter="criar-documentos" aria-pressed="false">Documentos</button>
-          <button class="v4-filter" type="button" data-filter="organizar-dia" aria-pressed="false">Organização</button>
-          <button class="v4-filter" type="button" data-filter="favorites" aria-pressed="false">★ Favoritos</button>
-        </div>
-        <p id="v4-count" class="v4-service-count" role="status">45 ferramentas gratuitas, organizadas no navegador.</p>
-        <div class="v4-filters" aria-label="Grupos rápidos de ferramentas" style="margin-bottom:0.75rem;">
-          <a class="v4-filter" href="/servicos/calculadora-rescisao-clt">Trabalho</a>
-          <a class="v4-filter" href="/servicos/das-mei-faturamento">MEI</a>
-          <a class="v4-filter" href="/servicos/validador-cpf">Documentos</a>
-          <a class="v4-filter" href="/servicos/calculadora-reajuste-aluguel">Casa</a>
-          <a class="v4-filter" href="/servicos/simulador-reforma-tributaria-2027">2027</a>
-        </div>
-        <div id="v4-grid" class="v4-tool-grid">
-          <article class="v4-tool-card"><h3><a href="/servicos/consulta-mei-cnpj">Consulta CNPJ e MEI</a></h3><p>Situação cadastral, abertura, CNAE e endereço fiscal.</p><a href="/servicos/consulta-mei-cnpj">Abrir ferramenta ↗</a></article>
-          <article class="v4-tool-card"><h3><a href="/servicos/das-mei-faturamento">DAS MEI e Limite de Faturamento</a></h3><p>Estime a guia mensal DAS MEI e o limite anual.</p><a href="/servicos/das-mei-faturamento">Abrir ferramenta ↗</a></article>
-          <article class="v4-tool-card"><h3><a href="/servicos/validador-cpf">Validador de CPF</a></h3><p>Confira dígitos verificadores e região fiscal no navegador.</p><a href="/servicos/validador-cpf">Abrir ferramenta ↗</a></article>
-          <article class="v4-tool-card"><h3><a href="/servicos/calculadora-rescisao-clt">Calculadora de Rescisão CLT</a></h3><p>Estime verbas rescisórias, férias, 13º e multa do FGTS.</p><a href="/servicos/calculadora-rescisao-clt">Abrir ferramenta ↗</a></article>
-          <article class="v4-tool-card"><h3><a href="/servicos/salario-liquido-2027">Salário Líquido 2027</a></h3><p>Estime INSS, IRRF e valor líquido mensal.</p><a href="/servicos/salario-liquido-2027">Abrir ferramenta ↗</a></article>
-          <article class="v4-tool-card"><h3><a href="/servicos/simulador-reforma-tributaria-2027">Simulador Reforma Tributária 2027</a></h3><p>Estime o impacto da CBS, Cesta Básica zero e Cashback.</p><a href="/servicos/simulador-reforma-tributaria-2027">Abrir ferramenta ↗</a></article>
-        </div>
-        <div id="v4-more-wrap" class="v4-more-wrap"></div>
-
-        <section class="v4-home-guides" aria-label="Guias práticos" style="margin:2rem 0 0.5rem;">
+      <section class="v4-home-guides" aria-label="Guias práticos" style="margin:2rem 0 0.5rem;">
           <div class="v4-section-head">
             <div>
               <p class="v4-label">Guias práticos</p>
@@ -290,13 +279,6 @@
         <noscript>
           <p>Ative o JavaScript para buscar no catálogo. Você também pode acessar diretamente <a href="/servicos/simulador-reforma-tributaria-2027">Simulador 2027</a>, <a href="/servicos/guia-cesta-basica-impostos-2027">O que tem imposto zero?</a> e <a href="/servicos/consumo-energia">consumo de energia</a>.</p>
         </noscript>
-      </section>
-
-      <div class="v4-ad" aria-label="Publicidade">
-        <span>PUBLICIDADE</span>
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-1173007636108448" data-ad-slot="2396617448" data-ad-format="auto" data-full-width-responsive="true"></ins>
-      </div>
-
       <section class="v4-home-end">
         <div>
           <h2>Informação boa abre caminhos.</h2>

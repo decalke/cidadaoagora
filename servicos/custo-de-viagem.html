@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custo de viagem de carro | Cidadão Agora</title><meta name="description" content="Estime combustível e pedágios, divida por viajante e planeje o gasto."><link rel="canonical" href="https://cidadaoagora.com.br/servicos/custo-de-viagem">
+<link rel="stylesheet" href="/assets/v4/v4.css?v=6.1"><link rel="stylesheet" href="/assets/v5/v5.css?v=7"><link rel="stylesheet" href="/assets/portal/portal.css?v=2">
+<script defer src="/assets/v4/v4-shell.js?v=7"></script><script defer src="/assets/portal/bridge.js?v=2"></script><script defer src="/assets/portal/calc.js?v=2"></script></head>
+<body><main class="v4-tools v4-width"><section class="ca-calc"><a href="/#ferramentas">← Ferramentas</a><h1>Custo de viagem de carro</h1><p>Estime combustível e pedágios, divida por viajante e planeje o gasto.</p>
+<form id="calculator"><div class="ca-fields"><label>Percurso total (km)<input type="number" id="km" required min="0.01" max="100000000" step="0.01" value=""></label>
+<label>Consumo (km/L)<input type="number" id="eff" required min="0.01" max="100000000" step="0.01" value=""></label>
+<label>Preço do litro (R$)<input type="number" id="price" required min="0.01" max="100000000" step="0.01" value=""></label>
+<label>Pedágios e extras (R$)<input type="number" id="tolls" required min="0" max="100000000" step="0.01" value="0"></label>
+<label>Pessoas no carro<input type="number" id="people" required min="1" max="1200" step="1" value="1"></label>
+</div><button>Calcular</button> <button type="reset">Limpar</button></form>
+<output id="estimate" role="status">Preencha os campos para calcular.</output><button id="transfer" hidden>Levar minha parte ao orçamento</button>
+<p>Informe a distância completa, incluindo a volta quando houver. O total soma o combustível estimado aos extras e é dividido igualmente entre as pessoas. O valor individual é aproximado.</p><small>Simulação local. Confira os valores antes de usar. Nenhum lançamento é feito automaticamente.</small></section></main></body></html>

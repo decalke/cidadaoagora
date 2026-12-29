@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const logo='<a class="v4-logo" href="/" aria-label="Cidadão Agora, início"><span class="v4-logo-mark">c<span>↗</span></span><span>cidadão<b>agora</b><small>Seu dia, mais simples.</small></span></a>';
-  const nav='<a href="/#ferramentas">Ferramentas</a><a href="/clima/">Clima</a><a href="/guias/">Guias</a><a href="/minha-conta/">Minha área</a>';
+  const nav='<a href="/#cidade">Minha cidade</a><a href="/#ferramentas">Ferramentas</a><a href="/clima/">Clima</a><a href="/guias/">Guias</a><a href="/minha-conta/">Minha área</a>';
   function initialize(){
     document.body.classList.add('v4-site');
     const main=document.querySelector('main');
@@ -11,14 +11,14 @@
     }
     document.querySelectorAll('body>header,body>footer,#menu-mobile').forEach(n=>n.remove());
     document.querySelectorAll('body>.edition-bar,body>.masthead,body>.demo').forEach(n=>n.remove());
-    if(!document.querySelector('link[href*="/assets/v5/v5.css"]')){const v5css=document.createElement('link');v5css.rel='stylesheet';v5css.href='/assets/v5/v5.css?v=6.1';document.head.append(v5css)}
+    if(!document.querySelector('link[href*="/assets/v5/v5.css"]')){const v5css=document.createElement('link');v5css.rel='stylesheet';v5css.href='/assets/v5/v5.css?v=7';document.head.append(v5css)}
     if(!document.querySelector('link[href*="/assets/v5/v5-pages.css"]')){const pcss=document.createElement('link');pcss.rel='stylesheet';pcss.href='/assets/v5/v5-pages.css?v=6.1';document.head.append(pcss)}
-    if(!document.querySelector('script[src*="/assets/v5/v5-pages.js"]')){const pjs=document.createElement('script');pjs.defer=true;pjs.src='/assets/v5/v5-pages.js?v=6.1';document.head.append(pjs)}
-    const header=document.createElement('header');header.className='v4-header';header.innerHTML='<div class="v4-width">'+logo+'<nav aria-label="Principal">'+nav+'</nav><button type="button" id="v5-theme-toggle" class="v5-theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">☾</button><a class="v4-header-cta" href="/#ferramentas">O que você precisa? <span>↗</span></a><button type="button" id="v4-menu-toggle" aria-expanded="false" aria-controls="v4-mobile-menu" aria-label="Abrir navegação">☰</button></div><nav id="v4-mobile-menu" aria-label="Navegação no celular" hidden>'+nav+'</nav>';document.body.prepend(header);
+    if(navigator.onLine&&!document.querySelector('script[src*="/assets/v5/v5-pages.js"]')){const pjs=document.createElement('script');pjs.defer=true;pjs.src='/assets/v5/v5-pages.js?v=6.1';document.head.append(pjs)}
+    const header=document.createElement('header');header.className='v4-header';header.innerHTML='<div class="v4-width">'+logo+'<nav aria-label="Principal">'+nav+'</nav><button type="button" id="v5-theme-toggle" class="v5-theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">☾</button><a class="v4-header-cta" href="/#aplicativo">Instalar <span>↗</span></a><button type="button" id="v4-menu-toggle" aria-expanded="false" aria-controls="v4-mobile-menu" aria-label="Abrir navegação">☰</button></div><nav id="v4-mobile-menu" aria-label="Navegação no celular" hidden>'+nav+'</nav>';document.body.prepend(header);
     const theme=document.createElement('select');
     theme.setAttribute('aria-label','Tema da página');
     for(const [value,label] of [['system','Automático'],['light','Claro'],['dark','Escuro']]) theme.add(new Option(label,value));
-    theme.style.cssText='max-width:clamp(75px,15vw,114px);border:1px solid #8292a5;border-radius:12px;padding:7px 3px;font-size:13px';
+    theme.style.cssText='width:105px;max-width:32vw;border:1px solid #8292a5;border-radius:12px;padding:7px 3px;font-size:13px';
     document.getElementById('v5-theme-toggle').replaceWith(theme);
     const media=matchMedia('(prefers-color-scheme: dark)');
     function apply(){
@@ -39,7 +39,7 @@
     document.getElementById('lgpd-banner')?.remove();document.getElementById('modal-cookies')?.remove();
     const skip=document.querySelector('.v4-skip-link');if(skip)document.body.prepend(skip);
     let consent='';try{consent=localStorage.getItem('cidadao_consent_v4')||''}catch{}
-    function optionalServices(){if(location.pathname.startsWith('/minha-conta'))return;
+    function optionalServices(){if(/^\/(minha-conta|clima|servicos\/(agenda-cidada|lista-compras|comparador-precos|planejador-financeiro|salario-liquido-2027|consumo-energia|meta-de-economia|custo-de-viagem))/.test(location.pathname)||location.pathname==='/')return;
       if(document.getElementById('v4-analytics-script'))return;
       window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('consent','default',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'denied'});window.gtag('js',new Date());window.gtag('config','G-C8ZSTXP9WQ',{allow_google_signals:false,allow_ad_personalization_signals:false});
       const analytics=document.createElement('script');analytics.id='v4-analytics-script';analytics.async=true;analytics.src='https://www.googletagmanager.com/gtag/js?id=G-C8ZSTXP9WQ';document.head.append(analytics);
@@ -48,7 +48,7 @@
     function showConsent(){
       document.getElementById('v4-cookie')?.remove();const banner=document.createElement('div');banner.id='v4-cookie';banner.className='v4-cookie';banner.setAttribute('role','region');banner.setAttribute('aria-label','Preferências de privacidade');banner.innerHTML='<strong>Privacidade</strong><p>Cookies opcionais só com sua permissão. <a href="/conteudo/politica-privacidade">Saiba mais</a></p><div><button type="button" data-consent="essential">Só essenciais</button><button type="button" data-consent="all">Permitir</button></div>';banner.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{consent=button.dataset.consent;try{localStorage.setItem('cidadao_consent_v4',consent)}catch{}if(consent==='all')optionalServices();else window.gtag?.('consent','update',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});banner.remove()}));document.body.append(banner);
     }
-    window.abrirConfiguracoesCookies=showConsent;document.getElementById('v4-cookie-settings').addEventListener('click',showConsent);if(consent==='all')optionalServices();else if(!consent)showConsent();
+    window.abrirConfiguracoesCookies=showConsent;document.getElementById('v4-cookie-settings').addEventListener('click',showConsent);if(consent==='all')optionalServices();else if(!consent&&location.pathname!=='/'&&!location.pathname.startsWith('/minha-conta')&&!location.pathname.startsWith('/clima'))showConsent();
     if(!document.querySelector('.v4-home')&&!document.querySelector('.v4-tools')&&!document.querySelector('.v4-newsroom')&&!location.pathname.startsWith('/clima'))document.body.classList.add('v4-internal');
     // Identificação explícita das ilustrações em conteúdo jornalístico.
     if(/^\/(noticias|politica|atualidades)\/[^/]+/.test(location.pathname)){

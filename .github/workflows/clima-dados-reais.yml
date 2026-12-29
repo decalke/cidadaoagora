@@ -40,3 +40,6 @@ jobs:
           git commit -m "chore(clima): atualizar fontes oficiais INMET e NOAA"
           git pull --rebase origin main
           git push origin main
+      - name: Verificar idade e disponibilidade das fontes
+        if: always()
+        run: python scripts/monitor_fontes.py

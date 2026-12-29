@@ -1,0 +1,11 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta de economia | Cidadão Agora</title><meta name="description" content="Calcule quanto guardar por mês para atingir um objetivo e crie um lembrete."><link rel="canonical" href="https://cidadaoagora.com.br/servicos/meta-de-economia">
+<link rel="stylesheet" href="/assets/v4/v4.css?v=6.1"><link rel="stylesheet" href="/assets/v5/v5.css?v=7"><link rel="stylesheet" href="/assets/portal/portal.css?v=2">
+<script defer src="/assets/v4/v4-shell.js?v=7"></script><script defer src="/assets/portal/bridge.js?v=2"></script><script defer src="/assets/portal/calc.js?v=2"></script></head>
+<body><main class="v4-tools v4-width"><section class="ca-calc"><a href="/#ferramentas">← Ferramentas</a><h1>Meta de economia</h1><p>Calcule quanto guardar por mês para atingir um objetivo e crie um lembrete.</p>
+<form id="calculator"><div class="ca-fields"><label>Valor da meta (R$)<input type="number" id="goal" required min="0.01" max="100000000" step="0.01" value=""></label>
+<label>Já guardado (R$)<input type="number" id="saved" required min="0" max="100000000" step="0.01" value="0"></label>
+<label>Prazo em meses<input type="number" id="months" required min="1" max="1200" step="1" value="12"></label>
+</div><button>Calcular</button> <button type="reset">Limpar</button></form>
+<output id="estimate" role="status">Preencha os campos para calcular.</output><button id="transfer" hidden>Criar lembrete na agenda</button>
+<p>Divide a diferença pelo prazo, arredondando a parcela para cima ao centavo. Não considera juros ou inflação.</p><small>Simulação local. Confira os valores antes de usar. Nenhum lançamento é feito automaticamente.</small></section></main></body></html>

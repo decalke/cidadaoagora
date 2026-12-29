@@ -22,9 +22,40 @@
       "src": "/favicon-16x16.png",
       "sizes": "16x16",
       "type": "image/png"
+    },
+    {
+      "src": "/assets/portal/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
     }
   ],
   "theme_color": "#2563EB",
   "background_color": "#F6F8FC",
-  "display": "standalone"
+  "display": "standalone",
+  "id": "/",
+  "scope": "/",
+  "start_url": "/",
+  "lang": "pt-BR",
+  "categories": [
+    "utilities",
+    "productivity"
+  ],
+  "shortcuts": [
+    {
+      "name": "Agenda",
+      "url": "/servicos/agenda-cidada"
+    },
+    {
+      "name": "Lista de compras",
+      "url": "/servicos/lista-compras"
+    },
+    {
+      "name": "Comparador de preços",
+      "url": "/servicos/comparador-precos"
+    },
+    {
+      "name": "Orçamento",
+      "url": "/servicos/planejador-financeiro"
+    }
+  ]
 }
