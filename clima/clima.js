@@ -309,14 +309,13 @@
       const data = await res.json();
       const alerts = Array.isArray(data.alerts) ? data.alerts : [];
       const now = Date.now();
-      const active = alerts.filter(a => {
-        const start = a.onset ? Date.parse(a.onset) : 0;
-        const end = a.expires ? Date.parse(a.expires) : Infinity;
-        return (!start || start <= now) && (!end || end >= now);
-      });
+      const age=now-Date.parse(data.collectedAt);
+      if(!(age>=0 && age<=10800000))throw Error();
+      const active=alerts.filter(a=>Date.parse(a.start)<=now && now<Date.parse(a.end));
       $('wx-inmet-count').textContent = active.length
         ? `${active.length} aviso${active.length === 1 ? '' : 's'} vigente${active.length === 1 ? '' : 's'}`
         : 'Nenhum aviso vigente localizado na cópia local';
+      if(!data.complete || data.unmapped) $('wx-inmet-count').textContent='Cobertura parcial · '+active.length+' aviso(s) identificado(s)';
       $('wx-inmet-summary').textContent = active.length
         ? 'Consulte as regiões atingidas e orientações diretamente no mapa oficial do INMET.'
         : 'Ausência de aviso no feed local não garante ausência de risco. Confira sempre o site oficial.';

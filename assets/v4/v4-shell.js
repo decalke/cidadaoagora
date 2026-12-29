@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const logo='<a class="v4-logo" href="/" aria-label="Cidadão Agora, início"><span class="v4-logo-mark">c<span>↗</span></span><span>cidadão<b>agora</b><small>Seu dia, mais simples.</small></span></a>';
-  const nav='<a href="/#ferramentas">Ferramentas</a><a href="/clima/">Clima</a><a href="/guias/">Guias</a>';
+  const nav='<a href="/#ferramentas">Ferramentas</a><a href="/clima/">Clima</a><a href="/guias/">Guias</a><a href="/minha-conta/">Minha área</a>';
   function initialize(){
     document.body.classList.add('v4-site');
     const main=document.querySelector('main');
@@ -15,11 +15,23 @@
     if(!document.querySelector('link[href*="/assets/v5/v5-pages.css"]')){const pcss=document.createElement('link');pcss.rel='stylesheet';pcss.href='/assets/v5/v5-pages.css?v=6.1';document.head.append(pcss)}
     if(!document.querySelector('script[src*="/assets/v5/v5-pages.js"]')){const pjs=document.createElement('script');pjs.defer=true;pjs.src='/assets/v5/v5-pages.js?v=6.1';document.head.append(pjs)}
     const header=document.createElement('header');header.className='v4-header';header.innerHTML='<div class="v4-width">'+logo+'<nav aria-label="Principal">'+nav+'</nav><button type="button" id="v5-theme-toggle" class="v5-theme-toggle" aria-label="Alternar modo escuro" title="Alternar modo escuro">☾</button><a class="v4-header-cta" href="/#ferramentas">O que você precisa? <span>↗</span></a><button type="button" id="v4-menu-toggle" aria-expanded="false" aria-controls="v4-mobile-menu" aria-label="Abrir navegação">☰</button></div><nav id="v4-mobile-menu" aria-label="Navegação no celular" hidden>'+nav+'</nav>';document.body.prepend(header);
-    const themeBtn=document.getElementById('v5-theme-toggle');
-    function applyTheme(t){document.documentElement.dataset.theme=t;if(themeBtn){themeBtn.textContent=t==='dark'?'☀':'☾';themeBtn.setAttribute('aria-label',t==='dark'?'Ativar modo claro':'Ativar modo escuro');themeBtn.title=t==='dark'?'Ativar modo claro':'Ativar modo escuro'}}
-    let savedTheme='';try{savedTheme=localStorage.getItem('cidadao_theme_v5')||''}catch{}
-    applyTheme(savedTheme==='dark'?'dark':'light');
-    if(themeBtn)themeBtn.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';applyTheme(next);try{localStorage.setItem('cidadao_theme_v5',next)}catch{}});
+    const theme=document.createElement('select');
+    theme.setAttribute('aria-label','Tema da página');
+    for(const [value,label] of [['system','Automático'],['light','Claro'],['dark','Escuro']]) theme.add(new Option(label,value));
+    theme.style.cssText='max-width:clamp(75px,15vw,114px);border:1px solid #8292a5;border-radius:12px;padding:7px 3px;font-size:13px';
+    document.getElementById('v5-theme-toggle').replaceWith(theme);
+    const media=matchMedia('(prefers-color-scheme: dark)');
+    function apply(){
+      const mode=theme.value==='system'?(media.matches?'dark':'light'):theme.value;
+      document.documentElement.dataset.theme=mode;
+      document.documentElement.style.colorScheme=mode;
+    }
+    function read(){
+      let value;try{value=localStorage.getItem('cidadao_theme_v5')}catch{}
+      theme.value=['dark','light'].includes(value)?value:'system';apply();
+    }
+    theme.onchange=()=>{apply();try{localStorage.setItem('cidadao_theme_v5',theme.value)}catch{}};
+    media.addEventListener('change',apply);window.addEventListener('storage',read);read();
     const onScroll=()=>header.classList.toggle('is-scrolled',window.scrollY>12);window.addEventListener('scroll',onScroll,{passive:true});onScroll();
     const toggle=document.getElementById('v4-menu-toggle'),menu=document.getElementById('v4-mobile-menu');toggle.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));toggle.setAttribute('aria-label',expanded?'Abrir navegação':'Fechar navegação');menu.hidden=expanded});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.hidden=true;toggle.setAttribute('aria-expanded','false')}));document.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.hidden=true;toggle.setAttribute('aria-expanded','false')}});
     const path=location.pathname;header.querySelectorAll('nav a').forEach(a=>{const href=a.getAttribute('href')||'';const match=(href==='/clima/'&&path.startsWith('/clima'))||(href==='/guias/'&&path.startsWith('/guias'))||(href==='/?#ferramentas'||href==='/#ferramentas')&&path.startsWith('/servicos/');if(match)a.setAttribute('aria-current','page')});
@@ -27,7 +39,7 @@
     document.getElementById('lgpd-banner')?.remove();document.getElementById('modal-cookies')?.remove();
     const skip=document.querySelector('.v4-skip-link');if(skip)document.body.prepend(skip);
     let consent='';try{consent=localStorage.getItem('cidadao_consent_v4')||''}catch{}
-    function optionalServices(){
+    function optionalServices(){if(location.pathname.startsWith('/minha-conta'))return;
       if(document.getElementById('v4-analytics-script'))return;
       window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('consent','default',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'denied'});window.gtag('js',new Date());window.gtag('config','G-C8ZSTXP9WQ',{allow_google_signals:false,allow_ad_personalization_signals:false});
       const analytics=document.createElement('script');analytics.id='v4-analytics-script';analytics.async=true;analytics.src='https://www.googletagmanager.com/gtag/js?id=G-C8ZSTXP9WQ';document.head.append(analytics);

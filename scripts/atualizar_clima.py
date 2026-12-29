@@ -85,11 +85,22 @@ def alerts():
         return {'id':text('c:identifier'),'event':get('event'),'severity':get('severity'),'start':onset,'end':expires,'sent':text('c:sent'),'description':get('description'),'instruction':get('instruction'),'area':get('area/c:areaDesc'),'cities':codes,'url':web}
     # A atualização só é marcada como completa se todos os CAPs forem obtidos.
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        values = [a for a in pool.map(parse, urls) if a]
+        def attempt(url):
+            for _ in range(2):
+                try:
+                    return parse(url)
+                except (OSError, ValueError, ET.ParseError):
+                    pass
+            return False
+        results = list(pool.map(attempt, urls))
+        failed = results.count(False)
+        values = [a for a in results if a]
+        if failed:
+            print(f'::warning::{failed} de {len(urls)} avisos INMET indisponíveis')
     if not values:
         # Um feed vazio não é usado para declarar normalidade nacional.
         raise ValueError('Feed vazio: manter cópia anterior e sua data')
-    write('avisos.json', {'source':source,'collectedAt':now(),'complete':True,'unmapped':sum(not a['cities'] for a in values),'alerts':values})
+    write('avisos.json', {'source':source,'collectedAt':now(),'complete':not failed,'failed':failed,'unmapped':sum(not a['cities'] for a in values),'alerts':values})
 
 def enso():
     source = 'https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml'

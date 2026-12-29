@@ -63,11 +63,12 @@
     });
     if(!snapshot?.chuvas?.length)rain.append(el('p','Acumulados indisponíveis. Consulte os pluviômetros oficiais.'));
     const box=$('alertas');box.replaceChildren();
-    if(!alerts?.complete || !fresh(alerts.collectedAt,180) || !Array.isArray(alerts.alerts))box.append(el('p','Cópia de avisos indisponível ou desatualizada. Consulte o INMET.','notice'));
+    if(!alerts || !fresh(alerts.collectedAt,180) || !Array.isArray(alerts.alerts))box.append(el('p','Cópia de avisos indisponível ou desatualizada. Consulte o INMET.','notice'));
     else {
-      const active=alerts.alerts.filter(a=>a.cities?.includes('4208203') && Date.parse(a.start)<=Date.now() && Date.parse(a.end)>Date.now());
+      if(!alerts.complete)box.append(el('p','Cobertura parcial. Consulte também o INMET.','notice'));
+    const active=alerts.alerts.filter(a=>a.cities?.includes('4208203') && Date.parse(a.start)<=Date.now() && Date.parse(a.end)>Date.now());
       active.forEach(a=>{const card=el('article',undefined,'card');card.append(el('h3',a.event),el('p',({Moderate:'Perigo potencial',Severe:'Perigo',Extreme:'Grande perigo'}[a.severity] || 'Severidade não informada')),el('p','Válido até '+date(a.end)),link('Ler aviso e orientações oficiais ↗', typeof a.url==='string' && a.url.startsWith('https://avisos.inmet.gov.br/') ? a.url : 'https://avisos.inmet.gov.br/'));box.append(card);});
-      if(!active.length)box.append(el('p',alerts.unmapped ? 'Não foi possível associar todos os avisos aos municípios. Consulte o INMET.' : 'Nenhum aviso vigente localizado para Itajaí na cópia consultada. Isso não garante ausência de risco.','notice'));
+      if(!active.length && alerts.complete)box.append(el('p',alerts.unmapped ? 'Não foi possível associar todos os avisos aos municípios. Consulte o INMET.' : 'Nenhum aviso vigente localizado para Itajaí na cópia consultada. Isso não garante ausência de risco.','notice'));
       box.append(el('p','Fonte consultada em '+date(alerts.collectedAt),'muted'));
     }
     $('status').textContent=snapshot ? (fresh(snapshot.collectedAt,90) ? 'Cópia municipal coletada em ' : 'Cópia municipal desatualizada · ')+date(snapshot.collectedAt) : 'Fonte municipal indisponível neste painel.';

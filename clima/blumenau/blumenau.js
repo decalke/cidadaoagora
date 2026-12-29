@@ -87,10 +87,11 @@
   function notices(){const local=$('aviso-local');local.replaceChildren(el('h3','Comunicados municipais'));
     local.append(el('p',available('aviso')?(src('aviso').data?.present?'A fonte municipal disponibiliza um aviso. Leia o comunicado completo e sua validade no AlertaBlu.':'O arquivo consultado não trouxe aviso. Confira os comunicados no AlertaBlu; isso não indica ausência de risco.'):'Consulta a comunicados indisponível ou antiga. Abra o AlertaBlu.'),link('Avisos meteorológicos do AlertaBlu ↗',BASE+'/p/aviso-meteorologico'));note(local,'aviso');
     const root=$('avisos-inmet');root.replaceChildren();
-    if(!inmet?.complete||!fresh(inmet.collectedAt,180)||!Array.isArray(inmet.alerts)){root.append(el('p','Avisos INMET indisponíveis ou desatualizados.','notice'),link('Consultar INMET ↗','https://avisos.inmet.gov.br/'));return;}
+    if(!inmet||!fresh(inmet.collectedAt,180)||!Array.isArray(inmet.alerts)){root.append(el('p','Avisos INMET indisponíveis ou desatualizados.','notice'),link('Consultar INMET ↗','https://avisos.inmet.gov.br/'));return;}
+    if(!inmet.complete)root.append(el('p','Cobertura parcial. Consulte também o INMET.','notice'));
     const active=inmet.alerts.filter(a=>a.cities?.includes('4202404')&&Date.parse(a.start)<=Date.now()&&Date.parse(a.end)>Date.now());
     active.forEach(a=>{const c=card(root,'INMET · '+a.event);c.append(el('p',({Moderate:'Perigo potencial',Severe:'Perigo',Extreme:'Grande perigo'}[a.severity]||'Severidade não informada')),el('p','Vigente até '+date(a.end)),link('Ler aviso original ↗',typeof a.url==='string'&&a.url.startsWith('https://avisos.inmet.gov.br/')?a.url:'https://avisos.inmet.gov.br/'));});
-    if(!active.length)root.append(el('p',inmet.unmapped?'Há avisos sem associação municipal. Consulte o INMET.':'Nenhum aviso INMET vigente localizado para Blumenau nesta cópia. Ausência de aviso não garante ausência de risco.','notice'));
+    if(!active.length && inmet.complete)root.append(el('p',inmet.unmapped?'Há avisos sem associação municipal. Consulte o INMET.':'Nenhum aviso INMET vigente localizado para Blumenau nesta cópia. Ausência de aviso não garante ausência de risco.','notice'));
   }
   const resources=[
     ['Previsão detalhada','Previsão meteorológica produzida pela equipe municipal.','/p/detalhada'],

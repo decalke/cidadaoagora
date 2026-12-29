@@ -67,3 +67,8 @@
 
 /assets/v4/*
   Cache-Control: public, max-age=300, must-revalidate
+
+/minha-conta/*
+  Cache-Control: private, no-store
+  X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: script-src 'self'; frame-ancestors 'none'; connect-src 'self'; frame-src 'none'; form-action 'self'

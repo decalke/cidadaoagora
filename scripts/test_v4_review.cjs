@@ -41,7 +41,7 @@ async function home(){
  const service={title:'Clima',description:'Previsão',href:'/clima/',category:'consultar-dados',keywords:'chuva'};let requests=0;
  const filters=['all','favorites'].map(value=>{const n=new Node();n.dataset.filter=value;return n;});
  const document={querySelector:s=>nodes[s.slice(1)],querySelectorAll:()=>filters,createElement:t=>new Node(t)};
- vm.runInNewContext(fs.readFileSync('assets/v4/v4-home.js','utf8'),{document,window:{},localStorage:{getItem:()=>null,setItem(){throw Error();}},fetch:async url=>{if(url.includes('editorial'))return{ok:true,json:async()=>({items:[]})};requests++;return{ok:requests>1,json:async()=>[service]}},Date,Number,JSON,Set});
+ vm.runInNewContext(fs.readFileSync('assets/v4/v4-home.js','utf8'),{document,URLSearchParams,location:{search:""},window:{},localStorage:{getItem:()=>null,setItem(){throw Error();}},fetch:async url=>{if(url.includes('editorial'))return{ok:true,json:async()=>({items:[]})};requests++;return{ok:requests>1,json:async()=>[service]}},Date,Number,JSON,Set});
  await new Promise(r=>setTimeout(r,0));assert(nodes['v4-count'].textContent.includes('Não foi possível'));const retry=nodes['v4-grid'].children[0];assert.equal(retry.tag,'button');
  nodes['v4-search'].events.input();assert.equal(nodes['v4-grid'].children[0],retry);retry.events.click();await new Promise(r=>setTimeout(r,0));assert.equal(nodes['v4-grid'].children.length,1);
  nodes['v4-grid'].children[0].children[0].events.click();assert(nodes['v4-grid'].children[0].children[0].focused);assert(nodes['v4-count'].textContent.includes('não permitiu salvar'));

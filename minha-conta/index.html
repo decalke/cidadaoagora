@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minha área | Cidadão Agora</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/v4/v4.css"><link rel="stylesheet" href="/assets/v5/v5.css">
+<style>
+#panel{width:min(1060px,92%);margin:36px auto 80px;color:var(--v5-text);font:16px/1.55 system-ui}
+#panel .hero{padding:clamp(22px,5vw,54px);background:linear-gradient(115deg,#082f49,#006456);border-radius:24px;color:white}
+#panel h1{color:white;font-size:clamp(28px,5vw,48px);margin:6px 0;overflow-wrap:anywhere}
+#panel h2{font-size:21px;margin:0 0 12px;color:inherit}
+#panel .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:16px}
+#panel section{padding:24px;border:1px solid #8498ab70;border-radius:20px;min-width:0;overflow-wrap:anywhere}
+#panel label,#panel a{display:block;margin:12px 0}
+#panel input:not([type=checkbox]),#panel select{width:100%;padding:12px;border-radius:10px;border:1px solid #879bad;background:Canvas;color:CanvasText;font:inherit}
+#panel button{background:#006955;color:white;border:0;padding:12px 16px;border-radius:12px;font:bold 14px system-ui;margin:5px 4px 5px 0;cursor:pointer}
+#panel button.alt{background:#374961}
+#panel a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+#panel summary{cursor:pointer;font-weight:650;padding:10px 0}
+#panel pre{white-space:pre-wrap;max-height:260px;overflow:auto}
+#panel [hidden]{display:none!important}
+#panel small{display:block;margin:8px 0}
+#panel output{display:block;font-weight:bold}
+</style>
+<script defer src="/assets/v4/v4-shell.js?v=6.3"></script><script defer src="/minha-conta/panel.js"></script></head>
+<body><main id="panel"><div class="hero">MINHA ÁREA
+<h1 id="hello">Olá, visitante</h1><div id="mode">Consultando disponibilidade…</div>
+<output id="msg" role="status"></output></div>
+<div class="grid"><div>
+<section><h2>Meu perfil</h2>
+<label>Nome completo (opcional)<input id="person" maxlength="120" autocomplete="off"></label>
+<label>Cidade <input id="city" list="cities" placeholder="Ex. Vila Velha / ES" autocomplete="off"></label><datalist id="cities"></datalist>
+<small id="privacy">Salve somente em um dispositivo de confiança. Sem login, o perfil fica neste navegador.</small>
+<button id="save">Salvar perfil</button><button class="alt" id="clear">Apagar perfil local</button>
+<a href="/conteudo/politica-privacidade">Privacidade e uso dos dados</a></section>
+<section style="margin-top:16px"><h2 id="region">Na sua região</h2><div id="feed">Escolha uma cidade para consultar avisos.</div>
+<a href="https://avisos.inmet.gov.br/" rel="noreferrer">Conferir mapa oficial do INMET ↗</a><a href="/clima/">Abrir central do clima</a></section></div>
+<div><section><h2>Minhas atividades</h2>
+<small>Os registros abaixo vêm deste navegador. Em dispositivos compartilhados, confira a quem pertencem antes de copiar.</small>
+<div id="activities"></div>
+<div id="cloud" hidden><h2>Cópias da conta</h2><div id="copies"></div>
+<small>As cópias podem incluir nomes, anotações e valores. Cada envio substitui a cópia anterior da categoria.</small></div>
+<button class="alt" id="download">Exportar dados em JSON</button></section>
+<section style="margin-top:16px"><h2>Minha conta</h2><div id="info">As ferramentas são gratuitas e dispensam cadastro.</div>
+<div id="login" hidden>
+<label>E-mail<input type="email" id="email" autocomplete="email"></label>
+<label>Senha · mínimo 12 caracteres<input type="password" id="pass" autocomplete="current-password" maxlength="128"></label>
+<button id="enter">Entrar</button><button id="signup">Criar conta</button><button id="recover" class="alt">Recuperar senha</button>
+<button hidden id="google">Entrar com Google</button></div>
+<div hidden id="private">
+<button id="logout">Sair</button>
+<details><summary>Segurança e exclusão</summary>Entre novamente se o último login tiver mais de dez minutos.
+<label>Nova senha<input type="password" autocomplete="new-password" id="newpass" maxlength="128"></label>
+<button id="password">Trocar senha</button><button id="delete" style="background:#992838">Excluir conta</button></details></div>
+<p id="notice" role="status"></p></section></div></div></main></body></html>

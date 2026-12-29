@@ -8,3 +8,6 @@ __pycache__/
 .env
 esp32-webradio-os/
 esp32-wifi-monitor/
+
+.env.*
+.dev.vars*

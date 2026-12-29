@@ -142,7 +142,11 @@ def main():
         url = BASE + path
         try:
             request = urllib.request.Request(url, headers={'User-Agent': 'CidadaoAgora/1.0 (+https://cidadaoagora.com.br/clima/blumenau/)'})
-            with urllib.request.urlopen(request, timeout=25) as response:
+            try:
+                response = urllib.request.urlopen(request, timeout=8)
+            except OSError:
+                response = urllib.request.urlopen('https://cidadaoagora.com.br/api/alertablu/' + key, timeout=14)
+            with response:
                 text = response.read(5_000_000).decode('utf-8')
             data = normalize(key, text if key in ('cotas', 'barragens') else json.loads(text))
             result['sources'][key] = {'url': url, 'collectedAt': datetime.now(timezone.utc).isoformat(), 'ok': True, 'data': data}
@@ -152,7 +156,7 @@ def main():
             previous = result['sources'].get(key, {'url': url, 'data': None, 'collectedAt': None})
             previous['ok'] = False
             result['sources'][key] = previous
-            print('Fonte indisponível:', key, type(exc).__name__)
+            print('::warning::Fonte indisponível:', key, str(exc)[:150])
     target.parent.mkdir(exist_ok=True)
     fd, temp = tempfile.mkstemp(dir=target.parent, suffix='.tmp')
     try:
