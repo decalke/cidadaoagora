@@ -142,11 +142,7 @@ def main():
         url = BASE + path
         try:
             request = urllib.request.Request(url, headers={'User-Agent': 'CidadaoAgora/1.0 (+https://cidadaoagora.com.br/clima/blumenau/)'})
-            try:
-                response = urllib.request.urlopen(request, timeout=8)
-            except OSError:
-                response = urllib.request.urlopen('https://cidadaoagora.com.br/api/alertablu/' + key, timeout=14)
-            with response:
+            with urllib.request.urlopen(request, timeout=12) as response:
                 text = response.read(5_000_000).decode('utf-8')
             data = normalize(key, text if key in ('cotas', 'barragens') else json.loads(text))
             result['sources'][key] = {'url': url, 'collectedAt': datetime.now(timezone.utc).isoformat(), 'ok': True, 'data': data}
@@ -154,9 +150,14 @@ def main():
             failures.append(key)
             # A idade da cópia anterior nunca é renovada quando uma fonte falha.
             previous = result['sources'].get(key, {'url': url, 'data': None, 'collectedAt': None})
-            previous['ok'] = False
+            if not previous.get('collectedAt') or (datetime.now(timezone.utc)-datetime.fromisoformat(previous['collectedAt'])).total_seconds() >= 5400:
+                previous['ok'] = False
             result['sources'][key] = previous
             print('::warning::Fonte indisponível:', key, str(exc)[:150])
+    if len(failures) == len(SOURCES):
+        # Uma falha da rede do coletor não invalida medições de outra rede.
+        # A interface verifica a idade da coleta e de cada medição.
+        raise SystemExit(1)
     target.parent.mkdir(exist_ok=True)
     fd, temp = tempfile.mkstemp(dir=target.parent, suffix='.tmp')
     try:
